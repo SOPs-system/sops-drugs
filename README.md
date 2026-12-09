@@ -9,7 +9,7 @@ dotnet build src/Sops.Drugs/Sops.Drugs.csproj -c Release
 dotnet pack src/Sops.Drugs/Sops.Drugs.csproj -c Release -o artifacts/packages
 ```
 
-The package does not bundle source datasets. The current implementation uses the CSV snapshots from `data/sources` and never downloads data during library initialization.
+The package does not bundle source datasets. The current implementation uses caller-provided CSV snapshots and never downloads data during library initialization. Restore uses the repository-local `NuGet.Config`, which intentionally allows only nuget.org; private feeds must be configured by the consuming environment rather than committed to this repository.
 
 ## Library usage
 

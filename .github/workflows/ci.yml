@@ -12,10 +12,18 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - run: dotnet restore SOPs.Drugs.slnx
-      - run: dotnet build SOPs.Drugs.slnx -c Release --no-restore
-      - run: dotnet test SOPs.Drugs.slnx -c Release --no-build --no-restore
-      - run: dotnet pack src/Sops.Drugs/Sops.Drugs.csproj -c Release --no-build --no-restore -o artifacts/packages
+      - name: Show .NET SDK
+        run: dotnet --info
+      - name: Restore
+        run: dotnet restore SOPs.Drugs.slnx --configfile "${{ github.workspace }}/NuGet.Config" --force-evaluate
+      - name: Build
+        run: dotnet build SOPs.Drugs.slnx -c Release --no-restore
+      - name: Test
+        run: dotnet test SOPs.Drugs.slnx -c Release --no-build --no-restore --logger "trx;LogFileName=test-results.trx"
+      - name: Pack library
+        run: dotnet pack src/Sops.Drugs/Sops.Drugs.csproj -c Release --no-build --no-restore -o artifacts/packages
+      - name: Pack CLI tool
+        run: dotnet pack src/Sops.Drugs.Cli/Sops.Drugs.Cli.csproj -c Release --no-build --no-restore -o artifacts/packages
       - uses: actions/upload-artifact@v4
         with:
           name: sops-drugs-packages

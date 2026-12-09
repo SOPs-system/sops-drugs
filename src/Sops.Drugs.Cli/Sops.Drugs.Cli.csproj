@@ -10,8 +10,10 @@
     <ToolCommandName>sops-drugs</ToolCommandName>
     <PackageOutputPath>$(MSBuildThisFileDirectory)../../artifacts/packages</PackageOutputPath>
     <Description>Command-line catalogue builder for Sops.Drugs.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../Sops.Drugs/Sops.Drugs.csproj" />
+    <None Include="README.md" Pack="true" PackagePath="" />
   </ItemGroup>
 </Project>
