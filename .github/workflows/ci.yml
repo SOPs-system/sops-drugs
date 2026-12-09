@@ -28,3 +28,38 @@ jobs:
         with:
           name: sops-drugs-packages
           path: artifacts/packages
+
+  publish-github-packages:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Restore
+        run: dotnet restore SOPs.Drugs.slnx --configfile "$GITHUB_WORKSPACE/NuGet.Config" --force-evaluate
+      - name: Build
+        run: dotnet build SOPs.Drugs.slnx -c Release --no-restore
+      - name: Pack packages
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          dotnet pack src/Sops.Drugs/Sops.Drugs.csproj -c Release --no-build --no-restore \
+            -p:PackageVersion="$version" -o artifacts/packages
+          dotnet pack src/Sops.Drugs.Cli/Sops.Drugs.Cli.csproj -c Release --no-build --no-restore \
+            -p:PackageVersion="$version" -o artifacts/packages
+      - name: Publish to GitHub Packages
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+        run: |
+          dotnet nuget push artifacts/packages/*.nupkg \
+            --api-key "$GITHUB_TOKEN" \
+            --source "https://nuget.pkg.github.com/$GITHUB_OWNER/index.json" \
+            --skip-duplicate
