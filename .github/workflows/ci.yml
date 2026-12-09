@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet restore SOPs.Drugs.slnx
+      - run: dotnet build SOPs.Drugs.slnx -c Release --no-restore
+      - run: dotnet test SOPs.Drugs.slnx -c Release --no-build --no-restore
+      - run: dotnet pack src/Sops.Drugs/Sops.Drugs.csproj -c Release --no-build --no-restore -o artifacts/packages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sops-drugs-packages
+          path: artifacts/packages

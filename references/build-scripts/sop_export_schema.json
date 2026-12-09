@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sop.Server database export - categories + drugs subset (transcribed verbatim from the user's schema)",
+  "type": "object",
+  "required": ["format", "version", "tables"],
+  "additionalProperties": true,
+  "properties": {
+    "format": {"const": "sop-database-export"},
+    "version": {"const": 1},
+    "exportedAtUtc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+    "exportedBy": {"type": "string"},
+    "tables": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id"],
+            "properties": {
+              "id": {"type": "string", "format": "uuid"},
+              "name_en": {"type": ["string", "null"]},
+              "name_ar": {"type": ["string", "null"]},
+              "parent_id": {"type": ["string", "null"], "format": "uuid"},
+              "is_active": {"type": ["integer", "boolean"], "enum": [0, 1, false, true]},
+              "created_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+              "updated_at_utc": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"}
+            }
+          }
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id"],
+            "properties": {
+              "id": {"type": "string", "format": "uuid"},
+              "name_en": {"type": ["string", "null"]},
+              "name_ar": {"type": ["string", "null"]},
+              "generic_names_json": {"anyOf": [{"$ref": "#/definitions/stringList"}, {"type": "string"}, {"type": "null"}]},
+              "side_name": {"type": ["string", "null"]},
+              "company": {"type": ["string", "null"]},
+              "barcode": {"type": ["string", "null"]},
+              "dosage_form": {"type": "string", "enum": ["TABLET","TABLET_FC","TABLET_EC","TABLET_EFF","CAPSULE","SYRUP","SUSPENSION","SOLUTION","OINTMENT","CREAM","LOTION","DROPS","POWDER","SACHET","GRANULES","SUPPOSITORY","PATCH","INHALER","SPRAY","GEL","EMULGEL","VIAL","AMPOULE","OTHER"]},
+              "storage_type": {"type": "string", "enum": ["NORMAL", "REFRIGERATOR", "FREEZER"]},
+              "category_id": {"type": ["string", "null"], "format": "uuid"},
+              "active_ingredients_json": {"anyOf": [{"$ref": "#/definitions/activeIngredients"}, {"type": "string"}, {"type": "null"}]},
+              "packages_json": {"anyOf": [{"$ref": "#/definitions/packages"}, {"type": "string"}, {"type": "null"}]},
+              "stock_unit_amount": {"type": "integer"},
+              "requires_rx": {"type": ["integer", "boolean"], "enum": [0, 1, false, true]},
+              "price": {"type": "integer"},
+              "cost_price": {"type": "integer"},
+              "allow_unit_sale": {"type": ["integer", "boolean"], "enum": [0, 1, false, true]},
+              "tax_rate": {"type": ["number", "null"]},
+              "low_stock_threshold": {"type": "string"},
+              "total_sales": {"type": "integer"},
+              "total_purchases": {"type": "integer"},
+              "is_active": {"type": ["integer", "boolean"], "enum": [0, 1, false, true]},
+              "created_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+              "updated_at_utc": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"}
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "stringList": {"type": "array", "items": {"type": "string"}},
+    "activeIngredients": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "concentration", "unit"],
+        "properties": {
+          "name": {"type": "string"},
+          "concentration": {"type": "number"},
+          "unit": {"type": "string", "enum": ["MG", "ML", "IU", "MCG", "G", "PERCENT", "L", "OTHER"]}
+        }
+      }
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "type", "amountInPack"],
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"type": "string", "enum": ["SUBPACKAGE", "UNIT"]},
+          "amountInPack": {"type": "integer", "minimum": 1}
+        }
+      }
+    }
+  }
+}

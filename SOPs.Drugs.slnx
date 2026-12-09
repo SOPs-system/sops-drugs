@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Sops.Drugs/Sops.Drugs.csproj" />
+  <Project Path="src/Sops.Drugs.Cli/Sops.Drugs.Cli.csproj" />
+  <Project Path="tests/Sops.Drugs.UnitTests/Sops.Drugs.UnitTests.csproj" />
+  <Project Path="tests/Sops.Drugs.IntegrationTests/Sops.Drugs.IntegrationTests.csproj" />
+</Solution>

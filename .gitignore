@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/packages/*.nupkg
+artifacts/packages/*.snupkg
+output/
+data/cache/
+data/processed/
+.baselines/
+*.user
+*.suo
+.vs/

@@ -1,0 +1,814 @@
+﻿barcode,verdict,action,nameEn,sideName,company,sku,evidence,score,note
+00840149651943,undecided,blanked,viagra,100 mg / 1 tablet,pfizer,0100000273760,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,
+00840149651943,undecided,blanked,viagra,100 mg / 4 tablet,pfizer,0100000273777,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,
+0215970204,undecided,blanked,pramover top. oint,20 g,vertex pharmaceuticals-egypt,0100000203477,,0,
+0215970204,undecided,blanked,pramover top. oint,40 g,vertex pharmaceuticals-egypt,0100000203484,,0,
+05050492000205,undecided,blanked,keppra,250 mg / 30 tablet,glaxo smithkline,0100000135679,,0,
+05050492000205,undecided,blanked,kidzona cal,120 ml,varden pharmaceuticals,0100000137055,,0,
+200400906432,undecided,blanked,fluorouracil,250 mg / 10 ml / 5 ampoule,acdima international trading,0100000097984,,0,
+200400906432,undecided,blanked,tinifloxacin,10 tablet,organopharma,0100000257036,brand's other barcodes sit in a different block,-25,
+260733410371,undecided,blanked,humalog,100 iu,eli lilly,0100000120941,,0,
+260733410371,undecided,blanked,humalog kwikpen,100 iu,eli lilly,0100000120958,,0,
+300651418347,undecided,blanked,tears natural collyrium 2,15 ml,alcon,0100000252826,,0,
+300651418347,undecided,blanked,tears naturale eye drops,15 ml,novartis scientific office,0100000252833,,0,
+4028694000829,undecided,blanked,vismed,0.18 %,rheuma,0100000276518,,0,
+4028694000829,undecided,blanked,vismed,0.3 %,rheuma,0100000276525,,0,
+4048846000750,undecided,blanked,mobic,15 mg / 30 tablet,boehringer ingelheim,0100000164983,company barcode 75 away; maker holds 3/3 of the 10-digit block; brand's other barcodes sit in a different block,22,block 404884600 is licensed to boehringer (10/10)
+4048846000750,undecided,blanked,mobic,15 mg / 6 suppository,boehringer ingelheim,0100000164990,company barcode 75 away; maker holds 3/3 of the 10-digit block; brand's other barcodes sit in a different block,22,block 404884600 is licensed to boehringer (10/10)
+4304493144392,undecided,blanked,corpal anti-dandruff hair shampoo,300 ml,image group,0100000058978,,0,
+4304493144392,undecided,blanked,corpal hp shampoo,300 ml,image group,0100000058992,,0,
+4897102130027,undecided,blanked,miacalcic,100 iu / 5 ampoule,novartis,0100000162385,brand's other barcodes sit in a different block,-25,
+4897102130027,undecided,blanked,miacalcic,200 iu,novartis,0100000162392,brand's other barcodes sit in a different block,-25,
+5000456055383,undecided,blanked,nexium,40 mg / 14 tablet,astra zeneca,0100000177051,brand in same 9-digit block (1); maker holds 1/1 of the 9-digit block,92,block 50004560 is licensed to astra (5/5)
+5000456055383,undecided,blanked,nexium,40 mg / 28 tablet,astra zeneca,0100000177068,brand in same 9-digit block (1); maker holds 1/1 of the 9-digit block,92,block 50004560 is licensed to astra (5/5)
+5054563993991,resolved,KEPT,centrum with lutein,30 tablet,pfizer,0100000047064,brand in same 9-digit block (1); brand barcode 13 away; maker holds 1/1 of the 9-digit block,137,
+5054563993991,resolved,blanked,centrum from a to z,30 tablet,pfizer,0100000046937,company barcode 13 away; maker holds 1/1 of the 9-digit block,54,
+5099864006407,resolved,KEPT,similac advance 1 milk,400 g,ibn sina,0100000235669,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 50998640 is licensed to ibn (5/6)
+5099864006407,resolved,blanked,similac 1 milk,400 g,ibn sina,0100000235614,company barcode 7 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,35,block 50998640 is licensed to ibn (5/6)
+6221000001178,undecided,blanked,tavacin,500 mg / 7 tablet,hikma pharma,0100000252468,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622100000 is licensed to hikma (48/50)
+6221000001178,undecided,blanked,tavacin,500 mg / 500 vial,hikma pharma,0100000252475,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622100000 is licensed to hikma (48/50)
+6221000010811,resolved,KEPT,alkapress trio,5 mg / 160 mg / 25 mg / 14 tablet,hikma pharma,0100000007822,brand in same 11-digit block (1); brand barcode 7 away; maker holds 2/2 of the 11-digit block,155,block 622100001 is licensed to hikma (16/18)
+6221000010811,resolved,blanked,care dipine plus,10 mg / 10 mg / 30 tablet,multicare,0100000042809,brand's other barcodes sit in a different block,-25,block 622100001 is licensed to hikma (16/18)
+6221024996436,resolved,KEPT,hero vi d3,2800 iu,hero mea trading,0100000118856,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,
+6221024996436,resolved,blanked,vida queen skin serum,30 ml,vida international pharma,0100000274392,,0,
+6221025008329,resolved,KEPT,amotril,2 mg / 30 tablet,amoun,0100000011522,brand in same 11-digit block (1); brand barcode 17 away; maker holds 4/4 of the 11-digit block,155,block 622102500 is licensed to amoun (66/71)
+6221025008329,resolved,blanked,klozepam,2.5 mg,sigma,0100000137734,,0,block 622102500 is licensed to amoun (66/71)
+6221025008923,resolved,KEPT,stimulan,800 mg / 30 tablet,amoun,0100000245248,brand in same 9-digit block (3); company barcode 55 away; maker holds 1/1 of the 11-digit block,108,block 622102500 is licensed to amoun (66/71)
+6221025008923,resolved,blanked,stigmide,60 mg / 5 ml,sigma,0100000245149,,0,block 622102500 is licensed to amoun (66/71)
+6221025009906,resolved,KEPT,baby cream,30 g,amoun,0100000024577,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 622102500 is licensed to amoun (66/71)
+6221025009906,resolved,blanked,baby care cream,30 g,hi-pharm,0100000024546,,0,block 622102500 is licensed to amoun (66/71)
+6221025020147,resolved,KEPT,motil fast,10 mg / 10 sachet,amoun,0100000167250,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622102502 is licensed to amoun (26/28)
+6221025020147,resolved,blanked,motijust plus,2 mg / 125 mg / 30 capsule,novell pharma,0100000167243,,0,block 622102502 is licensed to amoun (26/28)
+6221025040152,resolved,KEPT,corasore,150 mg,amoun,0100000058640,brand in same 8-digit block (1); company barcode 14 away; maker holds 1/1 of the 11-digit block,112,block 622102504 is licensed to amoun (24/25)
+6221025040152,resolved,blanked,corasore-n,305 mg,amoun,0100000058657,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622102504 is licensed to amoun (24/25)
+6221025042538,resolved,KEPT,vermizole,200 mg / 6 tablet,amoun,0100000273036,brand in same 8-digit block (1); company barcode 7 away; maker holds 1/1 of the 11-digit block,112,block 622102504 is licensed to amoun (24/25)
+6221025042538,resolved,blanked,katrex,40 mg / 30 tablet,kahira,0100000134672,brand's other barcodes sit in a different block,-25,block 622102504 is licensed to amoun (24/25)
+6221025048233,resolved,KEPT,hepato-forte,30 capsule,amoun,0100000117552,company barcode 99 away; maker holds 1/1 of the 10-digit block,47,block 622102504 is licensed to amoun (24/25)
+6221025048233,resolved,blanked,panadol advance,500 mg / 24 tablet,glaxo smithkline,0100000193112,maker holds 2/256 of the 8-digit block; brand's other barcodes sit in a different block,-19,block 622102504 is licensed to amoun (24/25)
+6221032107114,undecided,blanked,losazide,100 mg / 25 mg / 10 tablet,eipico,0100000149638,brand in same 7-digit block (1); maker holds 1/1 of the 10-digit block; brand's other barcodes sit in a different block,58,block 622103210 is licensed to eipico (7/7)
+6221032107114,undecided,blanked,losazide,50 mg / 12.5 mg / 30 tablet,eipico,0100000149652,brand in same 7-digit block (1); maker holds 1/1 of the 10-digit block; brand's other barcodes sit in a different block,58,block 622103210 is licensed to eipico (7/7)
+6221032117779,undecided,blanked,epifenac,100 mg / 5 suppository,eipico,0100000084601,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622103211 is licensed to eipico (80/92)
+6221032117779,undecided,blanked,epifenac,100 mg / 10 capsule,eipico,0100000084618,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622103211 is licensed to eipico (80/92)
+6221032221186,undecided,blanked,furazole pediatric susp,100 ml,eipico,0100000102497,company barcode 99 away; maker holds 4/5 of the 10-digit block,42,block 622103222 is licensed to eipico (18/21)
+6221032221186,undecided,blanked,furazone,100 mg / 10 tablet,eipico,0100000102503,company barcode 99 away; maker holds 4/5 of the 10-digit block,42,block 622103222 is licensed to eipico (18/21)
+6221032222220,resolved,KEPT,nifurox,200 mg / 5 ml,eipico,0100000177501,company barcode 55 away; maker holds 1/1 of the 11-digit block,50,block 622103222 is licensed to eipico (18/21)
+6221032222220,resolved,blanked,nifuroxazide,200 mg / 20 capsule,el-obour,0100000177518,maker holds 1/385 of the 6-digit block,0,block 622103222 is licensed to eipico (18/21)
+6221032233813,undecided,blanked,dexatobrin eye oint,5 g,eipico,0100000069226,maker holds 2/2 of the 10-digit block,37,block 622103223 is licensed to eipico (5/7)
+6221032233813,undecided,blanked,dexatobrin eye susp. drops,5 ml,eipico,0100000069233,maker holds 2/2 of the 10-digit block,37,block 622103223 is licensed to eipico (5/7)
+6221032320469,resolved,KEPT,epigent,20 mg / 2 ml / 3 ampoule,eipico,0100000084717,company barcode 55 away; maker holds 1/1 of the 11-digit block,50,block 622103232 is licensed to eipico (11/11)
+6221032320469,resolved,blanked,mo- best relax cream,50 g,mot pharma,0100000164945,,0,block 622103232 is licensed to eipico (11/11)
+6221032320506,resolved,KEPT,epigent,80 mg / 2 ml / 3 ampoule,eipico,0100000084724,company barcode 45 away; maker holds 1/1 of the 11-digit block,50,block 622103232 is licensed to eipico (11/11)
+6221032320506,resolved,blanked,mounjelly melatonin,60,mountain health,0100000167595,,0,block 622103232 is licensed to eipico (11/11)
+6221032335814,undecided,blanked,epicephin,1 g / 1 vial,eipico,0100000084144,brand in same 8-digit block (4); company barcode 106 away; maker holds 3/3 of the 10-digit block,99,block 622103233 is licensed to eipico (23/29)
+6221032335814,undecided,blanked,epicephin,500 mg / 500 vial,eipico,0100000084205,brand in same 8-digit block (4); company barcode 106 away; maker holds 3/3 of the 10-digit block,99,block 622103233 is licensed to eipico (23/29)
+6221035003062,none-owns,blanked,mucasert,2 %,el nile.,0100000168622,maker holds 1/385 of the 6-digit block,0,block 622103500 is licensed to  (40/51) - no candidate belongs to it
+6221035003062,none-owns,blanked,mycopharm,2 %,egyptian pharmacists company,0100000169957,,0,block 622103500 is licensed to  (40/51) - no candidate belongs to it
+6221035003062,none-owns,blanked,mycophenolate mofetil-sandoz,500 mg / 50 tablet,sandoz,0100000169971,,0,block 622103500 is licensed to  (40/51) - no candidate belongs to it
+6221035008081,undecided,blanked,micort,1 %,misr,0100000162729,company barcode 38 away,10,block 622103500 is licensed to  (40/51)
+6221035008081,undecided,blanked,micort,10 mg / 10 tablet,misr,0100000162736,company barcode 38 away,10,block 622103500 is licensed to  (40/51)
+6221035009125,none-owns,blanked,disflatyl,40 mg / 30 tablet,valeant pharmaceutucals,0100000073001,,0,block 622103500 is licensed to  (40/51) - no candidate belongs to it
+6221035009125,none-owns,blanked,gasiflatyl,30 tablet,valeant pharmaceuticals,0100000104392,,0,block 622103500 is licensed to  (40/51) - no candidate belongs to it
+6221035009484,resolved,KEPT,paramol plus,20 tablet,misr,0100000194751,company barcode 7 away,20,block 622103500 is licensed to  (40/51)
+6221035009484,resolved,blanked,cetaphed,20 tablet,epicio,0100000048191,,0,block 622103500 is licensed to  (40/51)
+6221042056020,resolved,KEPT,diosed-c,20 tablet,sedico,0100000072684,maker holds 25/33 of the 8-digit block,24,block 62210420 is licensed to sedico (25/33)
+6221042056020,resolved,blanked,diosimax,600 mg / 20 tablet,al rowad pharmaceutical industrial co.,0100000072691,,0,block 62210420 is licensed to sedico (25/33)
+6221042088021,resolved,KEPT,spirozide,25 mg / 25 mg / 20 tablet,sedico,0100000243244,maker holds 4/4 of the 9-digit block,34,block 62210420 is licensed to sedico (25/33)
+6221042088021,resolved,blanked,extracool cream,100 g,drugpharma,0100000089583,,0,block 62210420 is licensed to sedico (25/33)
+6221042118018,undecided,blanked,magnabiotic,1.2 g / 1 vial,sedico,0100000152256,brand in same 7-digit block (6); maker holds 1/1 of the 9-digit block; brand's other barcodes sit in a different block,55,block 62210421 is licensed to sedico (30/34)
+6221042118018,undecided,blanked,magnabiotic,1 g / 10 tablet,sedico,0100000152270,brand in same 7-digit block (6); maker holds 1/1 of the 9-digit block; brand's other barcodes sit in a different block,55,block 62210421 is licensed to sedico (30/34)
+6221043010359,undecided,blanked,aspocid,75 mg / 20 tablet,cid,0100000018767,company barcode 21 away; maker holds 3/3 of the 11-digit block,50,block 622104301 is licensed to cid (87/88)
+6221043010359,undecided,blanked,aspocid,75 mg / 30 tablet,cid,0100000018774,company barcode 21 away; maker holds 3/3 of the 11-digit block,50,block 622104301 is licensed to cid (87/88)
+6221045000488,resolved,KEPT,theo,100 mg / 20 capsule,glaxo smithkline,0100000255209,brand in same 10-digit block (2); brand barcode 13 away; maker holds 5/5 of the 11-digit block,149,block 622104500 is licensed to glaxo (86/98)
+6221045000488,resolved,blanked,omisec,20 mg / 14 capsule,modern pharma,0100000186107,company barcode 61 away,10,block 622104500 is licensed to glaxo (86/98)
+6221045001706,resolved,KEPT,glycerin adult,10 suppository,glaxo smithkline,0100000110614,brand in same 6-digit block (1); company barcode 37 away; maker holds 4/4 of the 11-digit block; brand's other barcodes sit in a different block,65,block 622104500 is licensed to glaxo (86/98)
+6221045001706,resolved,blanked,glycerin infantile,10 suppository,glaxo smithkline,0100000110683,company barcode 37 away; maker holds 4/4 of the 11-digit block; brand's other barcodes sit in a different block,25,block 622104500 is licensed to glaxo (86/98)
+6221045008217,undecided,blanked,imigran,100 mg / 2 tablet,glaxo smithkline,0100000123959,company barcode 45 away; maker holds 1/1 of the 11-digit block,50,block 622104500 is licensed to glaxo (86/98)
+6221045008217,undecided,blanked,imigran,50 mg / 2 tablet,glaxo smithkline,0100000123980,company barcode 45 away; maker holds 1/1 of the 11-digit block,50,block 622104500 is licensed to glaxo (86/98)
+6221045009788,undecided,blanked,lanoxin,0.05 mg,glaxo smithkline,0100000140871,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 622104500 is licensed to glaxo (86/98)
+6221045009788,undecided,blanked,lanoxin,0.25 mg / 100 tablet,glaxo smithkline,0100000140888,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 622104500 is licensed to glaxo (86/98)
+6221050010939,undecided,blanked,atropine sulfate,1 mg / 100 ampoule,memphis,0100000020432,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622105001 is licensed to memphis (14/20)
+6221050010939,undecided,blanked,atropine sulphate,0.1 % / 6 ampoule,memphis,0100000020449,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622105001 is licensed to memphis (14/20)
+6221050031101,resolved,KEPT,neomycin,500 mg / 20 tablet,memphis,0100000174012,company barcode 24 away; maker holds 2/2 of the 11-digit block,50,block 622105003 is licensed to memphis (29/33)
+6221050031101,resolved,blanked,bluebell whitening cream,50 g,bluebell pharmaceuticals,0100000033562,,0,block 622105003 is licensed to memphis (29/33)
+6221050032689,none-owns,blanked,aspirin protect,100 mg / 1 tablet,bayer bitterfeld gmbh-germany,0100000018729,maker holds 3/102 of the 7-digit block,3,block 622105003 is licensed to memphis (29/33) - no candidate belongs to it
+6221050032689,none-owns,blanked,aspirgine,0.9 g / 1 vial,t3a pharma,0100000018675,,0,block 622105003 is licensed to memphis (29/33) - no candidate belongs to it
+6221050120034,none-owns,blanked,diprosalic oint,15 g,schering plough,0100000072905,brand in same 8-digit block (1); company barcode 7 away; maker holds 2/2 of the 11-digit block,112,block 6221050 is licensed to memphis (74/102) - no candidate belongs to it
+6221050120034,none-owns,blanked,co-betapronate oint,30 g,medizen,0100000054635,,0,block 6221050 is licensed to memphis (74/102) - no candidate belongs to it
+6221050130293,none-owns,blanked,carbamide -memphis,10 %,memphis,0100000041901,company barcode 23 away; maker holds 1/2 of the 11-digit block,37,block 622105013 is licensed to schering (7/14) - no candidate belongs to it
+6221050130293,none-owns,blanked,force carbamide,30 g,drug station,0100000099568,maker holds 2/240 of the 6-digit block,0,block 622105013 is licensed to schering (7/14) - no candidate belongs to it
+6221051011416,resolved,KEPT,sumigran,25 mg / 2 tablet,sigma,0100000247389,company barcode 23 away; maker holds 14/15 of the 10-digit block,45,block 622105101 is licensed to sigma (50/53)
+6221051011416,resolved,blanked,sumagraine,100 mg / 2 tablet,t3a pharma,0100000247365,,0,block 622105101 is licensed to sigma (50/53)
+6221051021644,resolved,KEPT,calcid,30 capsule,sigma,0100000038864,company barcode 191 away; maker holds 5/5 of the 10-digit block,47,block 622105102 is licensed to sigma (17/22)
+6221051021644,resolved,blanked,calcidol,0.25 mcg / 30 capsule,multipharma,0100000038918,brand's other barcodes sit in a different block,-25,block 622105102 is licensed to sigma (17/22)
+6221051030196,resolved,KEPT,mykotral,2 %,sigma,0100000170137,brand in same 8-digit block (2); maker holds 97/108 of the 8-digit block,80,block 62210510 is licensed to sigma (97/108)
+6221051030196,resolved,blanked,nitrong tts,5 mg / 7 patch,sunny medical group from lavipharm greece,0100000178232,brand's other barcodes sit in a different block,-25,block 62210510 is licensed to sigma (97/108)
+6221060003181,resolved,KEPT,lidocaine,10 %,arab drug company.,0100000144466,company barcode 85 away; maker holds 7/10 of the 10-digit block; brand's other barcodes sit in a different block,14,block 622106000 is licensed to arab (66/78)
+6221060003181,resolved,blanked,liometacen,50 mg / 2 ml / 6 ampoule,chiesi italy,0100000146606,maker holds 1/10 of the 10-digit block,14,block 622106000 is licensed to arab (66/78)
+6221060004812,undecided,blanked,betaval-s oint,15 g,arab drug company.,0100000029220,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 622106000 is licensed to arab (66/78)
+6221060004812,undecided,blanked,betaval-s oint,20 g,arab drug company.,0100000029237,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 622106000 is licensed to arab (66/78)
+6221068000427,resolved,KEPT,chemotrim,400 mg / 80 mg / 20 tablet,kahira,0100000049037,brand in same 7-digit block (1); company barcode 7 away; maker holds 4/4 of the 11-digit block; brand's other barcodes sit in a different block,81,block 622106800 is licensed to kahira (27/27)
+6221068000427,resolved,blanked,rotana pro,50 g,revaro pharm,0100000223710,,0,block 622106800 is licensed to kahira (27/27)
+6221068201909,resolved,KEPT,longicef,250 mg / 5 ml,kahira,0100000148990,brand in same 7-digit block (1); company barcode 16 away; maker holds 2/3 of the 10-digit block; brand's other barcodes sit in a different block,69,block 6221068 is licensed to kahira (91/111)
+6221068201909,resolved,blanked,olvita amine,20 tablet,drug pharma egypt,0100000184851,,0,block 6221068 is licensed to kahira (91/111)
+6221068917039,none-owns,blanked,brufen flu,10 tablet,abbott laboratories,0100000036990,maker holds 12/27 of the 8-digit block,17,block 6221068 is licensed to kahira (91/111) - no candidate belongs to it
+6221068917039,none-owns,blanked,brufen flu,20 tablet,abbott laboratories,0100000037003,maker holds 12/27 of the 8-digit block,17,block 6221068 is licensed to kahira (91/111) - no candidate belongs to it
+6221075010112,undecided,blanked,diet-sweet,100 tablet,amriya,0100000071762,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622107501 is licensed to amriya (34/36)
+6221075010112,undecided,blanked,diet-sweet,350 tablet,amriya,0100000071786,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622107501 is licensed to amriya (34/36)
+6221075020784,undecided,blanked,nifunal,200 mg / 14 capsule,amriya,0100000177464,brand in same 7-digit block (1); company barcode 30 away; maker holds 3/5 of the 10-digit block; brand's other barcodes sit in a different block,58,block 622107502 is licensed to amriya (7/9)
+6221075020784,undecided,blanked,nifunal,4 %,amriya,0100000177488,brand in same 7-digit block (1); company barcode 30 away; maker holds 3/5 of the 10-digit block; brand's other barcodes sit in a different block,58,block 622107502 is licensed to amriya (7/9)
+6221075030042,resolved,KEPT,ketolac,30 mg / 2 ml / 5 ampoule,amriya,0100000136317,brand in same 8-digit block (1); company barcode 14 away; maker holds 4/4 of the 11-digit block,112,block 622107503 is licensed to amriya (10/10)
+6221075030042,resolved,blanked,livagoal,450 mg / 20 capsule,marcyrl co.,0100000147986,,0,block 622107503 is licensed to amriya (10/10)
+6221075030363,resolved,KEPT,meloxicam,15 mg / 2 ml / 3 ampoule,amriya,0100000159095,brand in same 8-digit block (1); company barcode 14 away; maker holds 1/1 of the 11-digit block,112,block 622107503 is licensed to amriya (10/10)
+6221075030363,resolved,blanked,meloxicam-elnasr,5 mg / 3 ampoule,elnasr,0100000159118,,0,block 622107503 is licensed to amriya (10/10)
+6221075052600,resolved,KEPT,neurovit,6 ampoule,amriya,0100000175828,brand in same 8-digit block (1); company barcode 51 away; maker holds 1/1 of the 10-digit block,99,block 622107505 is licensed to amriya (8/10)
+6221075052600,resolved,blanked,oplex-n plus,10 suppository,amriya,0100000187111,company barcode 51 away; maker holds 1/1 of the 10-digit block,47,block 622107505 is licensed to amriya (8/10)
+6221075100097,undecided,blanked,ketofan,100 mg / 5 suppository,amriya,0100000136157,brand in same 7-digit block (5); company barcode 17 away; maker holds 7/7 of the 11-digit block; brand's other barcodes sit in a different block,81,block 622107510 is licensed to amriya (8/9)
+6221075100097,undecided,blanked,paragesic,500 mg / 5 suppository,amriya,0100000194652,brand in same 7-digit block (1); company barcode 17 away; maker holds 7/7 of the 11-digit block; brand's other barcodes sit in a different block,81,block 622107510 is licensed to amriya (8/9)
+6221075150023,undecided,blanked,micoban,100 mg / 7 suppository,amriya,0100000162583,brand in same 7-digit block (2); company barcode 7 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,81,block 62210751 is licensed to amriya (11/14)
+6221075150023,undecided,blanked,micoban,2 %,amriya,0100000162606,brand in same 7-digit block (2); company barcode 7 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,81,block 62210751 is licensed to amriya (11/14)
+6221075160091,resolved,KEPT,norhinose,50 mcg / 120,amriya,0100000179512,maker holds 11/14 of the 8-digit block,25,block 62210751 is licensed to amriya (11/14)
+6221075160091,resolved,blanked,avamys nasal spray,120,glaxo smithkline,0100000021316,,0,block 62210751 is licensed to amriya (11/14)
+6221075200070,none-owns,blanked,smecta,20 %,ipsen,0100000237915,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/3 of the 11-digit block,138,block 622107520 is licensed to amriya (9/11) - no candidate belongs to it
+6221075200070,none-owns,blanked,comeciar sunscreen cream spf +30,60 g,company,0100000056776,,0,block 622107520 is licensed to amriya (9/11) - no candidate belongs to it
+6221075220030,resolved,KEPT,dexpanthenol,5 %,amriya,0100000069509,company barcode 14 away; maker holds 4/4 of the 11-digit block,60,block 622107522 is licensed to amriya (8/8)
+6221075220030,resolved,blanked,dexapanthen cream,15 g,el nile.,0100000069141,maker holds 83/313 of the 6-digit block,6,block 622107522 is licensed to amriya (8/8)
+6221076010043,resolved,KEPT,larivex,500 mg / 5 tablet,european egyptian pharm. ind.,0100000141250,company barcode 7 away; maker holds 3/5 of the 11-digit block,50,block 622107601 is licensed to european (14/17)
+6221076010043,resolved,blanked,dalkino,20 tablet,valid and pure pharma,0100000063385,,0,block 622107601 is licensed to european (14/17)
+6221076010074,resolved,KEPT,fenac,100 mg / 10 tablet,european egyptian pharm. ind.,0100000093139,brand in same 7-digit block (2); company barcode 24 away; maker holds 3/5 of the 11-digit block; brand's other barcodes sit in a different block,61,block 622107601 is licensed to european (14/17)
+6221076010074,resolved,blanked,fenaclomex,100 mg / 10 tablet,pharmed healthcare,0100000093153,,0,block 622107601 is licensed to european (14/17)
+6221076030393,resolved,KEPT,zacaglone,75 mg / 3 ml / 3 ampoule,european egyptian pharm. ind.,0100000284018,maker holds 1/2 of the 10-digit block,24,block 62210760 is licensed to european (35/40)
+6221076030393,resolved,blanked,zaclo,25 mg / 10 tablet,delta pharma,0100000284032,brand's other barcodes sit in a different block,-25,block 62210760 is licensed to european (35/40)
+6221076050087,resolved,KEPT,xilone,5 mg / 5 ml,european egyptian pharm. ind.,0100000282939,brand in same 7-digit block (1); company barcode 7 away; maker holds 2/2 of the 11-digit block; brand's other barcodes sit in a different block,81,block 622107605 is licensed to european (8/8)
+6221076050087,resolved,blanked,vinosin cream,50 g,healthy care egypt pharma,0100000275559,,0,block 622107605 is licensed to european (8/8)
+6221076620525,undecided,blanked,lubicont,24 mcg / 10 capsule,european egyptian pharm. ind.,0100000150283,brand in same 7-digit block (1); maker holds 3/4 of the 8-digit block; brand's other barcodes sit in a different block,45,block 6221076 is licensed to european (74/83)
+6221076620525,undecided,blanked,lubicont,24 mcg / 28 capsule,european egyptian pharm. ind.,0100000150290,brand in same 7-digit block (1); maker holds 3/4 of the 8-digit block; brand's other barcodes sit in a different block,45,block 6221076 is licensed to european (74/83)
+6221077010615,resolved,KEPT,folic acid,5 mg / 30 tablet,el nile,0100000098646,company barcode 198 away; maker holds 1/1 of the 10-digit block; brand's other barcodes sit in a different block,22,block 622107701 is licensed to el (16/19)
+6221077010615,resolved,blanked,folic acid,5 mg / 30 tablet,memphis,0100000098684,brand's other barcodes sit in a different block,-25,block 622107701 is licensed to el (16/19)
+6221077011513,resolved,KEPT,folic acid,5 mg / 50 tablet,el nile,0100000098653,company barcode 99 away; maker holds 2/2 of the 10-digit block; brand's other barcodes sit in a different block,22,block 622107701 is licensed to el (16/19)
+6221077011513,resolved,blanked,folic acid,5 mg / 20 tablet,amoun,0100000098622,brand's other barcodes sit in a different block,-25,block 622107701 is licensed to el (16/19)
+6221077084715,undecided,blanked,betavidone,1 %,el nile.,0100000029244,brand in same 10-digit block (1); brand barcode 99 away; maker holds 1/1 of the 10-digit block,123,block 622107708 is licensed to el (5/8)
+6221077084715,undecided,blanked,betavidone,7.5 %,el nile.,0100000029299,brand in same 10-digit block (1); brand barcode 99 away; maker holds 1/1 of the 10-digit block,123,block 622107708 is licensed to el (5/8)
+6221077127719,resolved,KEPT,testonon,250 mg / 1 ampoule,el nile.,0100000254752,maker holds 8/12 of the 9-digit block,25,block 622107712 is licensed to el (8/12)
+6221077127719,resolved,blanked,testonon,250 mg / 250 ampoule,nile company for pharmaceuticals,0100000254745,,0,block 622107712 is licensed to el (8/12)
+6221077584246,resolved,KEPT,myoprox,250 mg / 20 tablet,el-obour,0100000170557,maker holds 83/108 of the 7-digit block,22,block 6221077 is licensed to el (83/108)
+6221077584246,resolved,blanked,zincomez syrup,120 ml,mez pharma,0100000286142,,0,block 6221077 is licensed to el (83/108)
+6221088000346,none-owns,blanked,panthenol spectra cream,30 g,spectra pharma,0100000193983,,0,block 62210880 is licensed to october (69/77) - no candidate belongs to it
+6221088000346,none-owns,blanked,panthenol,2 %,el nile.,0100000193747,brand's other barcodes sit in a different block,-25,block 62210880 is licensed to october (69/77) - no candidate belongs to it
+6221088000346,none-owns,blanked,panthenol,5 %,el nile.,0100000193808,brand's other barcodes sit in a different block,-25,block 62210880 is licensed to october (69/77) - no candidate belongs to it
+6221088000346,none-owns,blanked,panthenol novex cream,50 g,novex,0100000193884,brand's other barcodes sit in a different block,-25,block 62210880 is licensed to october (69/77) - no candidate belongs to it
+6221088010598,resolved,KEPT,monomak,20 mg / 20 tablet,october pharma,0100000166000,company barcode 24 away; maker holds 1/1 of the 11-digit block,50,block 622108801 is licensed to october (30/34)
+6221088010598,resolved,blanked,monocolona sr,200 mg / 30 capsule,rameda,0100000165935,,0,block 622108801 is licensed to october (30/34)
+6221088010611,resolved,KEPT,monomak,40 mg / 20 tablet,october pharma,0100000166017,company barcode 24 away; maker holds 1/1 of the 11-digit block,50,block 622108801 is licensed to october (30/34)
+6221088010611,resolved,blanked,monoderma a15,10 vial,spring,0100000165942,,0,block 622108801 is licensed to october (30/34)
+6221088011113,undecided,blanked,lipidnorm,10 mg / 10 tablet,october pharma,0100000146835,company barcode 38 away; maker holds 1/1 of the 11-digit block,50,block 622108801 is licensed to october (30/34)
+6221088011113,undecided,blanked,lipidnorm co,10 mg / 10 mg / 10 tablet,october pharma,0100000146842,company barcode 38 away; maker holds 1/1 of the 11-digit block,50,block 622108801 is licensed to october (30/34)
+6221088021372,undecided,blanked,kiti,75 mg / 30 capsule,october pharma,0100000137444,company barcode 38 away; maker holds 2/2 of the 11-digit block,50,block 622108802 is licensed to october (24/27)
+6221088021372,undecided,blanked,kiti s.r,200 mg / 10 capsule,october pharma,0100000137451,company barcode 38 away; maker holds 2/2 of the 11-digit block,50,block 622108802 is licensed to october (24/27)
+6221094000835,undecided,blanked,omez,40 mg / 10 capsule,pharopharma,0100000186053,brand in same 8-digit block (1); company barcode 7 away; maker holds 1/1 of the 11-digit block,112,block 622109400 is licensed to pharopharma (15/15)
+6221094000835,undecided,blanked,omez,40 mg / 40 vial,pharopharma,0100000186077,brand in same 8-digit block (1); company barcode 7 away; maker holds 1/1 of the 11-digit block,112,block 622109400 is licensed to pharopharma (15/15)
+6221094038647,resolved,KEPT,pharofen,75 mg / 4 ampoule,pharopharma,0100000199473,brand in same 9-digit block (1); company barcode 68 away; maker holds 2/2 of the 10-digit block,105,block 622109403 is licensed to pharopharma (13/15)
+6221094038647,resolved,blanked,lepticure,400 mg / 10 capsule,pharopharma,0100000142967,brand in same 7-digit block (1); company barcode 68 away; maker holds 2/2 of the 10-digit block; brand's other barcodes sit in a different block,68,block 622109403 is licensed to pharopharma (13/15)
+6221094110077,undecided,blanked,monicort cream,10 g,pharopharma,0100000165850,company barcode 17 away; maker holds 3/3 of the 11-digit block,60,block 622109411 is licensed to pharopharma (16/16)
+6221094110077,undecided,blanked,monicort cream,20 g,pharopharma,0100000165867,company barcode 17 away; maker holds 3/3 of the 11-digit block,60,block 622109411 is licensed to pharopharma (16/16)
+6221094114129,identical-record,KEPT,virustat,5 %,pharopharma,0100000276228,brand in same 7-digit block (5); company barcode 198 away; maker holds 16/16 of the 9-digit block; brand's other barcodes sit in a different block,65,same product listed twice in the source data
+6221094114129,identical-record,blanked,virustat,5 %,pharopharma,0100000276235,brand in same 7-digit block (5); company barcode 198 away; maker holds 16/16 of the 9-digit block; brand's other barcodes sit in a different block,65,same product listed twice in the source data
+6221126000079,undecided,blanked,biorosuvin,10 mg / 28 tablet,saja pharmaceuticals,0100000031711,company barcode 17 away; maker holds 2/5 of the 11-digit block,45,block 622112600 is licensed to saja (16/25)
+6221126000079,undecided,blanked,biorosuvin,20 mg / 28 tablet,saja pharmaceuticals,0100000031728,company barcode 17 away; maker holds 2/5 of the 11-digit block,45,block 622112600 is licensed to saja (16/25)
+6221126000499,identical-record,KEPT,mupirocin saja,2 %,saja pharma,0100000169414,company barcode 30 away; maker holds 2/3 of the 11-digit block,41,same product listed twice in the source data
+6221126000499,identical-record,blanked,mupirocin saja,2 %,saja pharma,0100000169421,company barcode 30 away; maker holds 2/3 of the 11-digit block,41,same product listed twice in the source data
+6221151000990,resolved,KEPT,duvadilan,20 mg / 30 tablet,pharco,0100000077696,company barcode 37 away; maker holds 1/1 of the 11-digit block,50,block 622115100 is licensed to pharco (87/92)
+6221151000990,resolved,blanked,infacafin,10 mg / 10 vial,inad pharma,0100000125304,,0,block 622115100 is licensed to pharco (87/92)
+6221151002512,resolved,KEPT,vasonorm,5 mg / 10 tablet,pharco,0100000270547,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622115100 is licensed to pharco (87/92)
+6221151002512,resolved,blanked,kemagel amorphous sterile healing gel,15 g,multipharma,0100000135051,brand's other barcodes sit in a different block,-25,block 622115100 is licensed to pharco (87/92)
+6221151004691,resolved,KEPT,fawar fruit,6 sachet,pharco,0100000092286,company barcode 7 away; maker holds 3/3 of the 11-digit block,60,block 622115100 is licensed to pharco (87/92)
+6221151004691,resolved,blanked,tacho plus,30 mg / 24 tablet,challenge pharmaceutical,0100000250983,,0,block 622115100 is licensed to pharco (87/92)
+6221151454168,undecided,blanked,declophen fast,50 mg / 10 sachet,pharco,0100000065198,maker holds 5/5 of the 8-digit block,31,block 62211514 is licensed to pharco (5/5)
+6221151454168,undecided,blanked,declophen fast,50 mg / 30 sachet,pharco,0100000065204,maker holds 5/5 of the 8-digit block,31,block 62211514 is licensed to pharco (5/5)
+6221151485926,undecided,blanked,uricol,6 sachet,pharco,0100000267448,maker holds 1/1 of the 9-digit block,34,block 62211514 is licensed to pharco (5/5)
+6221151485926,undecided,blanked,uricol-n,6 sachet,pharco,0100000267455,maker holds 1/1 of the 9-digit block,34,block 62211514 is licensed to pharco (5/5)
+6221155081612,undecided,blanked,promax plus,20 g / 12 sachet,aglan pharma,0100000206966,,0,
+6221155081612,undecided,blanked,renmark,20 tablet,penta pharma,0100000215937,,0,
+6221155114525,undecided,blanked,fair and lovely cream,18 g,company,0100000090473,company barcode 37 away,10,
+6221155114525,undecided,blanked,melanofree cream,30 g,al rowad pharmaceutical industrial co.,0100000158401,,0,
+6221163000698,undecided,blanked,buscamol,20 tablet,delta pharma,0100000037348,company barcode 99 away; maker holds 7/7 of the 10-digit block,47,block 622116300 is licensed to delta (65/65)
+6221163000698,undecided,blanked,massagil top. spray,60 ml,delta pharma,0100000155288,company barcode 99 away; maker holds 7/7 of the 10-digit block,47,block 622116300 is licensed to delta (65/65)
+6221163010215,undecided,blanked,zoxidel,2 g,delta pharma,0100000287668,company barcode 54 away; maker holds 4/4 of the 10-digit block,47,block 622116301 is licensed to delta (33/33)
+6221163010215,undecided,blanked,zoxidel,500 mg,delta pharma,0100000287682,company barcode 54 away; maker holds 4/4 of the 10-digit block,47,block 622116301 is licensed to delta (33/33)
+6221163015227,undecided,blanked,flunzapine,12 mg / 25 mg / 20 capsule,delta pharma,0100000097939,company barcode 62 away; maker holds 2/2 of the 11-digit block,50,block 622116301 is licensed to delta (33/33)
+6221163015227,undecided,blanked,flunzapine,6 mg / 50 mg / 20 capsule,delta pharma,0100000097960,company barcode 62 away; maker holds 2/2 of the 11-digit block,50,block 622116301 is licensed to delta (33/33)
+6221163015739,undecided,blanked,dekadel,200 mg / 20 tablet,delta pharma,0100000065655,company barcode 17 away; maker holds 1/1 of the 11-digit block,60,block 622116301 is licensed to delta (33/33)
+6221163015739,undecided,blanked,dekadel,200 mg / 5 ml,delta pharma,0100000065662,company barcode 17 away; maker holds 1/1 of the 11-digit block,60,block 622116301 is licensed to delta (33/33)
+6221172001068,identical-record,KEPT,mastosytex,0.025 %,sigma tec,0100000155455,company barcode 17 away; maker holds 1/1 of the 11-digit block,60,same product listed twice in the source data
+6221172001068,identical-record,blanked,mastosytex,0.025 %,sigma tec,0100000155462,company barcode 17 away; maker holds 1/1 of the 11-digit block,60,same product listed twice in the source data
+6221172002034,undecided,blanked,sigmacortin,500 mg,sigma,0100000234655,company barcode 24 away; maker holds 3/4 of the 11-digit block,43,block 622117200 is licensed to sigma (37/38)
+6221172002034,undecided,blanked,sigmaprofen,0.03 %,sigma tec,0100000234754,company barcode 24 away; maker holds 3/4 of the 11-digit block,43,block 622117200 is licensed to sigma (37/38)
+6221180000855,undecided,blanked,sulperazon,1.5 g,pfizer,0100000247266,company barcode 7 away; maker holds 7/8 of the 11-digit block,56,block 622118000 is licensed to pfizer (46/50)
+6221180000855,undecided,blanked,sulperazon,1.5 mg / 1 vial,pfizer,0100000247273,company barcode 7 away; maker holds 7/8 of the 11-digit block,56,block 622118000 is licensed to pfizer (46/50)
+6221508014212,resolved,KEPT,paracetamol-mup,500 mg / 20 tablet,mup,0100000194539,company barcode 198 away; maker holds 3/4 of the 10-digit block,40,block 622150801 is licensed to mup (29/42)
+6221508014212,resolved,blanked,paracetamol-adco,1 g / 20 tablet,arab drug company (adco),0100000194461,company barcode 99 away; maker holds 1/4 of the 10-digit block; brand's other barcodes sit in a different block,3,block 622150801 is licensed to mup (29/42)
+6221508018128,resolved,KEPT,dolcyl,2 mg / 30 tablet,mup,0100000073810,brand in same 10-digit block (2); brand barcode 99 away; maker holds 5/6 of the 10-digit block,118,block 622150801 is licensed to mup (29/42)
+6221508018128,resolved,blanked,vardarict,10 mg / 4 tablet,egyphar,0100000269978,,0,block 622150801 is licensed to mup (29/42)
+6221508165914,identical-record,KEPT,insulinagypt 70/30,100 iu / 100 vial,mup,0100000126752,maker holds 1/1 of the 10-digit block,37,same product listed twice in the source data
+6221508165914,identical-record,blanked,insulinagypt 70/30,100 iu / 100 vial,mup,0100000126769,maker holds 1/1 of the 10-digit block,37,same product listed twice in the source data
+6221508200622,resolved,KEPT,dispercam,0.5 %,mup,0100000073049,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622150820 is licensed to mup (3/6)
+6221508200622,resolved,blanked,feldene,0.5 %,pfizer,0100000092521,maker holds 1/174 of the 7-digit block; brand's other barcodes sit in a different block,-22,block 622150820 is licensed to mup (3/6)
+6221508240314,identical-record,KEPT,miconaz,2 %,mup,0100000162644,brand in same 8-digit block (1); company barcode 99 away; maker holds 3/3 of the 10-digit block,99,same product listed twice in the source data
+6221508240314,identical-record,blanked,miconaz,2 %,mup,0100000162675,brand in same 8-digit block (1); company barcode 99 away; maker holds 3/3 of the 10-digit block,99,same product listed twice in the source data
+6221508518420,undecided,blanked,flagellat forte,200 mg / 5 ml,mup,0100000095843,maker holds 28/31 of the 9-digit block,31,block 622150851 is licensed to mup (28/31)
+6221508518420,undecided,blanked,flagellat forte,500 mg / 20 tablet,mup,0100000095850,maker holds 28/31 of the 9-digit block,31,block 622150851 is licensed to mup (28/31)
+6222001401080,resolved,KEPT,colovatil,30 tablet,mash premiere,0100000056592,company barcode 17 away; maker holds 1/1 of the 11-digit block,60,block 622200140 is licensed to mash (128/142)
+6222001401080,resolved,blanked,clovacort,0.05 %,european egyptian pharm. ind.,0100000054437,brand's other barcodes sit in a different block,-25,block 622200140 is licensed to mash (128/142)
+6222001401202,resolved,KEPT,mesala,400 mg / 50 capsule,mash premiere,0100000160862,company barcode 13 away; maker holds 2/2 of the 11-digit block,60,block 622200140 is licensed to mash (128/142)
+6222001401202,resolved,blanked,mesalajed,400 mg / 10 tablet,jedco int. co. for pharmaceuticals,0100000160879,,0,block 622200140 is licensed to mash (128/142)
+6222001401530,undecided,blanked,convagran,100 mg / 30 capsule,mash premiere,0100000058084,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,block 622200140 is licensed to mash (128/142)
+6222001401530,undecided,blanked,convagran,25 mg / 30 capsule,mash premiere,0100000058091,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,block 622200140 is licensed to mash (128/142)
+6222001402308,undecided,blanked,lipidalon,1 mg / 30 tablet,mash premiere,0100000146804,brand in same 10-digit block (1); brand barcode 16 away; maker holds 1/3 of the 11-digit block,132,block 622200140 is licensed to mash (128/142)
+6222001402308,undecided,blanked,lipidalon,4 mg / 30 tablet,mash premiere,0100000146828,brand in same 10-digit block (1); brand barcode 16 away; maker holds 1/3 of the 11-digit block,132,block 622200140 is licensed to mash (128/142)
+6222001402858,undecided,blanked,dapilart,10 mg / 14 tablet,mash premier,0100000064108,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622200140 is licensed to mash (128/142)
+6222001402858,undecided,blanked,dapilart,10 mg / 28 tablet,mash premier,0100000064115,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622200140 is licensed to mash (128/142)
+6222001402933,undecided,blanked,cemicresto,20 mg / 14 tablet,mash premiere,0100000046302,brand in same 9-digit block (2); company barcode 31 away; maker holds 1/1 of the 11-digit block,108,block 622200140 is licensed to mash (128/142)
+6222001402933,undecided,blanked,cemicresto,20 mg / 28 tablet,mash premiere,0100000046319,brand in same 9-digit block (2); company barcode 31 away; maker holds 1/1 of the 11-digit block,108,block 622200140 is licensed to mash (128/142)
+6222001407853,resolved,KEPT,mash vimto gel,50 g,mash premiere,0100000155233,brand in same 9-digit block (1); company barcode 24 away; maker holds 2/3 of the 11-digit block,99,block 622200140 is licensed to mash (128/142)
+6222001407853,resolved,blanked,femto oral spray,60 ml,mega pharma group,0100000093085,,0,block 622200140 is licensed to mash (128/142)
+6222003456354,probable,KEPT,methotrexate,50 mg / 50 vial,acdima international trading,0100000161470,brand in same 7-digit block (1); maker holds 1/3 of the 9-digit block; brand's other barcodes sit in a different block,38,
+6222003456354,probable,blanked,methotrexate,2.5 mg / 100 tablet,s.m. pharma,0100000161418,brand in same 7-digit block (1); maker holds 1/141 of the 7-digit block; brand's other barcodes sit in a different block,24,
+6222003701348,resolved,KEPT,primox,7.5 mg / 14 tablet,schwarz,0100000205464,brand in same 11-digit block (1); brand barcode 17 away; maker holds 1/7 of the 11-digit block,133,
+6222003701348,resolved,blanked,primolut-nor,10 mg / 30 tablet,bayer healthcare,0100000205419,,0,
+6222003701539,resolved,KEPT,lorano,10 mg / 20 tablet,hexal egypt s.a.e.,0100000149225,brand in same 10-digit block (1); brand barcode 61 away; maker holds 3/4 of the 11-digit block,119,
+6222003701539,resolved,blanked,loranovil,8 mg / 20 tablet,copad pharma,0100000149256,,0,
+6222003701775,resolved,KEPT,dumozol,125 mg / 5 ml,alpharma-denmark,0100000077207,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/6 of the 11-digit block,134,
+6222003701775,resolved,blanked,andoflozin xr,25 mg / 1000 mg / 20 tablet,andalous pharma,0100000013151,brand's other barcodes sit in a different block,-25,
+6222006500238,resolved,KEPT,multisanostol iron,120 ml,chemipharm,0100000169230,company barcode 7 away; maker holds 3/4 of the 11-digit block,53,block 622200650 is licensed to chemipharm (102/111)
+6222006500238,resolved,blanked,multi enzyme formula,60 tablet,puritans pride,0100000169063,,0,block 622200650 is licensed to chemipharm (102/111)
+6222006500764,undecided,blanked,kemprost,0.4 mg / 20 capsule,chemipharm,0100000135426,company barcode 24 away; maker holds 4/4 of the 11-digit block,50,block 622200650 is licensed to chemipharm (102/111)
+6222006500764,undecided,blanked,kemprost sr,0.4 mg / 10 capsule,chemipharm,0100000135433,company barcode 24 away; maker holds 4/4 of the 11-digit block,50,block 622200650 is licensed to chemipharm (102/111)
+6222006500900,resolved,KEPT,power cold & flu,20 tablet,chemipharm,0100000203309,company barcode 6 away; maker holds 6/6 of the 11-digit block,60,block 622200650 is licensed to chemipharm (102/111)
+6222006500900,resolved,blanked,powerecta,10 mg / 4 tablet,eva pharma,0100000203330,maker holds 1/402 of the 6-digit block; brand's other barcodes sit in a different block,-25,block 622200650 is licensed to chemipharm (102/111)
+6222006501433,resolved,KEPT,coloverin sr,200 mg / 30 capsule,chemipharm,0100000056646,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 622200650 is licensed to chemipharm (102/111)
+6222006501433,resolved,blanked,codiclyptol,20 capsule,penta pharma-egypt,0100000055328,brand's other barcodes sit in a different block,-25,block 622200650 is licensed to chemipharm (102/111)
+6222006502386,undecided,blanked,gastrotidine,20 mg / 2 ml / 3 ampoule,chemipharm,0100000104880,company barcode 7 away; maker holds 4/5 of the 11-digit block,55,block 622200650 is licensed to chemipharm (102/111)
+6222006502386,undecided,blanked,gastrotidine,20 mg / 6 ampoule,chemipharm,0100000104897,company barcode 7 away; maker holds 4/5 of the 11-digit block,55,block 622200650 is licensed to chemipharm (102/111)
+6222006503437,identical-record,KEPT,notussil,4 mg,chemipharm,0100000180303,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,same product listed twice in the source data
+6222006503437,identical-record,blanked,notussil,4 mg,chemipharm,0100000180310,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,same product listed twice in the source data
+6222008000064,undecided,blanked,l-arginine,3000 mg / 90 tablet,natrol,0100000138687,,0,
+6222008000064,undecided,blanked,l-arginine mepaco,1000 mg / 60 tablet,mepaco,0100000138700,,0,
+6222010610800,resolved,KEPT,panadol cold & flu day,24 tablet,glaxo smithkline,0100000193150,company barcode 13 away; maker holds 2/4 of the 10-digit block,44,block 622201061 is licensed to glaxo (6/9)
+6222010610800,resolved,blanked,prucasoft,2 mg / 14 tablet,marcyrl,0100000208670,brand's other barcodes sit in a different block,-25,block 622201061 is licensed to glaxo (6/9)
+6222010670354,none-owns,blanked,lidocaine,1 % / 1 ampoule,otsuka,0100000144442,maker holds 12/168 of the 6-digit block; brand's other barcodes sit in a different block,-24,block 62220106 is licensed to alexandria (10/16) - no candidate belongs to it
+6222010670354,none-owns,blanked,lidocaine,2 % / 1 ampoule,otsuka,0100000144510,maker holds 12/168 of the 6-digit block; brand's other barcodes sit in a different block,-24,block 62220106 is licensed to alexandria (10/16) - no candidate belongs to it
+6222012400645,undecided,blanked,diomacte,10 sachet,medizen pharmaceutical industries,0100000072608,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622201240 is licensed to medizen (37/38)
+6222012400645,undecided,blanked,diomacte,1000 mg / 5 ml,medizen pharmaceutical industries,0100000072615,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622201240 is licensed to medizen (37/38)
+6222019600048,none-owns,blanked,azura topical cream,50 g,azur pharmaceuticals,0100000024188,,0,block 622201960 is licensed to infinity (18/30) - no candidate belongs to it
+6222019600048,none-owns,blanked,hillan massage cream,50 g,gold pharm,0100000119792,,0,block 622201960 is licensed to infinity (18/30) - no candidate belongs to it
+6223000013205,resolved,KEPT,loral,30 mg / 10 capsule,pharco,0100000149218,company barcode 6 away; maker holds 2/2 of the 11-digit block,60,block 622300001 is licensed to pharco (97/107)
+6223000013205,resolved,blanked,lora,15 sachet,essence pharma,0100000149171,,0,block 622300001 is licensed to pharco (97/107)
+6223000013755,none-owns,blanked,duspatalin,135 mg / 50 tablet,abbott laboratories,0100000077665,maker holds 4/260 of the 7-digit block,3,block 622300001 is licensed to pharco (97/107) - no candidate belongs to it
+6223000013755,none-owns,blanked,formage massage cream,100 g,united international pharma,0100000099742,,0,block 622300001 is licensed to pharco (97/107) - no candidate belongs to it
+6223000170557,resolved,KEPT,neofloxin,400 mg / 16 tablet,alexandria,0100000173947,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,block 622300017 is licensed to alexandria (93/99)
+6223000170557,resolved,blanked,endlixaban,5 mg / 30 tablet,atco pharma,0100000083093,brand in same 6-digit block (3); maker holds 30/2341 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622300017 is licensed to alexandria (93/99)
+6223000170748,undecided,blanked,nassar 12,96 tablet,alexandria,0100000172131,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622300017 is licensed to alexandria (93/99)
+6223000170748,undecided,blanked,nassar,8 tablet,alexandria,0100000172148,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622300017 is licensed to alexandria (93/99)
+6223000173138,resolved,KEPT,mepecaine-l 50 carpules,,alexandria,0100000160275,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622300017 is licensed to alexandria (93/99)
+6223000173138,resolved,blanked,mepaclind,100 mg,mepaco,0100000159880,brand in same 6-digit block (2); maker holds 81/2341 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622300017 is licensed to alexandria (93/99)
+6223000471579,undecided,blanked,mulone c,20 tablet,atos pharma,0100000169001,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300047 is licensed to atos (43/46)
+6223000471579,undecided,blanked,mulone syrup,60 ml,atos pharma,0100000169025,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300047 is licensed to atos (43/46)
+6223001680246,undecided,blanked,domaco camomile drink,150 g,sami and co.,0100000074381,,0,
+6223001680246,undecided,blanked,domaco herbal drink,150 g,sami and co.,0100000074398,,0,
+6223002140299,resolved,KEPT,targofloxin,750 mg / 5 tablet,global napi pharmaceuticals,0100000252161,brand in same 9-digit block (1); company barcode 17 away; maker holds 2/2 of the 11-digit block,118,block 622300214 is licensed to global (158/194)
+6223002140299,resolved,blanked,targozym,20 tablet,biomed,0100000252215,,0,block 622300214 is licensed to global (158/194)
+6223002141043,undecided,blanked,cobalo nerv,300 mg / 30 tablet,global napi pharmaceuticals,0100000055083,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002141043,undecided,blanked,cobalo nerv,600 mg / 30 tablet,global napi pharmaceuticals,0100000055090,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002142248,identical-record,KEPT,alerid,10 mg / 20 tablet,global napi pharmaceuticals,0100000006610,brand in same 6-digit block (2); company barcode 38 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,65,same product listed twice in the source data
+6223002142248,identical-record,blanked,alerid,10 mg / 20 tablet,global napi pharmaceuticals,0100000006627,brand in same 6-digit block (2); company barcode 38 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,65,same product listed twice in the source data
+6223002142330,undecided,blanked,sinopril,10 mg / 30 tablet,global napi pharmaceuticals,0100000236314,brand in same 9-digit block (2); company barcode 44 away; maker holds 1/2 of the 11-digit block,95,block 622300214 is licensed to global (158/194)
+6223002142330,undecided,blanked,sinopril,20 mg / 10 tablet,global napi pharmaceuticals,0100000236321,brand in same 9-digit block (2); company barcode 44 away; maker holds 1/2 of the 11-digit block,95,block 622300214 is licensed to global (158/194)
+6223002142989,undecided,blanked,solpadol,2.5 mg / 1 tablet,global napi pharmaceuticals,0100000240632,company barcode 20 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002142989,undecided,blanked,solpadol,5 mg / 1 tablet,global napi pharmaceuticals,0100000240649,company barcode 20 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002144518,resolved,KEPT,kerella oint,15 g,global napi pharmaceuticals,0100000135938,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002144518,resolved,blanked,flabu,40 mg,delta pharma,0100000095782,maker holds 1/2341 of the 6-digit block; brand's other barcodes sit in a different block,-25,block 622300214 is licensed to global (158/194)
+6223002145256,resolved,KEPT,globaprop,30 mg / 5 ml,global napi pharmaceuticals,0100000109175,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002145256,resolved,blanked,respidep,20 tablet,globe international pharmaceuticals,0100000216712,maker holds 3/2341 of the 6-digit block; brand's other barcodes sit in a different block,-25,block 622300214 is licensed to global (158/194)
+6223002145980,resolved,KEPT,napizole,20 mg / 14 capsule,global napi pharmaceuticals,0100000171622,brand in same 9-digit block (2); company barcode 7 away; maker holds 3/4 of the 11-digit block,111,block 622300214 is licensed to global (158/194)
+6223002145980,resolved,blanked,protopan,40 mg / 21 capsule,pharopharma,0100000208304,brand's other barcodes sit in a different block,-25,block 622300214 is licensed to global (158/194)
+6223002146024,none-owns,blanked,muco sr,75 mg / 20 capsule,stada,0100000168660,company barcode 7 away; maker holds 1/3 of the 11-digit block,43,block 622300214 is licensed to global (158/194) - no candidate belongs to it
+6223002146024,none-owns,blanked,mucobroxol,75 mg / 20 capsule,delta pharma,0100000168684,maker holds 1/2341 of the 6-digit block,0,block 622300214 is licensed to global (158/194) - no candidate belongs to it
+6223002146222,undecided,blanked,ennervita,14 capsule,global napi pharmaceuticals,0100000083383,company barcode 17 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002146222,undecided,blanked,ennervita rich,30 capsule,global napi pharmaceuticals,0100000083413,company barcode 17 away; maker holds 2/2 of the 11-digit block,60,block 622300214 is licensed to global (158/194)
+6223002148387,resolved,KEPT,terbin,1 %,global napi pharmaceuticals,0100000254370,brand in same 9-digit block (1); company barcode 61 away; maker holds 5/15 of the 10-digit block,88,block 622300214 is licensed to global (158/194)
+6223002148387,resolved,blanked,terbinajed,1 %,jedco int. co. for pharmaceuticals,0100000254424,,0,block 622300214 is licensed to global (158/194)
+6223002211012,undecided,blanked,cyncholine,20 capsule,mepaco,0100000062036,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002211012,undecided,blanked,cyncholine plus,20 capsule,mepaco,0100000062043,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002211081,resolved,KEPT,mepafuran,100 mg / 20 capsule,mepaco,0100000160138,brand in same 9-digit block (1); company barcode 14 away; maker holds 5/5 of the 11-digit block,118,block 622300221 is licensed to mepaco (81/85)
+6223002211081,resolved,blanked,mepa-furan,100 mg / 20 capsule,mepaco,0100000159835,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212033,undecided,blanked,inflacam,10 mg / 20 capsule,mepaco,0100000125823,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622300221 is licensed to mepaco (81/85)
+6223002212033,undecided,blanked,inflacam,10 mg / 20 tablet,mepaco,0100000125830,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622300221 is licensed to mepaco (81/85)
+6223002212095,undecided,blanked,mepacofen,100 mg / 20 capsule,mepaco,0100000159941,company barcode 6 away; maker holds 3/3 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212095,undecided,blanked,mepacofen,25 mg / 20 tablet,mepaco,0100000159965,company barcode 6 away; maker holds 3/3 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212163,undecided,blanked,mepabrufen,20 tablet,mepaco,0100000159842,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212163,undecided,blanked,mepabrufen,500 mg / 5 suppository,mepaco,0100000159866,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212262,resolved,KEPT,losartan,100 mg / 14 tablet,mepaco,0100000149584,company barcode 17 away; maker holds 3/3 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622300221 is licensed to mepaco (81/85)
+6223002212262,resolved,blanked,losartan bluepharma,100 mg / 10 tablet,noor scientific & trade,0100000149614,,0,block 622300221 is licensed to mepaco (81/85)
+6223002212422,resolved,KEPT,irbesartan,150 mg / 14 tablet,mepaco,0100000127827,brand in same 9-digit block (1); company barcode 14 away; maker holds 2/2 of the 11-digit block,118,block 622300221 is licensed to mepaco (81/85)
+6223002212422,resolved,blanked,co-irbesartan,150 mg / 12.5 mg / 14 tablet,mepaco,0100000054673,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212545,resolved,KEPT,yeast mepaco,60 tablet,mepaco,0100000283615,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212545,resolved,blanked,khamera,60 tablet,dr. khairy company for export,0100000136676,maker holds 3/698 of the 7-digit block; brand's other barcodes sit in a different block,-22,block 622300221 is licensed to mepaco (81/85)
+6223002212552,resolved,KEPT,antox,30 tablet,mepaco,0100000015100,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212552,resolved,blanked,influvac tetra,1,multipharma,0100000125977,maker holds 6/2341 of the 6-digit block,0,block 622300221 is licensed to mepaco (81/85)
+6223002212583,resolved,KEPT,folic acid,500 mcg / 20 tablet,mepaco,0100000098691,company barcode 7 away; maker holds 5/5 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622300221 is licensed to mepaco (81/85)
+6223002212583,resolved,blanked,folicap,2.5 mg / 24 capsule,pharco,0100000098769,maker holds 97/2341 of the 6-digit block; brand's other barcodes sit in a different block,-24,block 622300221 is licensed to mepaco (81/85)
+6223002212613,resolved,KEPT,super cal zinc,20 tablet,mepaco,0100000248171,company barcode 7 away; maker holds 3/3 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002212613,resolved,blanked,super omega,30 capsule,novell pharma,0100000248287,maker holds 24/2341 of the 6-digit block; brand's other barcodes sit in a different block,-25,block 622300221 is licensed to mepaco (81/85)
+6223002214532,resolved,KEPT,mepaphage xr,850 mg / 30 tablet,mepaco,0100000160190,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622300221 is licensed to mepaco (81/85)
+6223002214532,resolved,blanked,mepaphage,500 mg / 30 tablet,mepaco,0100000160176,company barcode 7 away; maker holds 3/3 of the 11-digit block,60,block 622300221 is licensed to mepaco (81/85)
+6223002450503,resolved,KEPT,nitora,30 tablet,eva pharma,0100000178058,company barcode 37 away; maker holds 2/2 of the 11-digit block,50,block 622300245 is licensed to eva (100/100)
+6223002450503,resolved,blanked,maddomor eye contour cream,30 g,loxymore pharma,0100000151754,,0,block 622300245 is licensed to eva (100/100)
+6223002571093,undecided,blanked,ketoprek,1 mg,borg,0100000136393,brand in same 9-digit block (1); company barcode 31 away; maker holds 2/2 of the 11-digit block,108,block 622300257 is licensed to borg (86/87)
+6223002571093,undecided,blanked,ketoprek,2.5 %,borg,0100000136416,brand in same 9-digit block (1); company barcode 31 away; maker holds 2/2 of the 11-digit block,108,block 622300257 is licensed to borg (86/87)
+6223002571093,undecided,blanked,dexketoprofen,25 mg / 20 tablet,bahrain pharma,0100000069448,duplicate row,0,block 622300257 is licensed to borg (86/87)
+6223002572021,undecided,blanked,sun-clinic spf 50+ cream,50 g,borg,0100000247433,company barcode 7 away; maker holds 6/6 of the 11-digit block,60,block 622300257 is licensed to borg (86/87)
+6223002572021,undecided,blanked,sun-clinic spf 90 cream,50 g,borg,0100000247457,company barcode 7 away; maker holds 6/6 of the 11-digit block,60,block 622300257 is licensed to borg (86/87)
+6223002641291,identical-record,KEPT,ceftriaxone-sandoz,500 mg / 500 vial,novartis,0100000045879,brand in same 10-digit block (3); brand barcode 23 away; maker holds 1/1 of the 11-digit block,126,block 622300264 is licensed to novartis (77/115)
+6223002641291,identical-record,blanked,ceftriaxone-sandoz,500 mg / 500 vial,novartis,0100000045886,brand in same 10-digit block (3); brand barcode 23 away; maker holds 1/1 of the 11-digit block,126,block 622300264 is licensed to novartis (77/115)
+6223002641291,identical-record,blanked,ceftriaxone-sedico,500 mg / 500 vial,sedico,0100000045916,duplicate row,0,block 622300264 is licensed to novartis (77/115)
+6223002641741,none-owns,blanked,locacorten vioform cr,10 g,chemipharm,0100000148327,company barcode 7 away; maker holds 2/6 of the 11-digit block,43,block 622300264 is licensed to novartis (77/115) - no candidate belongs to it
+6223002641741,none-owns,blanked,locarten,0.02 %,chemipharm,0100000148358,company barcode 7 away; maker holds 2/6 of the 11-digit block,43,block 622300264 is licensed to novartis (77/115) - no candidate belongs to it
+6223002642168,resolved,KEPT,exforge,5 mg / 160 mg / 14 tablet,novartis,0100000089224,brand in same 11-digit block (1); brand barcode 7 away; maker holds 5/5 of the 11-digit block,155,block 622300264 is licensed to novartis (77/115)
+6223002642168,resolved,blanked,exforge hct,5 mg / 160 mg / 12.5 mg / 14 tablet,novartis,0100000089248,company barcode 7 away; maker holds 5/5 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622300264 is licensed to novartis (77/115)
+6223002971374,undecided,blanked,amadol,100 mg / 2 ml / 3 ampoule,adwia,0100000009932,company barcode 30 away; maker holds 2/2 of the 11-digit block,50,block 622300297 is licensed to adwia (77/80)
+6223002971374,undecided,blanked,amadol,100 mg / 10 tablet,adwia,0100000009949,company barcode 30 away; maker holds 2/2 of the 11-digit block,50,block 622300297 is licensed to adwia (77/80)
+6223002972609,none-owns,blanked,stomigas,40 mg / 1100 mg / 20 capsule,novell pharma,0100000245330,brand in same 6-digit block (1); maker holds 24/2341 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622300297 is licensed to adwia (77/80) - no candidate belongs to it
+6223002972609,none-owns,blanked,coloverin a,30 tablet,chemipharm,0100000056615,maker holds 3/698 of the 7-digit block,3,block 622300297 is licensed to adwia (77/80) - no candidate belongs to it
+6223002972777,resolved,KEPT,randil,10 mg / 30 tablet,adwia,0100000212486,brand in same 9-digit block (1); maker holds 5/5 of the 10-digit block,95,block 622300297 is licensed to adwia (77/80)
+6223002972777,resolved,blanked,doxiproct rectal oint,30 g,om-switzerland,0100000075517,,0,block 622300297 is licensed to adwia (77/80)
+6223002976362,resolved,KEPT,mirage,1 g / 1 vial,adwia,0100000164082,brand in same 9-digit block (1); company barcode 31 away; maker holds 2/2 of the 11-digit block,108,block 622300297 is licensed to adwia (77/80)
+6223002976362,resolved,blanked,mirage cream,50 g,prima pharm,0100000164105,,0,block 622300297 is licensed to adwia (77/80)
+6223002977413,undecided,blanked,adwiflam,50 mg / 20 capsule,adwia,0100000004210,brand in same 9-digit block (5); company barcode 31 away; maker holds 2/2 of the 11-digit block,108,block 622300297 is licensed to adwia (77/80)
+6223002977413,undecided,blanked,adwiflam,50 mg / 30 capsule,adwia,0100000004227,brand in same 9-digit block (5); company barcode 31 away; maker holds 2/2 of the 11-digit block,108,block 622300297 is licensed to adwia (77/80)
+6223002977949,none-owns,blanked,thiodio,600 mg / 30 capsule,mash premiere,0100000255520,maker holds 1/80 of the 9-digit block,9,block 622300297 is licensed to adwia (77/80) - no candidate belongs to it
+6223002977949,none-owns,blanked,dozova alpha lipoic acid,600 mg / 30 tablet,zeta pharma,0100000075722,,0,block 622300297 is licensed to adwia (77/80) - no candidate belongs to it
+6223003203085,resolved,KEPT,levepex,500 mg / 30 tablet,multi-apex,0100000143568,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622300320 is licensed to multi (138/160)
+6223003203085,resolved,blanked,traviguard,200 mg / 20 tablet,trend pharm,0100000260098,,0,block 622300320 is licensed to multi (138/160)
+6223003203115,resolved,KEPT,levepex,750 mg / 30 tablet,multi-apex,0100000143575,brand in same 10-digit block (1); brand barcode 37 away; maker holds 10/11 of the 10-digit block,120,block 622300320 is licensed to multi (138/160)
+6223003203115,resolved,blanked,moxidegrin,0.5 %,delta grand pharma,0100000168127,maker holds 1/2341 of the 6-digit block,0,block 622300320 is licensed to multi (138/160)
+6223003208196,probable,KEPT,diacurimap plus,10 mg / 5 mg / 30 tablet,multi-apex,0100000070680,brand in same 10-digit block (1); brand barcode 30 away; maker holds 9/15 of the 10-digit block,113,block 622300320 is licensed to multi (138/160)
+6223003208196,probable,blanked,diacurimap,10 mg / 30 tablet,multi-apex,0100000070666,brand in same 9-digit block (1); company barcode 30 away; maker holds 9/15 of the 10-digit block,95,block 622300320 is licensed to multi (138/160)
+6223003270025,undecided,blanked,atacand,8 mg / 14 tablet,astra zeneca,0100000019115,brand in same 11-digit block (2); brand barcode 7 away; maker holds 8/8 of the 11-digit block,155,block 622300327 is licensed to astra (36/41)
+6223003270025,undecided,blanked,atacand,8 mg / 28 tablet,astra zeneca,0100000019122,brand in same 11-digit block (2); brand barcode 7 away; maker holds 8/8 of the 11-digit block,155,block 622300327 is licensed to astra (36/41)
+6223003270360,none-owns,blanked,symbicort 160,4.5 mcg / 60,healthy family,0100000250020,brand in same 10-digit block (1); company barcode 21 away; maker holds 1/4 of the 11-digit block,95,block 622300327 is licensed to astra (36/41) - no candidate belongs to it
+6223003270360,none-owns,blanked,symbicort 80,4.5 mcg / 60,healthy family,0100000250044,company barcode 21 away; maker holds 1/4 of the 11-digit block,31,block 622300327 is licensed to astra (36/41) - no candidate belongs to it
+6223003570040,undecided,blanked,haloperidol,10 mg,marcyrl co.,0100000114964,company barcode 21 away; maker holds 4/6 of the 11-digit block,41,block 622300357 is licensed to marcyrl (173/204)
+6223003570040,undecided,blanked,haloperidol,5 mg / 5 ampoule,marcyrl co.,0100000114971,company barcode 21 away; maker holds 4/6 of the 11-digit block,41,block 622300357 is licensed to marcyrl (173/204)
+6223003570248,undecided,blanked,evastine,10 mg / 20 tablet,marcyrl co.,0100000088432,company barcode 24 away; maker holds 5/7 of the 11-digit block,42,block 622300357 is licensed to marcyrl (173/204)
+6223003570248,undecided,blanked,evastine,5 mg / 5 ml,marcyrl co.,0100000088449,company barcode 24 away; maker holds 5/7 of the 11-digit block,42,block 622300357 is licensed to marcyrl (173/204)
+6223003570408,resolved,KEPT,molivart,5 mg / 160 mg / 14 tablet,marcyrl co.,0100000165652,brand in same 9-digit block (1); company barcode 16 away; maker holds 6/6 of the 11-digit block,118,block 622300357 is licensed to marcyrl (173/204)
+6223003570408,resolved,blanked,butaximark,1 %,marcyrl co.,0100000037553,company barcode 16 away; maker holds 6/6 of the 11-digit block,60,block 622300357 is licensed to marcyrl (173/204)
+6223003570422,undecided,blanked,haloperidol retard,100 mg / 100 ampoule,marcyrl co.,0100000114988,company barcode 17 away; maker holds 6/6 of the 11-digit block,60,block 622300357 is licensed to marcyrl (173/204)
+6223003570422,undecided,blanked,haloperidol retard,50 mg / 50 ampoule,marcyrl co.,0100000114995,company barcode 17 away; maker holds 6/6 of the 11-digit block,60,block 622300357 is licensed to marcyrl (173/204)
+6223003570552,identical-record,KEPT,clerovate,0.05 %,marcyrl co.,0100000053713,company barcode 7 away; maker holds 6/8 of the 11-digit block,53,same product listed twice in the source data
+6223003570552,identical-record,blanked,clerovate,0.05 %,marcyrl co.,0100000053720,company barcode 7 away; maker holds 6/8 of the 11-digit block,53,same product listed twice in the source data
+6223003570811,resolved,KEPT,tebofortin,80 mg / 30 tablet,marcyrl co.,0100000252888,brand in same 9-digit block (2); company barcode 62 away; maker holds 1/2 of the 11-digit block,95,block 622300357 is licensed to marcyrl (173/204)
+6223003570811,resolved,blanked,tebofortin forte,80 mg / 30 tablet,marcyrl co.,0100000252895,company barcode 62 away; maker holds 1/2 of the 11-digit block,37,block 622300357 is licensed to marcyrl (173/204)
+6223003571207,none-owns,blanked,gemoxacin,320 mg / 5 tablet,dawaa pharma,0100000105665,,0,block 622300357 is licensed to marcyrl (173/204) - no candidate belongs to it
+6223003571207,none-owns,blanked,gemoxacin,320 mg / 7 tablet,dawaa pharma,0100000105672,,0,block 622300357 is licensed to marcyrl (173/204) - no candidate belongs to it
+6223003571382,undecided,blanked,rispadex,2 mg / 20 tablet,marcyrl co.,0100000220306,brand in same 9-digit block (1); company barcode 23 away; maker holds 5/6 of the 11-digit block,103,block 622300357 is licensed to marcyrl (173/204)
+6223003571382,undecided,blanked,rispadex,3 mg / 30 tablet,marcyrl co.,0100000220313,brand in same 9-digit block (1); company barcode 23 away; maker holds 5/6 of the 11-digit block,103,block 622300357 is licensed to marcyrl (173/204)
+6223003571429,resolved,KEPT,lentojeston,250 mg / 250 ampoule,marcyrl co.,0100000142752,company barcode 21 away; maker holds 3/4 of the 11-digit block,43,block 622300357 is licensed to marcyrl (173/204)
+6223003571429,resolved,blanked,mixo tetra,20 capsule,tetra pharm,0100000164747,,0,block 622300357 is licensed to marcyrl (173/204)
+6223003571597,undecided,blanked,fortrustep,30 mg / 6 tablet,marcyrl co.,0100000100257,company barcode 6 away; maker holds 2/3 of the 11-digit block,51,block 622300357 is licensed to marcyrl (173/204)
+6223003571597,undecided,blanked,fortrustep,60 mg / 6 tablet,marcyrl co.,0100000100264,company barcode 6 away; maker holds 2/3 of the 11-digit block,51,block 622300357 is licensed to marcyrl (173/204)
+6223003571658,undecided,blanked,sycocetam,1000 mg / 20 tablet,marcyrl co.,0100000249826,brand in same 9-digit block (1); company barcode 24 away; maker holds 3/4 of the 11-digit block,101,block 622300357 is licensed to marcyrl (173/204)
+6223003571658,undecided,blanked,sycocetam,100 mg,marcyrl co.,0100000249833,brand in same 9-digit block (1); company barcode 24 away; maker holds 3/4 of the 11-digit block,101,block 622300357 is licensed to marcyrl (173/204)
+6223003571849,resolved,KEPT,nashiliv,5 mg / 20 tablet,marcyrl,0100000171981,brand in same 11-digit block (1); brand barcode 17 away; maker holds 2/4 of the 11-digit block,142,block 622300357 is licensed to marcyrl (173/204)
+6223003571849,resolved,blanked,eccotriol topical oint,15 g,ecco pharm-egypt,0100000078716,company barcode 222 away; maker holds 3/33 of the 10-digit block,24,block 622300357 is licensed to marcyrl (173/204)
+6223003573188,resolved,KEPT,sofenacin,5 mg / 30 tablet,marcyrl co.,0100000239346,brand in same 9-digit block (2); company barcode 13 away; maker holds 4/4 of the 11-digit block,118,block 622300357 is licensed to marcyrl (173/204)
+6223003573188,resolved,blanked,sofenacin plus,5 mg / 50 mg / 30 tablet,marcyrl co.,0100000239353,company barcode 13 away; maker holds 4/4 of the 11-digit block,60,block 622300357 is licensed to marcyrl (173/204)
+6223003579883,undecided,blanked,nevilob,5 mg / 14 tablet,marcyrl co.,0100000176139,brand in same 10-digit block (1); brand barcode 92 away; maker holds 5/5 of the 11-digit block,126,block 622300357 is licensed to marcyrl (173/204)
+6223003579883,undecided,blanked,nevilob,5 mg / 21 tablet,marcyrl co.,0100000176146,brand in same 10-digit block (1); brand barcode 92 away; maker holds 5/5 of the 11-digit block,126,block 622300357 is licensed to marcyrl (173/204)
+6223003930660,undecided,blanked,esmatac,20 mg / 14 capsule,egpi,0100000086605,company barcode 7 away; maker holds 3/3 of the 11-digit block,60,block 622300393 is licensed to egpi (57/66)
+6223003930660,undecided,blanked,esmatac,20 mg / 7 capsule,egpi,0100000086612,company barcode 7 away; maker holds 3/3 of the 11-digit block,60,block 622300393 is licensed to egpi (57/66)
+6223003930806,resolved,KEPT,allerzone,0.1 %,egpi,0100000008287,brand in same 10-digit block (2); brand barcode 221 away; maker holds 2/2 of the 11-digit block,126,block 622300393 is licensed to egpi (57/66)
+6223003930806,resolved,blanked,zincosil cream,20 g,misr,0100000286241,,0,block 622300393 is licensed to egpi (57/66)
+6223003930905,undecided,blanked,esmatac,40 mg / 14 capsule,egpi,0100000086629,company barcode 23 away; maker holds 37/38 of the 10-digit block,46,block 622300393 is licensed to egpi (57/66)
+6223003930905,undecided,blanked,esmatac,40 mg / 28 capsule,egpi,0100000086636,company barcode 23 away; maker holds 37/38 of the 10-digit block,46,block 622300393 is licensed to egpi (57/66)
+6223003950040,identical-record,KEPT,glucose,5 % / 1 vial,al mottahedoon pharma,0100000110188,brand in same 10-digit block (3); brand barcode 78 away; maker holds 3/5 of the 10-digit block,113,same product listed twice in the source data
+6223003950040,identical-record,blanked,glucose,5 % / 1 vial,al mottahedoon pharma,0100000110195,brand in same 10-digit block (3); brand barcode 78 away; maker holds 3/5 of the 10-digit block,113,same product listed twice in the source data
+6223003950286,resolved,KEPT,sodium chloride,0.9 % / 1 vial,al mottahedoon pharma,0100000238998,brand in same 10-digit block (1); company barcode 123 away; maker holds 3/5 of the 10-digit block,101,block 622300395 is licensed to al (3/5)
+6223003950286,resolved,blanked,sodium chloride,0.9 % / 1 vial,otsuka,0100000239063,brand in same 10-digit block (1),64,block 622300395 is licensed to al (3/5)
+6223003960704,resolved,KEPT,diamicron mr,60 mg / 30 tablet,servier,0100000070864,brand in same 10-digit block (1); company barcode 7 away; maker holds 4/4 of the 11-digit block,124,block 622300396 is licensed to servier (33/33)
+6223003960704,resolved,blanked,diamedizen,60 mg / 30 tablet,medizen pharmaceutical industries,0100000070826,brand's other barcodes sit in a different block,-25,block 622300396 is licensed to servier (33/33)
+6223003970352,undecided,blanked,mucosin,15 mg / 20 tablet,rameda,0100000168776,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622300397 is licensed to rameda (93/117)
+6223003970352,undecided,blanked,mucosin,7.5 mg,rameda,0100000168783,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622300397 is licensed to rameda (93/117)
+6223003971175,resolved,KEPT,recoxibright,90 mg / 30 tablet,rameda,0100000214145,brand in same 11-digit block (1); brand barcode 24 away; maker holds 1/3 of the 11-digit block,115,block 622300397 is licensed to rameda (93/117)
+6223003971175,resolved,blanked,recoxitro,90 mg / 30 tablet,marcyrl pharmaceutical industries (mpi),0100000214176,brand in same 7-digit block (1); maker holds 173/721 of the 7-digit block; brand's other barcodes sit in a different block,29,block 622300397 is licensed to rameda (93/117)
+6223003971175,resolved,blanked,futacoxib,90 mg / 30 tablet,future pharmaceutical industries (fpi),0100000102824,brand in same 6-digit block (1); maker holds 62/2341 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622300397 is licensed to rameda (93/117)
+6223003990602,undecided,blanked,flagyl,500 mg,sanofi,0100000095966,brand in same 11-digit block (1); brand barcode 17 away; maker holds 1/1 of the 11-digit block,155,block 622300399 is licensed to sanofi (68/72)
+6223003990602,undecided,blanked,flagyl,500 mg / 20 tablet,sanofi,0100000095973,brand in same 11-digit block (1); brand barcode 17 away; maker holds 1/1 of the 11-digit block,155,block 622300399 is licensed to sanofi (68/72)
+6223003990602,undecided,blanked,peritoneal dialysis solution in glucose,4.25 %,otsuka,0100000198193,duplicate row,0,block 622300399 is licensed to sanofi (68/72)
+6223004000553,none-owns,blanked,taximodel,1 g / 1 vial,pioneer pharmaceutical industries,0100000252635,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 62230040 is licensed to atco (30/59) - no candidate belongs to it
+6223004000553,none-owns,blanked,taximodel,500 mg / 500 vial,pioneer pharmaceutical industries,0100000252659,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 62230040 is licensed to atco (30/59) - no candidate belongs to it
+6223004041556,undecided,blanked,amlosazide,5 mg / 25 mg / 40 mg / 20 tablet,atco pharma,0100000011003,brand in same 11-digit block (2); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622300404 is licensed to atco (30/30)
+6223004041556,undecided,blanked,amlosazide,5 mg / 25 mg / 40 mg / 30 tablet,atco pharma,0100000011010,brand in same 11-digit block (2); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622300404 is licensed to atco (30/30)
+6223004071317,resolved,KEPT,stomigas,20 mg / 1100 mg / 20 capsule,novell pharma,0100000245309,brand in same 9-digit block (1); company barcode 31 away; maker holds 1/1 of the 11-digit block,108,block 622300407 is licensed to novell (23/25)
+6223004071317,resolved,blanked,stomigas 20/1680 pd. for oral susp,10 sachet,novell pharma,0100000245316,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622300407 is licensed to novell (23/25)
+6223004160103,resolved,KEPT,dg-care mouth wash,125 ml,al esraa pharmaceutical optima,0100000070154,brand in same 10-digit block (1); company barcode 23 away; maker holds 4/5 of the 11-digit block,109,block 622300416 is licensed to al (48/50)
+6223004160103,resolved,blanked,dg-wash mouth wash menthol,125 ml,el esraa pharmaceuticals optima,0100000070260,maker holds 8/359 of the 7-digit block,3,block 622300416 is licensed to al (48/50)
+6223004160257,undecided,blanked,dg-wash fluoride mouth wash,125 ml,al esraa pharmaceutical optima,0100000070222,company barcode 7 away; maker holds 8/8 of the 11-digit block,60,block 622300416 is licensed to al (48/50)
+6223004160257,undecided,blanked,dg-wash fluoride mouth wash,220 ml,al esraa pharmaceutical optima,0100000070239,company barcode 7 away; maker holds 8/8 of the 11-digit block,60,block 622300416 is licensed to al (48/50)
+6223004160561,undecided,blanked,dg-wash clove mouth wash,125 ml,al esraa pharmaceutical optima,0100000070208,company barcode 68 away; maker holds 39/41 of the 10-digit block,45,block 622300416 is licensed to al (48/50)
+6223004160561,undecided,blanked,dg-wash menthol mouth wash,220 ml,al esraa pharmaceutical optima,0100000070253,company barcode 68 away; maker holds 39/41 of the 10-digit block,45,block 622300416 is licensed to al (48/50)
+6223004190292,resolved,KEPT,amitriptine,50 mg / 30 tablet,future pharmaceutical industries (fpi),0100000010877,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622300419 is licensed to future (62/70)
+6223004190292,resolved,blanked,amitriptine,75 mg / 75 capsule,hikma pharma,0100000010884,maker holds 14/2341 of the 6-digit block,0,block 622300419 is licensed to future (62/70)
+6223004190445,undecided,blanked,novistoric,10 mg / 14 tablet,future pharmaceutical industries (fpi),0100000180839,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300419 is licensed to future (62/70)
+6223004190445,undecided,blanked,novistoric,20 mg / 14 tablet,future pharmaceutical industries (fpi),0100000180846,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622300419 is licensed to future (62/70)
+6223004191657,resolved,KEPT,vonafut,20 mg / 20 tablet,future pharmaceutical industries (fpi),0100000279403,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622300419 is licensed to future (62/70)
+6223004191657,resolved,blanked,pumpizan,20 mg / 20 tablet,averroes pharma,0100000209196,,0,block 622300419 is licensed to future (62/70)
+6223004195075,none-owns,blanked,logical,30 tablet,international trading office,0100000148594,company barcode 7 away; maker holds 1/5 of the 11-digit block,40,block 622300419 is licensed to future (62/70) - no candidate belongs to it
+6223004195075,none-owns,blanked,exibion,30 tablet,therapy inc. international,0100000089255,,0,block 622300419 is licensed to future (62/70) - no candidate belongs to it
+6223004515026,resolved,KEPT,acti-colla-c,10 sachet,eva pharma,0100000002193,brand in same 9-digit block (1); company barcode 174 away; maker holds 7/7 of the 10-digit block,105,block 622300451 is licensed to eva (47/53)
+6223004515026,resolved,blanked,acti-colla advance,10 sachet,eva pharma,0100000002179,brand in same 6-digit block (1); company barcode 174 away; maker holds 7/7 of the 10-digit block; brand's other barcodes sit in a different block,62,block 622300451 is licensed to eva (47/53)
+6223004515408,undecided,blanked,salmetocort,100 mcg / 50 mcg / 60 capsule,eva pharma,0100000226667,brand in same 6-digit block (1); company barcode 38 away; maker holds 3/3 of the 11-digit block; brand's other barcodes sit in a different block,65,block 622300451 is licensed to eva (47/53)
+6223004515408,undecided,blanked,salmetocort,250 mcg / 50 mcg / 60 capsule,eva pharma,0100000226674,brand in same 6-digit block (1); company barcode 38 away; maker holds 3/3 of the 11-digit block; brand's other barcodes sit in a different block,65,block 622300451 is licensed to eva (47/53)
+6223004691416,undecided,blanked,tiratam,500 mg / 20 tablet,andalous pharma,0100000257265,brand in same 11-digit block (1); brand barcode 7 away; maker holds 7/7 of the 11-digit block,155,block 622300469 is licensed to andalous (70/72)
+6223004691416,undecided,blanked,tiratam,500 mg / 30 tablet,andalous pharma,0100000257272,brand in same 11-digit block (1); brand barcode 7 away; maker holds 7/7 of the 11-digit block,155,block 622300469 is licensed to andalous (70/72)
+6223004691515,undecided,blanked,andovimpamide,100 mg / 20 tablet,andalous pharma,0100000013465,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,block 622300469 is licensed to andalous (70/72)
+6223004691515,undecided,blanked,andovimpamide,100 mg / 30 tablet,andalous pharma,0100000013472,brand in same 11-digit block (1); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,block 622300469 is licensed to andalous (70/72)
+6223004691904,undecided,blanked,bioglita plus,15 mg / 500 mg / 30 tablet,andalous pharma,0100000031223,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 622300469 is licensed to andalous (70/72)
+6223004691904,undecided,blanked,bioglita plus,15 mg / 850 mg / 30 tablet,andalous pharma,0100000031247,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 622300469 is licensed to andalous (70/72)
+6223004692499,undecided,blanked,andopoxetine,60 mg / 3 tablet,andalous pharma,0100000013373,company barcode 6 away; maker holds 2/2 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622300469 is licensed to andalous (70/72)
+6223004692499,undecided,blanked,andopoxetine,60 mg / 6 tablet,andalous pharma,0100000013380,company barcode 6 away; maker holds 2/2 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622300469 is licensed to andalous (70/72)
+6223004693106,undecided,blanked,sildocare,8 mg / 20 capsule,andalous pharma,0100000235072,company barcode 62 away; maker holds 2/2 of the 11-digit block,50,block 622300469 is licensed to andalous (70/72)
+6223004693106,undecided,blanked,sildocare,8 mg / 30 capsule,andalous pharma,0100000235089,company barcode 62 away; maker holds 2/2 of the 11-digit block,50,block 622300469 is licensed to andalous (70/72)
+6223004900594,undecided,blanked,medexaflam,15 mg / 20 tablet,global pharmaceutical industries,0100000157008,company barcode 24 away; maker holds 5/5 of the 11-digit block; brand's other barcodes sit in a different block,25,block 622300490 is licensed to global (29/34)
+6223004900594,undecided,blanked,medexaflam,15 mg / 30 tablet,global pharmaceutical industries,0100000157015,company barcode 24 away; maker holds 5/5 of the 11-digit block; brand's other barcodes sit in a different block,25,block 622300490 is licensed to global (29/34)
+6223004900600,undecided,blanked,medexaflam,15 mg / 1.5 ml / 3 ampoule,global pharmaceutical industries,0100000156988,company barcode 30 away; maker holds 15/17 of the 10-digit block; brand's other barcodes sit in a different block,19,block 622300490 is licensed to global (29/34)
+6223004900600,undecided,blanked,medexaflam,15 mg / 12 suppository,global pharmaceutical industries,0100000156995,company barcode 30 away; maker holds 15/17 of the 10-digit block; brand's other barcodes sit in a different block,19,block 622300490 is licensed to global (29/34)
+6223004901638,resolved,KEPT,lornoxicam,4 mg / 20 tablet,global pharmaceutical industries,0100000149454,brand in same 11-digit block (2); brand barcode 7 away; maker holds 3/4 of the 11-digit block,148,block 622300490 is licensed to global (29/34)
+6223004901638,resolved,blanked,lornox,4 mg / 10 tablet,egpi,0100000149430,brand in same 6-digit block (1); maker holds 59/2341 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622300490 is licensed to global (29/34)
+6223005440082,identical-record,KEPT,tears guard,0.3 %,orchidia pharmaceutical industries,0100000252802,company barcode 23 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6223005440082,identical-record,blanked,tears guard,0.3 %,orchidia pharmaceutical industries,0100000252819,company barcode 23 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6223005442536,undecided,blanked,lipoferric folic,30 capsule,orchidia pharmaceutical industries,0100000147122,company barcode 62 away; maker holds 1/1 of the 11-digit block,50,block 622300544 is licensed to orchidia (45/46)
+6223005442536,undecided,blanked,lipoferric folic,30 sachet,orchidia pharmaceutical industries,0100000147139,company barcode 62 away; maker holds 1/1 of the 11-digit block,50,block 622300544 is licensed to orchidia (45/46)
+6223005443106,resolved,KEPT,methyl folate,30 capsule,orchidia pharmaceutical industries,0100000161609,company barcode 61 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,25,block 622300544 is licensed to orchidia (45/46)
+6223005443106,resolved,blanked,methyldopa,250 mg / 30 tablet,alexandria,0100000161616,maker holds 93/2341 of the 6-digit block,0,block 622300544 is licensed to orchidia (45/46)
+6223005444400,identical-record,KEPT,loteranol,0.5 %,orchidia,0100000149829,company barcode 82 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6223005444400,identical-record,blanked,loteranol,0.5 %,orchidia,0100000149836,company barcode 82 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6223005464231,resolved,KEPT,mr. bear lemon & honey syrup,160 ml,aug pharma,0100000168431,brand in same 11-digit block (1); brand barcode 14 away; maker holds 3/3 of the 11-digit block,155,block 622300546 is licensed to aug (68/70)
+6223005464231,resolved,blanked,mr. bear plus syrup,400 ml,aug pharma,0100000168479,company barcode 14 away; maker holds 3/3 of the 11-digit block,60,block 622300546 is licensed to aug (68/70)
+6223005464262,resolved,KEPT,mr. bear fruta juice mango syrup,400 ml,aug pharma,0100000168417,brand in same 10-digit block (1); brand barcode 106 away; maker holds 3/3 of the 11-digit block,126,block 622300546 is licensed to aug (68/70)
+6223005464262,resolved,blanked,mr. bear plus syrup,160 ml,aug pharma,0100000168462,company barcode 14 away; maker holds 3/3 of the 11-digit block,60,block 622300546 is licensed to aug (68/70)
+6223005467317,resolved,KEPT,sanso d3,10000 iu / 28 tablet,aug pharma,0100000227527,brand in same 9-digit block (2); company barcode 76 away; maker holds 1/1 of the 11-digit block,108,block 622300546 is licensed to aug (68/70)
+6223005467317,resolved,blanked,sanso d3 plus,28 tablet,aug pharma,0100000227558,company barcode 76 away; maker holds 1/1 of the 11-digit block,50,block 622300546 is licensed to aug (68/70)
+6223005910219,none-owns,blanked,cetafen,200 mg / 500 mg / 30 tablet,aspin pharmaceutical,0100000048030,company barcode 17 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,35,block 62230059 is licensed to global (37/59) - no candidate belongs to it
+6223005910219,none-owns,blanked,cetafen,30 tablet,sigma,0100000048054,maker holds 1/2341 of the 6-digit block; brand's other barcodes sit in a different block,-25,block 62230059 is licensed to global (37/59) - no candidate belongs to it
+6223005910226,none-owns,blanked,tecavir,1 mg / 30 tablet,eva pharma,0100000252963,brand in same 6-digit block (1); maker holds 186/2341 of the 6-digit block; brand's other barcodes sit in a different block,16,block 62230059 is licensed to global (37/59) - no candidate belongs to it
+6223005910226,none-owns,blanked,cetafen plus,30 tablet,sigma,0100000048078,maker holds 1/2341 of the 6-digit block,0,block 62230059 is licensed to global (37/59) - no candidate belongs to it
+6223005940155,undecided,blanked,strakopina,2.5 mg / 20 tablet,global advanced pharmaceutical (gap),0100000245637,brand in same 10-digit block (1); company barcode 7 away; maker holds 5/5 of the 11-digit block,124,block 622300594 is licensed to global (35/37)
+6223005940155,undecided,blanked,strakopina,2.5 mg / 30 tablet,global advanced pharmaceutical (gap),0100000245644,brand in same 10-digit block (1); company barcode 7 away; maker holds 5/5 of the 11-digit block,124,block 622300594 is licensed to global (35/37)
+6223006170629,undecided,blanked,vetomikacin,100 mg / 2 ml / 1 vial,vetopharm-egypt,0100000273395,company barcode 198 away; maker holds 4/4 of the 10-digit block,47,block 622300617 is licensed to vetopharm (5/5)
+6223006170629,undecided,blanked,vetomikacin,500 mg / 2 ml / 1 vial,vetopharm-egypt,0100000273401,company barcode 198 away; maker holds 4/4 of the 10-digit block,47,block 622300617 is licensed to vetopharm (5/5)
+6223006934764,resolved,KEPT,cleocin cream,50 g,devartlab pharma,0100000053706,brand in same 11-digit block (1); brand barcode 7 away; maker holds 2/2 of the 11-digit block,155,block 622300693 is licensed to devartlab (17/22)
+6223006934764,resolved,blanked,nataria cream,50 g,macro group pharmaceuticals,0100000172193,,0,block 622300693 is licensed to devartlab (17/22)
+6223006935600,resolved,KEPT,phara fero 18,20 capsule,devartlab pharma,0100000198476,brand in same 10-digit block (1); company barcode 13 away; maker holds 9/12 of the 10-digit block,114,block 622300693 is licensed to devartlab (17/22)
+6223006935600,resolved,blanked,phara fero 27,20 tablet,devartlab pharma,0100000198513,company barcode 13 away; maker holds 9/12 of the 10-digit block; brand's other barcodes sit in a different block,25,block 622300693 is licensed to devartlab (17/22)
+6223007352000,resolved,KEPT,stopadol night,20 tablet,eva pharma,0100000245507,brand in same 9-digit block (1); company barcode 41 away; maker holds 1/1 of the 10-digit block,105,block 622300735 is licensed to eva (36/36)
+6223007352000,resolved,blanked,stopadol cold & flu,20 capsule,eva pharma,0100000245439,company barcode 41 away; maker holds 1/1 of the 10-digit block,47,block 622300735 is licensed to eva (36/36)
+6223007356718,undecided,blanked,thiotacid compound,600 mg / 20 tablet,eva pharma,0100000255797,brand in same 6-digit block (1); company barcode 175 away; maker holds 2/2 of the 10-digit block; brand's other barcodes sit in a different block,62,block 622300735 is licensed to eva (36/36)
+6223007356718,undecided,blanked,thiotacid compound,600 mg / 30 tablet,eva pharma,0100000255803,brand in same 6-digit block (1); company barcode 175 away; maker holds 2/2 of the 10-digit block; brand's other barcodes sit in a different block,62,block 622300735 is licensed to eva (36/36)
+6223008210231,none-owns,blanked,repaion-n gel,50 g,servilife pharma,0100000216248,company barcode 37 away; maker holds 1/8 of the 10-digit block; brand's other barcodes sit in a different block,0,block 622300821 is licensed to cira (7/8) - no candidate belongs to it
+6223008210231,none-owns,blanked,terminal hair lotion spray,110 ml,safe life,0100000254523,maker holds 3/2341 of the 6-digit block,0,block 622300821 is licensed to cira (7/8) - no candidate belongs to it
+6223011340116,resolved,KEPT,moventor triple action,20 capsule,copad,0100000167908,company barcode 7 away; maker holds 6/6 of the 11-digit block,60,block 622301134 is licensed to copad (26/26)
+6223011340116,resolved,blanked,moventor,20 tablet,copad pharma,0100000167861,company barcode 7 away; maker holds 6/6 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622301134 is licensed to copad (26/26)
+6223011340666,undecided,blanked,moventor advance,10 capsule,copad pharma,0100000167885,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622301134 is licensed to copad (26/26)
+6223011340666,undecided,blanked,moventor advance,20 capsule,copad pharma,0100000167892,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622301134 is licensed to copad (26/26)
+6223011340857,undecided,blanked,covalmet,50 mg / 1000 mg / 10 tablet,copad pharma,0100000059746,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622301134 is licensed to copad (26/26)
+6223011340857,undecided,blanked,covalmet,50 mg / 1000 mg / 20 tablet,copad,0100000059760,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622301134 is licensed to copad (26/26)
+6223012330222,undecided,blanked,chartoreg co,40 mg / 10 mg / 28 tablet,utopia,0100000048917,brand in same 11-digit block (1); brand barcode 14 away; maker holds 4/4 of the 11-digit block,155,block 622301233 is licensed to utopia (26/26)
+6223012330222,undecided,blanked,chartoreg co,80 mg / 10 mg / 28 tablet,utopia,0100000048931,brand in same 11-digit block (1); brand barcode 14 away; maker holds 4/4 of the 11-digit block,155,block 622301233 is licensed to utopia (26/26)
+6223012480460,resolved,KEPT,limitless ossofortin d3,30 tablet,eva pharma,0100000145807,brand in same 10-digit block (1); brand barcode 222 away; maker holds 10/10 of the 10-digit block,123,block 622301248 is licensed to eva (42/43)
+6223012480460,resolved,blanked,ossofortin original d3,30 tablet,eva pharma,0100000190524,company barcode 144 away; maker holds 10/10 of the 10-digit block,47,block 622301248 is licensed to eva (42/43)
+6223012480460,resolved,blanked,tecnovula,50 mg / 20 tablet,technopharma,0100000253090,duplicate row,0,block 622301248 is licensed to eva (42/43)
+6223012480484,undecided,blanked,limitless baby d drops,1600 iu,eva pharma,0100000145241,company barcode 153 away; maker holds 10/10 of the 10-digit block,47,block 622301248 is licensed to eva (42/43)
+6223012480484,undecided,blanked,limitless kids multivitamins & calcium 30 chocolate balls,,eva pharma,0100000145531,company barcode 153 away; maker holds 10/10 of the 10-digit block,47,block 622301248 is licensed to eva (42/43)
+6223012484819,undecided,blanked,limitless digest now original,30 tablet,eva pharma,0100000145357,company barcode 30 away; maker holds 1/1 of the 11-digit block,50,block 622301248 is licensed to eva (42/43)
+6223012484819,undecided,blanked,limitless diosmin complex,30 tablet,eva pharma,0100000145371,company barcode 30 away; maker holds 1/1 of the 11-digit block,50,block 622301248 is licensed to eva (42/43)
+6223012632852,resolved,KEPT,enera collagen,10 sachet,parkville,0100000083246,company barcode 61 away; maker holds 13/13 of the 10-digit block,47,block 622301263 is licensed to parkville (27/30)
+6223012632852,resolved,blanked,bloom ville iron,60 capsule,duosomic,0100000033388,brand in same 9-digit block (1); maker holds 1/30 of the 9-digit block,67,block 622301263 is licensed to parkville (27/30)
+6223013100411,resolved,KEPT,azathioprine-evapharma,75 mg / 30 tablet,eva pharma,0100000023419,brand in same 10-digit block (2); brand barcode 13 away; maker holds 6/6 of the 10-digit block,146,block 622301310 is licensed to eva (14/14)
+6223013100411,resolved,blanked,azathioprine rpg,50 mg / 30 tablet,international trading office,0100000023457,,0,block 622301310 is licensed to eva (14/14)
+6223013531628,identical-record,KEPT,voltaren,1 %,glaxo smithkline,0100000279052,brand in same 11-digit block (1); brand barcode 17 away; maker holds 1/1 of the 11-digit block,155,same product listed twice in the source data
+6223013531628,identical-record,blanked,voltaren,1 %,glaxo smithkline,0100000279083,brand in same 11-digit block (1); brand barcode 17 away; maker holds 1/1 of the 11-digit block,155,same product listed twice in the source data
+6223013531642,resolved,KEPT,otrivin,0.1 %,glaxo smithkline,0100000191170,brand in same 10-digit block (1); brand barcode 276 away; maker holds 1/1 of the 11-digit block,126,
+6223013531642,resolved,blanked,fewmig,20 capsule,ema pharm,0100000094921,,0,
+6223013532717,probable,KEPT,panadol baby infant suspension,100 ml,glaxo smithkline,0100000193143,maker holds 1/3 of the 10-digit block,20,
+6223013532717,probable,blanked,panadol baby,120 mg / 5 ml,haleon,0100000193136,,0,
+6223014580465,undecided,blanked,curam,1.2 g / 1 vial,novartis,0100000061046,brand in same 11-digit block (4); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,
+6223014580465,undecided,blanked,curam,457 mg / 5 ml,novartis,0100000061091,brand in same 11-digit block (4); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,
+6224000201074,resolved,KEPT,prevex topical spray,120 ml,avano pharma,0100000204955,company barcode 7 away; maker holds 3/5 of the 11-digit block,50,
+6224000201074,resolved,blanked,clearty cream,50 g,novex,0100000053621,company barcode 30 away; maker holds 1/5 of the 11-digit block,30,
+6224000201074,resolved,blanked,sun top 50+ spf topical loton,50 ml,novex,0100000247600,company barcode 30 away; maker holds 1/5 of the 11-digit block,30,
+6224000201876,resolved,KEPT,dandivera hair shampoo,100 ml,avano pharma,0100000063675,brand in same 10-digit block (1); company barcode 106 away; maker holds 13/44 of the 10-digit block,93,
+6224000201876,resolved,blanked,hairodex anti-dandruff shampoo,250 ml,novex,0100000114643,company barcode 30 away; maker holds 1/3 of the 11-digit block,33,
+6224000201876,resolved,blanked,cleanol soap,80 g,avano pharma,0100000053317,company barcode 106 away; maker holds 13/44 of the 10-digit block,29,
+6224000219451,resolved,KEPT,conjyclear forte,0.2 %,orchidia pharmaceutical industries,0100000057575,brand in same 10-digit block (1); company barcode 14 away; maker holds 3/3 of the 11-digit block,124,block 622400021 is licensed to orchidia (26/26)
+6224000219451,resolved,blanked,conjyclear,0.1 %,orchidia pharmaceutical industries,0100000057551,company barcode 14 away; maker holds 3/3 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622400021 is licensed to orchidia (26/26)
+6224000396848,undecided,blanked,bioglita plus,15 mg / 500 mg / 20 tablet,andalous pharma,0100000031216,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622400039 is licensed to andalous (31/51)
+6224000396848,undecided,blanked,bioglita plus,15 mg / 850 mg / 20 tablet,andalous pharma,0100000031230,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 622400039 is licensed to andalous (31/51)
+6224000421144,none-owns,blanked,lacto 1 milk,400 g,sato pharma,0100000139653,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,block 62240004 is licensed to macro (57/61) - no candidate belongs to it
+6224000421144,none-owns,blanked,lactimon,6 sachet,sms pharma,0100000139639,,0,block 62240004 is licensed to macro (57/61) - no candidate belongs to it
+6224000437282,resolved,KEPT,synobar skin cleanser,250 ml,macro group pharmaceuticals,0100000250471,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400043 is licensed to macro (57/57)
+6224000437282,resolved,blanked,rabeprazole,20 mg / 14 tablet,sanofi,0100000211243,maker holds 2/604 of the 7-digit block,3,block 622400043 is licensed to macro (57/57)
+6224000437664,undecided,blanked,frost gel,100 g,macro group pharmaceuticals,0100000101612,company barcode 24 away; maker holds 5/5 of the 11-digit block,50,block 622400043 is licensed to macro (57/57)
+6224000437664,undecided,blanked,frost topical spray,100 ml,macro group pharmaceuticals,0100000101681,company barcode 24 away; maker holds 5/5 of the 11-digit block,50,block 622400043 is licensed to macro (57/57)
+6224000547981,probable,KEPT,moon herb lact,10 sachet,infinity pharm,0100000166505,maker holds 4/10 of the 10-digit block,22,
+6224000547981,probable,blanked,babyline lotion,120 ml,heaven pharma,0100000024874,maker holds 1/2045 of the 6-digit block,0,
+6224000588007,undecided,blanked,bivacyn,150 g,acdima international trading,0100000032558,company barcode 31 away; maker holds 2/5 of the 11-digit block,35,block 622400058 is licensed to acdima (25/35)
+6224000588007,undecided,blanked,bivatracin,150 mg,acdima international trading,0100000032572,company barcode 31 away; maker holds 2/5 of the 11-digit block,35,block 622400058 is licensed to acdima (25/35)
+6224000588007,undecided,blanked,dibiotimycin aerosol powder,150 ml,egyptian co. for adv. pharma. (ecap),0100000071311,duplicate row,0,block 622400058 is licensed to acdima (25/35)
+6224000588298,none-owns,blanked,methotrexate-mylan,50 mg / 2 ml / 10 vial,ramco,0100000161531,,0,block 622400058 is licensed to acdima (25/35) - no candidate belongs to it
+6224000588298,none-owns,blanked,methotrexate,25 mg / 25 vial,s.m. pharma,0100000161449,brand's other barcodes sit in a different block,-25,block 622400058 is licensed to acdima (25/35) - no candidate belongs to it
+6224000651008,resolved,KEPT,normocard,2.5 mg / 30 tablet,pharma cure pharmaceuticals,0100000179956,brand in same 11-digit block (1); brand barcode 7 away; maker holds 2/2 of the 11-digit block,155,block 622400065 is licensed to cure (10/12)
+6224000651008,resolved,blanked,k-dion,10 mg / 30 tablet,pharma cure pharmaceuticals,0100000133583,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400065 is licensed to cure (10/12)
+6224000663155,undecided,blanked,eucal cream,30 g,el-sisi international co.,0100000087763,company barcode 154 away; maker holds 2/4 of the 10-digit block,34,
+6224000663155,undecided,blanked,eucal cream,50 g,el-sisi international co.,0100000087770,company barcode 154 away; maker holds 2/4 of the 10-digit block,34,
+6224000663162,undecided,blanked,eucal gel,30 g,el-sisi international co.,0100000087787,company barcode 161 away; maker holds 2/4 of the 10-digit block,34,
+6224000663162,undecided,blanked,eucal gel,50 g,el-sisi international co.,0100000087794,company barcode 161 away; maker holds 2/4 of the 10-digit block,34,
+6224000821388,identical-record,KEPT,terbin,1 %,global napi pharmaceuticals,0100000254387,company barcode 55 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,25,same product listed twice in the source data
+6224000821388,identical-record,blanked,terbin,1 %,global napi pharmaceuticals,0100000254394,company barcode 55 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,25,same product listed twice in the source data
+6224000834050,resolved,KEPT,optic saline,5 %,apic,0100000187449,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400083 is licensed to apic (8/8)
+6224000834050,resolved,blanked,opticure,2 %,pharmapack pharmaceutical co.,0100000187463,,0,block 622400083 is licensed to apic (8/8)
+6224000866006,identical-record,KEPT,aripiprazole,10 mg / 20 tablet,el-obour,0100000017180,brand in same 11-digit block (4); brand barcode 7 away; maker holds 4/6 of the 11-digit block,146,same product listed twice in the source data
+6224000866006,identical-record,blanked,aripiprazole,10 mg / 20 tablet,el-obour,0100000017197,brand in same 11-digit block (4); brand barcode 7 away; maker holds 4/6 of the 11-digit block,146,same product listed twice in the source data
+6224000866907,undecided,blanked,rivarospire,2.5 mg / 20 tablet,inspire pharmaceutical company,0100000220627,brand in same 10-digit block (3); company barcode 16 away; maker holds 24/43 of the 10-digit block,109,block 622400086 is licensed to inspire (24/43)
+6224000866907,undecided,blanked,rivarospire,2.5 mg / 30 tablet,inspire pharmaceutical company,0100000220634,brand in same 10-digit block (3); company barcode 16 away; maker holds 24/43 of the 10-digit block,109,block 622400086 is licensed to inspire (24/43)
+6224000870249,probable,KEPT,actimoxiflox,400 mg / 10 tablet,mira international,0100000002506,brand in same 6-digit block (1); company barcode 21 away; maker holds 1/2 of the 11-digit block; brand's other barcodes sit in a different block,52,
+6224000870249,probable,blanked,neutri-soft cream,30 g,egypharma-egypt,0100000176078,company barcode 31 away; maker holds 1/2 of the 11-digit block,37,
+6224000870904,undecided,blanked,rotahelex advance oral drops,40 ml,egypharma-egypt,0100000223437,company barcode 55 away; maker holds 1/2 of the 11-digit block,37,
+6224000870904,undecided,blanked,rotahelex extra,24 tablet,egypharma-egypt,0100000223475,company barcode 55 away; maker holds 1/2 of the 11-digit block,37,
+6224000875176,undecided,blanked,supranil,25 mg / 20 capsule,alfacure pharmaceuticals,0100000248713,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,
+6224000875176,undecided,blanked,supranil,25 mg / 30 capsule,alfacure pharmaceuticals,0100000248720,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,
+6224000879181,resolved,KEPT,braytoflex,30 tablet,tristar medical group,0100000035412,company barcode 7 away; maker holds 4/7 of the 11-digit block,49,
+6224000879181,resolved,blanked,braytoped syrup,120 ml,tri star medical group,0100000035443,company barcode 38 away; maker holds 1/7 of the 11-digit block,28,
+6224000908393,resolved,KEPT,diclasium,50 mg / 30 tablet,organopharma,0100000071458,company barcode 23 away; maker holds 2/3 of the 11-digit block,41,block 622400090 is licensed to organopharma (19/29)
+6224000908393,resolved,blanked,nitazode,100 mg / 5 ml,andalous pharma,0100000177983,maker holds 32/604 of the 7-digit block; brand's other barcodes sit in a different block,-21,block 622400090 is licensed to organopharma (19/29)
+6224000911034,undecided,blanked,fast care cream,30 g,rand pharm co.,0100000091517,,0,
+6224000911034,undecided,blanked,fastemo care emollient cream,50 g,hexa pharma,0100000091807,,0,
+6224000911102,undecided,blanked,mamy care cream,30 g,health well egypt,0100000153062,company barcode 6 away; maker holds 3/3 of the 11-digit block,60,
+6224000911102,undecided,blanked,mamy care cream,50 g,health well egypt,0100000153079,company barcode 6 away; maker holds 3/3 of the 11-digit block,60,
+6224000912147,resolved,KEPT,muslgix,20 capsule,ema pharm,0100000169513,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,
+6224000912147,resolved,blanked,musclazswab oint,80 g,uniswab,0100000169452,maker holds 4/2045 of the 6-digit block,0,
+6224001007385,resolved,KEPT,quibron t/sr,300 mg / 100 tablet,smithkline beecham,0100000210406,brand in same 11-digit block (1); brand barcode 7 away; maker holds 7/7 of the 11-digit block,155,block 622400100 is licensed to smithkline (29/34)
+6224001007385,resolved,blanked,vascon,5 mg / 20 tablet,hi-pharm,0100000270417,brand in same 8-digit block (1); maker holds 28/136 of the 8-digit block,63,block 622400100 is licensed to smithkline (29/34)
+6224001026041,resolved,KEPT,ritopar,10 mg / 20 tablet,egyphar,0100000220412,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,block 622400102 is licensed to egyphar (39/39)
+6224001026041,resolved,blanked,scarvio emollient cream,50 g,green pharmaceutical,0100000229323,maker holds 1/136 of the 8-digit block,6,block 622400102 is licensed to egyphar (39/39)
+6224001078033,resolved,KEPT,osteocare,30 tablet,vitabiotics,0100000190661,company barcode 14 away; maker holds 1/2 of the 11-digit block,47,
+6224001078033,resolved,blanked,alfa-cal plus,20 tablet,alpha group company,0100000006931,,0,
+6224001078033,resolved,blanked,anafronil sr,75 mg / 20 tablet,sandoz,0100000012659,,0,
+6224001078682,undecided,blanked,perfectil plus hair,60 tablet,vitabiotics,0100000197882,company barcode 47 away; maker holds 11/14 of the 10-digit block,41,
+6224001078682,undecided,blanked,perfectil plus hair extra support,60 tablet,vitabiotics,0100000197899,company barcode 47 away; maker holds 11/14 of the 10-digit block,41,
+6224001079108,undecided,blanked,selona,20 sachet,vortex pharma,0100000231517,company barcode 14 away; maker holds 2/3 of the 11-digit block,51,
+6224001079108,undecided,blanked,selona plus,10 sachet,vortex,0100000231524,company barcode 14 away; maker holds 2/3 of the 11-digit block,51,
+6224001095016,undecided,blanked,margena cream,100 g,lamar pharma,0100000153987,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,
+6224001095016,undecided,blanked,margena cream,50 g,lamar pharma,0100000153994,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,
+6224001098055,undecided,blanked,remot sunscreen cream gel,60 g,primavera,0100000215746,,0,
+6224001098055,undecided,blanked,talcomeda skin emollient cream,100 g,,0100000251461,,0,
+6224001129124,undecided,blanked,bumexazole,0.5 % / 1 vial,vodachem pharmaceuticals,0100000037188,,0,
+6224001129124,undecided,blanked,metronidazole,500 mg / 100 ml / 1 vial,al kamal importing & marketing co,0100000162071,maker holds 20/2045 of the 6-digit block,0,
+6224001133091,undecided,blanked,mobiease cream,120 g,infinity pharm,0100000165010,company barcode 85 away; maker holds 2/8 of the 10-digit block,28,
+6224001133091,undecided,blanked,mobiease gel,120 g,infinity pharm,0100000165034,company barcode 85 away; maker holds 2/8 of the 10-digit block,28,
+6224001133091,undecided,blanked,mobiease gel,60 g,infinity pharm,0100000165041,company barcode 85 away; maker holds 2/8 of the 10-digit block,28,
+6224001202391,resolved,KEPT,linex massage cream,50 g,pixel pharmaceutical company,0100000146286,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400120 is licensed to pixel (9/11)
+6224001202391,resolved,blanked,linex 10 sticks of pd. for oral susp,,novartis pharma sandoz division,0100000146248,maker holds 1/2045 of the 6-digit block,0,block 622400120 is licensed to pixel (9/11)
+6224001455742,undecided,blanked,soralone anti-dandruff shampoo,250 ml,majestic biopharma,0100000241516,company barcode 92 away; maker holds 12/12 of the 10-digit block,47,block 622400145 is licensed to majestic (12/12)
+6224001455742,undecided,blanked,soralone hydra cream gel,100 ml,majestic biopharma,0100000241547,company barcode 92 away; maker holds 12/12 of the 10-digit block,47,block 622400145 is licensed to majestic (12/12)
+6224001514272,resolved,KEPT,care dipine,20 mg / 30 tablet,multicare,0100000042793,brand in same 10-digit block (1); brand barcode 92 away; maker holds 2/3 of the 11-digit block,117,block 622400151 is licensed to multicare (6/12)
+6224001514272,resolved,blanked,care dipine,20 mg / 20 tablet,pharmacare,0100000042786,brand in same 10-digit block (1); brand barcode 92 away; maker holds 1/3 of the 11-digit block,109,block 622400151 is licensed to multicare (6/12)
+6224001620317,undecided,blanked,fulprazal,40 mg / 14 capsule,averroes pharma,0100000102138,company barcode 47 away; maker holds 2/2 of the 11-digit block,50,block 622400162 is licensed to averroes (8/12)
+6224001620317,undecided,blanked,fulprazal,40 mg / 20 capsule,averroes pharma,0100000102145,company barcode 47 away; maker holds 2/2 of the 11-digit block,50,block 622400162 is licensed to averroes (8/12)
+6224001661181,undecided,blanked,n.p plus cream,50 g,pixel pharmaceutical company,0100000170779,company barcode 7 away; maker holds 3/4 of the 11-digit block,53,block 622400166 is licensed to pixel (7/8)
+6224001661181,undecided,blanked,np plus cream,50 g,pixel,0100000181256,company barcode 7 away; maker holds 3/4 of the 11-digit block,53,block 622400166 is licensed to pixel (7/8)
+6224001988035,undecided,blanked,tavixinor,500 mg / 5 tablet,sas pharma,0100000252567,,0,
+6224001988035,undecided,blanked,tavixinor,750 mg / 5 tablet,sas pharma,0100000252574,,0,
+6224002006097,undecided,blanked,bovix,10 sachet,ziax pharmaceuticals,0100000035016,company barcode 13 away; maker holds 2/2 of the 11-digit block,60,block 62240020 is licensed to ziax (3/5)
+6224002006097,undecided,blanked,lacrim,14 sachet,ziax,0100000139455,company barcode 13 away; maker holds 2/2 of the 11-digit block,60,block 62240020 is licensed to ziax (3/5)
+6224002293459,none-owns,blanked,fastmove massage gel,60 g,leap cosmeceuticals,0100000091883,brand in same 11-digit block (1); brand barcode 31 away; maker holds 1/1 of the 11-digit block,132,block 62240022 is licensed to mdi (11/21) - no candidate belongs to it
+6224002293459,none-owns,blanked,fastmove massage cream,60 g,leap cosmeceuticals,0100000091869,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,block 62240022 is licensed to mdi (11/21) - no candidate belongs to it
+6224002790026,undecided,blanked,myo-inositol biogen,30 tablet,biogen,0100000170281,,0,
+6224002790026,undecided,blanked,myo-inositol v med,60 capsule,v med,0100000170298,,0,
+6224003225602,undecided,blanked,gabimedra,10 mg / 10 tablet,biomed,0100000103418,brand in same 10-digit block (1); company barcode 24 away; maker holds 1/1 of the 11-digit block,114,block 622400322 is licensed to biomed (5/6)
+6224003225602,undecided,blanked,gabimedra,5 mg / 20 tablet,biomed,0100000103463,brand in same 10-digit block (1); company barcode 24 away; maker holds 1/1 of the 11-digit block,114,block 622400322 is licensed to biomed (5/6)
+6224003890152,undecided,blanked,uvepro oil-control spf 50+ gel cream,,hayah,0100000268230,maker holds 14/2045 of the 6-digit block,0,
+6224003890152,undecided,blanked,uvepro spf50+ kids sunscreen spray,200 ml,hayah lab.,0100000268254,maker holds 14/2045 of the 6-digit block,0,
+6224004129213,undecided,blanked,ferrotron,30 capsule,nerhadou international co.,0100000094587,company barcode 136 away; maker holds 1/1 of the 10-digit block,47,
+6224004129213,undecided,blanked,ferrotron forte,30 capsule,nerhadou international co.,0100000094600,company barcode 136 away; maker holds 1/1 of the 10-digit block,47,
+6224007308011,resolved,KEPT,lolawest,3 g / 6 sachet,western pharmaceuticals industries,0100000148815,company barcode 55 away; maker holds 4/7 of the 11-digit block,39,block 622400730 is licensed to western (41/49)
+6224007308011,resolved,blanked,zetacolest,180 mg / 30 tablet,zeta pharm,0100000285350,maker holds 25/2045 of the 6-digit block,0,block 622400730 is licensed to western (41/49)
+6224007308035,undecided,blanked,mosapride,5 mg / 10 tablet,western pharmaceuticals industries,0100000167090,company barcode 31 away; maker holds 4/7 of the 11-digit block,39,block 622400730 is licensed to western (41/49)
+6224007308035,undecided,blanked,mosapride,5 mg / 30 tablet,western pharmaceuticals industries,0100000167106,company barcode 31 away; maker holds 4/7 of the 11-digit block,39,block 622400730 is licensed to western (41/49)
+6224007308035,undecided,blanked,moshing hair serum,120 ml,rotex pharma,0100000167182,duplicate row,0,block 622400730 is licensed to western (41/49)
+6224007308042,resolved,KEPT,mosapride,2.5 mg / 10 tablet,western pharmaceuticals industries,0100000167083,company barcode 24 away; maker holds 4/7 of the 11-digit block,39,block 622400730 is licensed to western (41/49)
+6224007308042,resolved,blanked,moscow massage cream,50 g,tetra pharm,0100000167120,brand's other barcodes sit in a different block,-25,block 622400730 is licensed to western (41/49)
+6224007326312,resolved,KEPT,peptic care,500 mg / 500 mg / 20 mg / 14 tablet,multicare,0100000197547,brand in same 10-digit block (1); brand barcode 235 away; maker holds 3/4 of the 11-digit block,119,
+6224007326312,resolved,blanked,travodermal topical cream,30 g,pharmacare,0100000260135,brand in same 9-digit block (1); company barcode 13 away; maker holds 1/4 of the 11-digit block,99,
+6224007326312,resolved,blanked,cal-preg d,30 tablet,multicare,0100000038437,company barcode 7 away; maker holds 3/4 of the 11-digit block,53,
+6224007326312,resolved,blanked,ibandrocare,150 mg / 2 tablet,pharmacare,0100000122716,company barcode 13 away; maker holds 1/4 of the 11-digit block,41,
+6224007326312,resolved,blanked,sharkilage plus,30 capsule,pharmacare,0100000234082,company barcode 13 away; maker holds 1/4 of the 11-digit block,41,
+6224007331101,undecided,blanked,herbazole syrup,120 ml,el-nour pharm,0100000118535,maker holds 1/14 of the 9-digit block,10,
+6224007331101,undecided,blanked,herbazoole syrup,120 ml,el-nour pharm,0100000118542,maker holds 1/14 of the 9-digit block,10,
+6224007334027,undecided,blanked,bye-dan hair shampoo,125 ml,health power pharmaceuticals,0100000037638,company barcode 24 away; maker holds 2/2 of the 11-digit block,50,
+6224007334027,undecided,blanked,bye-dan hair shampoo,250 ml,health power pharmaceuticals,0100000037645,company barcode 24 away; maker holds 2/2 of the 11-digit block,50,
+6224007334034,resolved,KEPT,valokeen vag. gel,30 g,health power pharmaceuticals,0100000269039,company barcode 31 away; maker holds 2/2 of the 11-digit block,50,
+6224007334034,resolved,blanked,helertex cream,30 g,health power pharmaceuticals,0100000116654,company barcode 31 away; maker holds 2/2 of the 11-digit block; brand's other barcodes sit in a different block,25,
+6224007364062,none-owns,blanked,curepro xr,0.4 mg / 30 capsule,novell pharma,0100000061237,brand in same 6-digit block (1); maker holds 6/2045 of the 6-digit block; brand's other barcodes sit in a different block,15,block 622400736 is licensed to advocure (10/13) - no candidate belongs to it
+6224007364062,none-owns,blanked,cure pro,0.4 mg / 10 capsule,novell pharma,0100000061206,maker holds 6/2045 of the 6-digit block,0,block 622400736 is licensed to advocure (10/13) - no candidate belongs to it
+6224007364093,undecided,blanked,gynocept,21 tablet,advocure,0100000113288,company barcode 14 away; maker holds 4/6 of the 11-digit block,51,block 622400736 is licensed to advocure (10/13)
+6224007364093,undecided,blanked,irbevasc plus,300 mg / 12.5 mg / 7 tablet,advocure,0100000127872,company barcode 14 away; maker holds 4/6 of the 11-digit block,51,block 622400736 is licensed to advocure (10/13)
+6224007384015,undecided,blanked,macro panthenol cream,50 g,macro group pharmaceuticals,0100000151679,company barcode 31 away; maker holds 2/2 of the 11-digit block,50,block 622400738 is licensed to macro (20/20)
+6224007384015,undecided,blanked,panthenol macro cream,50 g,macro group pharmaceuticals,0100000193846,company barcode 31 away; maker holds 2/2 of the 11-digit block,50,block 622400738 is licensed to macro (20/20)
+6224007394106,undecided,blanked,arthenia cream,20 g,devartlab pharma,0100000017746,brand in same 10-digit block (1); brand barcode 99 away; maker holds 1/1 of the 11-digit block,126,
+6224007394106,undecided,blanked,ebaglow cream,20 g,devartlab pharma,0100000078471,brand in same 10-digit block (1); brand barcode 92 away; maker holds 1/1 of the 11-digit block,126,
+6224007658116,none-owns,blanked,sadoo soap,100 g,company,0100000225882,,0,block 62240076 is licensed to roventis (21/40) - no candidate belongs to it
+6224007658116,none-owns,blanked,vensana massage cream,100 g,company,0100000272091,,0,block 62240076 is licensed to roventis (21/40) - no candidate belongs to it
+6224007706145,resolved,KEPT,prinorelax,30 mg / 10 capsule,liptis,0100000205631,brand in same 10-digit block (1); brand barcode 54 away; maker holds 1/1 of the 11-digit block,126,block 622400770 is licensed to liptis (17/18)
+6224007706145,resolved,blanked,prinorelax,30 mg / 20 capsule,prosperity company,0100000205648,brand in same 10-digit block (1); brand barcode 54 away; maker holds 1/2045 of the 6-digit block,86,block 622400770 is licensed to liptis (17/18)
+6224007706510,undecided,blanked,anadar,30 capsule,liptis pharmaceuticals,0100000012550,company barcode 31 away; maker holds 2/2 of the 11-digit block,50,block 622400770 is licensed to liptis (17/18)
+6224007706510,undecided,blanked,anadar,60 capsule,liptis pharmaceuticals,0100000012567,company barcode 31 away; maker holds 2/2 of the 11-digit block,50,block 622400770 is licensed to liptis (17/18)
+6224007711132,undecided,blanked,levocar,100 mg / 25 mg / 10 tablet,alfacure pharmaceuticals,0100000143643,brand in same 6-digit block (1); company barcode 92 away; maker holds 4/4 of the 10-digit block; brand's other barcodes sit in a different block,62,
+6224007711132,undecided,blanked,levocar,250 mg / 25 mg / 30 tablet,alfacure pharmaceuticals,0100000143650,brand in same 6-digit block (1); company barcode 92 away; maker holds 4/4 of the 10-digit block; brand's other barcodes sit in a different block,62,
+6224007738078,resolved,KEPT,delepe,60 mg / 6 tablet,penta pharma-egypt,0100000065839,company barcode 7 away; maker holds 8/8 of the 11-digit block,60,block 622400773 is licensed to penta (25/32)
+6224007738078,resolved,blanked,steadyfutal,24 mg / 40 tablet,future pharmaceutical industries (fpi),0100000244685,brand's other barcodes sit in a different block,-25,block 622400773 is licensed to penta (25/32)
+6224007738191,undecided,blanked,erectalis,20 mg / 2 tablet,penta pharma-egypt,0100000085882,brand in same 10-digit block (1); brand barcode 214 away; maker holds 5/5 of the 11-digit block,126,block 622400773 is licensed to penta (25/32)
+6224007738191,undecided,blanked,erectalis,20 mg / 4 tablet,penta pharma-egypt,0100000085899,brand in same 10-digit block (1); brand barcode 214 away; maker holds 5/5 of the 11-digit block,126,block 622400773 is licensed to penta (25/32)
+6224007738252,none-owns,blanked,quinostarmax,500 mg / 10 tablet,egyptian home product (ehp),0100000210598,,0,block 622400773 is licensed to penta (25/32) - no candidate belongs to it
+6224007738252,none-owns,blanked,quinostarmax,750 mg / 10 tablet,egyptian home product (ehp),0100000210604,,0,block 622400773 is licensed to penta (25/32) - no candidate belongs to it
+6224007751701,undecided,blanked,ironglor-max,30 tablet,hochster pharmaceutical industries,0100000128305,company barcode 178 away; maker holds 17/17 of the 10-digit block,47,block 622400775 is licensed to hochster (17/18)
+6224007751701,undecided,blanked,ironoglor-max,30 tablet,hochster pharmaceutical industries,0100000128329,company barcode 178 away; maker holds 17/17 of the 10-digit block,47,block 622400775 is licensed to hochster (17/18)
+6224007751732,undecided,blanked,liposom-b complex,30 capsule,hochster pharmaceutical industries,0100000147337,company barcode 147 away; maker holds 17/17 of the 10-digit block,47,block 622400775 is licensed to hochster (17/18)
+6224007751732,undecided,blanked,liposom-b12,1000 mcg / 20 tablet,hochster pharmaceutical industries,0100000147344,company barcode 147 away; maker holds 17/17 of the 10-digit block,47,block 622400775 is licensed to hochster (17/18)
+6224007899014,undecided,blanked,oracin mouth wash,120 ml,panax pharma,0100000187944,,0,
+6224007899014,undecided,blanked,oracin mouth wash,240 ml,panax pharma,0100000187951,,0,
+6224007899144,undecided,blanked,malva vag.douche,120 ml,panax pharma,0100000152980,,0,
+6224007899144,undecided,blanked,malva vag.douche,240 ml,panax pharma,0100000152997,,0,
+6224008073420,resolved,KEPT,sulfax massage cream,60 g,parkville pharmaceuticals,0100000247044,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400807 is licensed to parkville (37/38)
+6224008073420,resolved,blanked,radian massage cream,100 g,aboukir trading,0100000211403,brand's other barcodes sit in a different block,-25,block 622400807 is licensed to parkville (37/38)
+6224008073499,resolved,KEPT,sulfax plus massage gel,60 g,parkville pharmaceuticals,0100000247150,brand in same 10-digit block (1); brand barcode 30 away; maker holds 5/5 of the 11-digit block,126,block 622400807 is licensed to parkville (37/38)
+6224008073499,resolved,blanked,zincoderm topical cream,50 g,pixel pharmaceutical company,0100000286081,maker holds 23/2045 of the 6-digit block,0,block 622400807 is licensed to parkville (37/38)
+6224008073536,undecided,blanked,sulfax massage cream,120 g,parkville pharmaceuticals,0100000247037,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400807 is licensed to parkville (37/38)
+6224008073536,undecided,blanked,sulfax optima formula cream,120 g,parkville pharmaceuticals,0100000247129,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400807 is licensed to parkville (37/38)
+6224008302407,none-owns,blanked,tamoxifen,10 mg / 30 tablet,technopharm,0100000251737,brand in same 11-digit block (1); brand barcode 7 away,115,block 622400830 is licensed to technopharma (8/11) - no candidate belongs to it
+6224008302407,none-owns,blanked,tamoxifen-acdima,10 mg / 30 tablet,acdima international trading,0100000251768,maker holds 25/2045 of the 6-digit block,0,block 622400830 is licensed to technopharma (8/11) - no candidate belongs to it
+6224008365099,resolved,KEPT,d.dep,4000 iu / 30 capsule,globe international pharmaceuticals,0100000062463,brand in same 10-digit block (2); company barcode 31 away; maker holds 4/4 of the 11-digit block,114,block 622400836 is licensed to globe (25/25)
+6224008365099,resolved,blanked,suplfect,30 capsule,utopia pharmaceuticals company,0100000248607,maker holds 32/2045 of the 6-digit block,0,block 622400836 is licensed to globe (25/25)
+6224008585961,undecided,blanked,jelace,20 tablet,linkopharm,0100000132142,company barcode 31 away; maker holds 1/4 of the 11-digit block,31,block 622400858 is licensed to linkopharm (13/20)
+6224008585961,undecided,blanked,jelace,7 sachet,linkopharm,0100000132159,company barcode 31 away; maker holds 1/4 of the 11-digit block,31,block 622400858 is licensed to linkopharm (13/20)
+6224008622031,undecided,blanked,sweetal,1 g / 300 sachet,hygint pharmaceuticals-egypt,0100000249420,company barcode 17 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622400862 is licensed to hygint (14/14)
+6224008622031,undecided,blanked,sweetal,300 tablet,hygint pharmaceuticals-egypt,0100000249475,company barcode 17 away; maker holds 1/1 of the 11-digit block; brand's other barcodes sit in a different block,35,block 622400862 is licensed to hygint (14/14)
+6224008622376,undecided,blanked,lentra,2 g / 10 sachet,hygint pharmaceuticals,0100000142769,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400862 is licensed to hygint (14/14)
+6224008622376,undecided,blanked,lentra,2 g / 14 sachet,hygint pharmaceuticals,0100000142776,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622400862 is licensed to hygint (14/14)
+6224008838012,undecided,blanked,melatex cream spf50,50 ml,hayah lab.,0100000158555,company barcode 24 away; maker holds 3/3 of the 11-digit block,50,block 622400883 is licensed to hayah (14/14)
+6224008838012,undecided,blanked,melatex lightening cream,50 ml,hayah lab.,0100000158579,company barcode 24 away; maker holds 3/3 of the 11-digit block,50,block 622400883 is licensed to hayah (14/14)
+6224008966289,none-owns,blanked,new akim hair oil,120 ml,prima pharm,0100000176238,company barcode 37 away; maker holds 3/9 of the 10-digit block,30,block 622400896 is licensed to cure (6/9) - no candidate belongs to it
+6224008966289,none-owns,blanked,new akim hair oil,60 ml,prima pharm,0100000176245,company barcode 37 away; maker holds 3/9 of the 10-digit block,30,block 622400896 is licensed to cure (6/9) - no candidate belongs to it
+6224008966494,resolved,KEPT,prima growth powder,8 sachet,pharma cure pharmaceuticals,0100000205167,company barcode 6 away; maker holds 6/9 of the 10-digit block,48,block 622400896 is licensed to cure (6/9)
+6224008966494,resolved,blanked,prima growth for children,8 sachet,prima pharma,0100000205150,company barcode 69 away; maker holds 1/1 of the 11-digit block,50,block 622400896 is licensed to cure (6/9)
+6224008966494,resolved,blanked,primadar hair,30 capsule,excellence pharm,0100000205198,,0,block 622400896 is licensed to cure (6/9)
+6224009052509,undecided,blanked,isotretinoin,10 mg / 10 capsule,ranbaxy,0100000129609,company barcode 245 away; maker holds 7/13 of the 10-digit block,35,block 622400905 is licensed to ranbaxy (7/13)
+6224009052509,undecided,blanked,isotretinoin,10 mg / 30 capsule,ranbaxy,0100000129616,company barcode 245 away; maker holds 7/13 of the 10-digit block,35,block 622400905 is licensed to ranbaxy (7/13)
+6224009052516,undecided,blanked,isotretinoin,20 mg / 10 capsule,ranbaxy,0100000129623,company barcode 252 away; maker holds 7/13 of the 10-digit block,35,block 622400905 is licensed to ranbaxy (7/13)
+6224009052516,undecided,blanked,isotretinoin,20 mg / 30 capsule,ranbaxy,0100000129630,company barcode 252 away; maker holds 7/13 of the 10-digit block,35,block 622400905 is licensed to ranbaxy (7/13)
+6224009115211,undecided,blanked,innofer,10 sachet,swivel med,0100000126264,company barcode 99 away; maker holds 3/4 of the 10-digit block,40,
+6224009115211,undecided,blanked,innofer immu,30 tablet,swivel med company,0100000126271,company barcode 99 away; maker holds 3/4 of the 10-digit block,40,
+6224009152025,undecided,blanked,maxical d suspension,120 ml,novell pharma,0100000156155,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6224009152025,undecided,blanked,maxical plus,30 tablet,novell pharma,0100000156162,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6224009259359,undecided,blanked,vardatrin,10 mg / 4 tablet,wadi elneel benta,0100000269985,company barcode 21 away; maker holds 2/3 of the 11-digit block,41,block 622400925 is licensed to wadi (6/8)
+6224009259359,undecided,blanked,vardatrin,20 mg / 4 tablet,wadi elneel benta,0100000269992,company barcode 21 away; maker holds 2/3 of the 11-digit block,41,block 622400925 is licensed to wadi (6/8)
+6224009344086,resolved,KEPT,candy,12 tablet,brother pharma,0100000041093,brand in same 11-digit block (1); brand barcode 69 away; maker holds 2/2 of the 11-digit block,132,block 622400934 is licensed to brother (8/9)
+6224009344086,resolved,blanked,candy-c,12 tablet,brother pharma,0100000041130,company barcode 23 away; maker holds 2/2 of the 11-digit block,50,block 622400934 is licensed to brother (8/9)
+6224009369355,undecided,blanked,vitonex,14 sachet,integra pharm,0100000278369,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400936 is licensed to integra (8/8)
+6224009369355,undecided,blanked,vitonex,20 capsule,integra pharm,0100000278376,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400936 is licensed to integra (8/8)
+6224009369386,undecided,blanked,redand,14 sachet,integra pharm,0100000214220,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400936 is licensed to integra (8/8)
+6224009369386,undecided,blanked,redand,20 capsule,integra pharm,0100000214237,company barcode 7 away; maker holds 2/2 of the 11-digit block,60,block 622400936 is licensed to integra (8/8)
+6224009451036,resolved,KEPT,clindacine art,300 mg / 12 capsule,art pharma,0100000053942,company barcode 24 away; maker holds 1/1 of the 11-digit block,50,
+6224009451036,resolved,blanked,clindacin,300 mg / 12 capsule,arab drug company.,0100000053874,brand's other barcodes sit in a different block,-25,
+6224009650798,undecided,blanked,sokaprixam,10 mg / 2.5 mg / 5 mg / 30 tablet,p & c labs,0100000239711,company barcode 82 away; maker holds 13/13 of the 10-digit block,47,block 622400965 is licensed to p (13/22)
+6224009650798,undecided,blanked,sokaprixam,5 mg / 1.25 mg / 5 mg / 30 tablet,p & c labs,0100000239735,company barcode 82 away; maker holds 13/13 of the 10-digit block,47,block 622400965 is licensed to p (13/22)
+6224009659012,none-owns,blanked,burnaway,10 mg / 30 tablet,geopharma-egypt,0100000037300,company barcode 69 away; maker holds 2/2 of the 11-digit block,50,block 622400965 is licensed to p (13/22) - no candidate belongs to it
+6224009659012,none-owns,blanked,burnaway,20 mg / 20 tablet,geopharma-egypt,0100000037317,company barcode 69 away; maker holds 2/2 of the 11-digit block,50,block 622400965 is licensed to p (13/22) - no candidate belongs to it
+6224009665310,undecided,blanked,alfaclindamycin,300 mg / 10 capsule,rotabiogen for pharmaceutical invest.,0100000007174,company barcode 24 away; maker holds 1/1 of the 11-digit block,50,
+6224009665310,undecided,blanked,alfaclindamycin,300 mg / 2 ml / 5 ampoule,rotabiogen for pharmaceutical invest.,0100000007181,company barcode 24 away; maker holds 1/1 of the 11-digit block,50,
+6224009665327,undecided,blanked,alfaclindamycin,150 mg / 10 capsule,rotabiogen,0100000007167,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6224009665327,undecided,blanked,alfaclindamycin,600 mg / 4 ml / 5 ampoule,rotabiogen for pharmaceutical invest.,0100000007204,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6224009665402,undecided,blanked,jonmera,10 sachet,rotabiogen for pharmaceutical invest.,0100000133071,company barcode 68 away; maker holds 7/7 of the 10-digit block,47,
+6224009665402,undecided,blanked,jonmera rosehip,10 sachet,rotabiogen,0100000133088,company barcode 68 away; maker holds 7/7 of the 10-digit block,47,
+6224009669172,resolved,KEPT,staticap,120 mg / 20 capsule,mira international,0100000244494,company barcode 137 away; maker holds 7/7 of the 10-digit block,47,
+6224009669172,resolved,blanked,statirose,20 mg / 10 tablet,pharmagin-egypt,0100000244517,,0,
+6224009669370,undecided,blanked,lornicam,4 mg / 30 tablet,mira international,0100000149409,brand in same 10-digit block (1); company barcode 7 away; maker holds 1/1 of the 11-digit block,124,
+6224009669370,undecided,blanked,lornicam,8 mg / 30 tablet,mira international,0100000149423,brand in same 10-digit block (1); company barcode 7 away; maker holds 1/1 of the 11-digit block,124,
+6224009669929,undecided,blanked,perpdel,100 g,atlantic group,0100000198339,,0,
+6224009669929,undecided,blanked,yogin cream,100 g,atlantic group,0100000283660,,0,
+6224009687374,undecided,blanked,moxavidex,400 mg / 10 tablet,utopia,0100000168066,company barcode 62 away; maker holds 1/1 of the 11-digit block,50,block 622400968 is licensed to utopia (25/31)
+6224009687374,undecided,blanked,moxavidex,400 mg / 5 tablet,utopia pharmaceuticals company,0100000168073,company barcode 62 away; maker holds 1/1 of the 11-digit block,50,block 622400968 is licensed to utopia (25/31)
+6224009702107,none-owns,blanked,rontigrone,400 mg / 20 tablet,egypharma,0100000221990,maker holds 25/2045 of the 6-digit block,0,block 622400970 is licensed to sovalue (5/8) - no candidate belongs to it
+6224009702107,none-owns,blanked,rontigrone,400 mg / 30 tablet,egypharma,0100000222003,maker holds 25/2045 of the 6-digit block,0,block 622400970 is licensed to sovalue (5/8) - no candidate belongs to it
+6224009799046,none-owns,blanked,cipalafil,10 mg / 4 tablet,mash premiere,0100000051184,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622400979 is licensed to biomed (5/8) - no candidate belongs to it
+6224009799046,none-owns,blanked,cipalafil,5 mg / 30 tablet,mash premiere,0100000051214,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,block 622400979 is licensed to biomed (5/8) - no candidate belongs to it
+6224009944156,resolved,KEPT,betadine antiseptic soln,10 %,mundipharma,0100000028759,brand in same 11-digit block (1); brand barcode 55 away; maker holds 2/2 of the 11-digit block,132,block 622400994 is licensed to mundipharma (4/7)
+6224009944156,resolved,blanked,fleboton,3 ampoule,mina pharm,0100000096437,,0,block 622400994 is licensed to mundipharma (4/7)
+6224009944200,resolved,KEPT,betadine vaginal douche,10 %,mundipharma,0100000028865,company barcode 68 away; maker holds 4/4 of the 10-digit block,47,block 622400994 is licensed to mundipharma (4/7)
+6224009944200,resolved,blanked,daktacort cream,15 g,janssen cilag,0100000063132,maker holds 1/301 of the 7-digit block,3,block 622400994 is licensed to mundipharma (4/7)
+6224009967544,resolved,KEPT,milga,40 tablet,eva pharma,0100000163184,company barcode 167 away; maker holds 11/12 of the 10-digit block,44,block 622400996 is licensed to eva (11/13)
+6224009967544,resolved,blanked,novalgin oblong,500 mg / 10 tablet,sanofi,0100000180648,maker holds 1/301 of the 7-digit block,3,block 622400996 is licensed to eva (11/13)
+6224010520509,none-owns,blanked,tola hair shampoo,250 ml,alba pharma,0100000257739,company barcode 274 away; maker holds 7/7 of the 10-digit block,47,block 622401052 is licensed to original (16/25) - no candidate belongs to it
+6224010520509,none-owns,blanked,tola shampoo anti dandruff,250 ml,alba pharma,0100000257760,company barcode 274 away; maker holds 7/7 of the 10-digit block,47,block 622401052 is licensed to original (16/25) - no candidate belongs to it
+6224010704107,resolved,KEPT,movxir,500 mg / 50 mg / 20 tablet,elixir pharma,0100000168028,company barcode 7 away; maker holds 1/4 of the 11-digit block,41,block 622401070 is licensed to elixir (9/15)
+6224010704107,resolved,blanked,movacartin,30 capsule,medicolena,0100000167649,,0,block 622401070 is licensed to elixir (9/15)
+6224011019095,undecided,blanked,calcitrix,20 tablet,dawaa pharma,0100000039380,,0,
+6224011019095,undecided,blanked,calcitrix,30 tablet,dawaa pharma,0100000039397,,0,
+6224011019255,undecided,blanked,ivy acetyl cysteine syrup,100 ml,dawa egypt pharma,0100000130384,company barcode 38 away; maker holds 1/1 of the 11-digit block,50,
+6224011019255,undecided,blanked,ivy acetyl cysteine syrup,120 ml,dawa egypt pharma,0100000130391,company barcode 38 away; maker holds 1/1 of the 11-digit block,50,
+6224011160100,undecided,blanked,viocyst,30 tablet,viomix,0100000275627,company barcode 6 away; maker holds 3/3 of the 10-digit block,57,
+6224011160100,undecided,blanked,viocyst,60 tablet,viomix,0100000275634,company barcode 6 away; maker holds 3/3 of the 10-digit block,57,
+6224011378222,none-owns,blanked,fast freeze magnesium massage spray,150 ml,rotabiogen,0100000091586,company barcode 113 away; maker holds 5/6 of the 10-digit block,42,block 622401137 is licensed to ibm (15/27) - no candidate belongs to it
+6224011378222,none-owns,blanked,fast freeze magnesium massage spray,200 ml,rotabiogen,0100000091593,company barcode 113 away; maker holds 5/6 of the 10-digit block,42,block 622401137 is licensed to ibm (15/27) - no candidate belongs to it
+6224011379021,none-owns,blanked,neximerican,40 mg / 14 capsule,paxal,0100000176931,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622401137 is licensed to ibm (15/27) - no candidate belongs to it
+6224011379021,none-owns,blanked,neximerican,40 mg / 21 capsule,paxal pharmaceutical,0100000176948,brand in same 11-digit block (1); brand barcode 7 away; maker holds 3/3 of the 11-digit block,155,block 622401137 is licensed to ibm (15/27) - no candidate belongs to it
+6224011605038,undecided,blanked,sideral active 15 orodispersible sticks,1 tablet,al esraa pharmaceutical optima,0100000234464,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 622401160 is licensed to al (11/13)
+6224011605038,undecided,blanked,sideral folic 20 orodispersible sticks,1 tablet,al esraa pharmaceutical optima,0100000234501,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 622401160 is licensed to al (11/13)
+6224011817608,undecided,blanked,prednisolone eva pharma,20 mg / 20 tablet,eva pharma,0100000203873,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622401181 is licensed to eva (7/7)
+6224011817608,undecided,blanked,prednisolone-evapharma,5 mg / 30 tablet,eva pharma,0100000203880,company barcode 14 away; maker holds 1/1 of the 11-digit block,60,block 622401181 is licensed to eva (7/7)
+6224011817608,undecided,blanked,prednisolone,20 mg / 20 tablet,arab drug company (adco),0100000203842,duplicate row,0,block 622401181 is licensed to eva (7/7)
+6224011830010,none-owns,blanked,glucose,10 % / 1 vial,ultimate pharma,0100000109861,brand's other barcodes sit in a different block,-25,block 62240118 is licensed to eva (7/7) - no candidate belongs to it
+6224011830010,none-owns,blanked,glucose,10 % / 1 vial,el nasr,0100000109878,brand's other barcodes sit in a different block,-25,block 62240118 is licensed to eva (7/7) - no candidate belongs to it
+6225000029101,undecided,blanked,clear face soap,100 g,top.z pharma,0100000053416,company barcode 24 away; maker holds 6/6 of the 11-digit block,50,block 622500002 is licensed to top (6/11)
+6225000029101,undecided,blanked,lavage clear face soap,,top.z pharma,0100000141731,company barcode 24 away; maker holds 6/6 of the 11-digit block,50,block 622500002 is licensed to top (6/11)
+6225000029194,undecided,blanked,we.gel gel,25 g,top.z pharma,0100000280416,company barcode 24 away; maker holds 6/6 of the 11-digit block,50,block 622500002 is licensed to top (6/11)
+6225000029194,undecided,blanked,we.gel gel,75 g,top.z pharma,0100000280423,company barcode 24 away; maker holds 6/6 of the 11-digit block,50,block 622500002 is licensed to top (6/11)
+6225000047709,resolved,KEPT,sweetal,2 g / 50 sachet,hygint pharmaceuticals-egypt,0100000249468,brand in same 11-digit block (1); brand barcode 21 away; maker holds 5/5 of the 11-digit block,132,
+6225000047709,resolved,blanked,sweetal stevia,2 g / 50 sachet,hygint pharmaceuticals,0100000249529,company barcode 14 away; maker holds 5/5 of the 11-digit block,60,
+6225000065413,resolved,KEPT,silver seas,20 capsule,echemico for trade,0100000235348,company barcode 7 away; maker holds 1/5 of the 11-digit block,40,
+6225000065413,resolved,blanked,silvana ananas,20 sachet,vida pharmaceuticals,0100000235324,,0,
+6225000177840,resolved,KEPT,sweetal,1 g / 25 sachet,hygint pharmaceuticals-egypt,0100000249413,brand in same 11-digit block (3); brand barcode 17 away; maker holds 5/5 of the 11-digit block,155,block 622500017 is licensed to hygint (5/8)
+6225000177840,resolved,blanked,sweetal powdered sugar,250 g,hygint pharmaceuticals-egypt,0100000249499,company barcode 7 away; maker holds 5/5 of the 11-digit block,60,block 622500017 is licensed to hygint (5/8)
+6225000257962,undecided,blanked,shire,25,medicina medical ltd.,0100000234280,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,
+6225000257962,undecided,blanked,shire,50,medicina medical ltd.,0100000234297,company barcode 31 away; maker holds 1/1 of the 11-digit block,50,
+6225000341661,undecided,blanked,gatarexib,60 mg / 20 tablet,al hayat pharmaceuticals,0100000104903,,0,
+6225000341661,undecided,blanked,gatarexib,90 mg / 30 tablet,al hayat pharmaceuticals,0100000104910,,0,
+6225000354111,resolved,KEPT,empacoza,10 mg / 30 tablet,zeta pharm,0100000082607,brand in same 11-digit block (1); brand barcode 17 away; maker holds 3/3 of the 11-digit block,155,
+6225000354111,resolved,blanked,forflozin,10 mg / 30 tablet,atco pharma,0100000099643,brand's other barcodes sit in a different block,-25,
+6225000411814,resolved,KEPT,trypsoxir,10 tablet,elixir pharma,0100000263266,company barcode 7 away; maker holds 7/7 of the 11-digit block,60,block 622500041 is licensed to elixir (7/12)
+6225000411814,resolved,blanked,trypsopen,30 tablet,copex grand egypt,0100000263259,,0,block 622500041 is licensed to elixir (7/12)
+6225000486713,undecided,blanked,cempion,10 sachet,neutra company,0100000046364,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,
+6225000486713,undecided,blanked,cempion,14 sachet,neutra company,0100000046371,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,
+6225000643338,undecided,blanked,biorefamin,200 mg / 10 tablet,sovalue pharma,0100000031643,,0,
+6225000643338,undecided,blanked,biorefamin,550 mg / 20 tablet,sovalue pharma,0100000031674,,0,
+6225000666924,resolved,KEPT,benmuv massage gel,120 g,acino,0100000028025,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/1 of the 11-digit block,155,
+6225000666924,resolved,blanked,benmuv massage spray,200 ml,acino,0100000028049,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6225000790513,resolved,KEPT,royal ginsovita,20 capsule,avantic,0100000224496,company barcode 99 away; maker holds 1/1 of the 10-digit block,47,
+6225000790513,resolved,blanked,royal jelly,1000 mg / 12 capsule,pharco,0100000224533,brand's other barcodes sit in a different block,-25,
+6225001003773,resolved,KEPT,cefix hair falling control hair lotion,120 ml,biomedica,0100000045220,company barcode 45 away; maker holds 1/1 of the 11-digit block,50,
+6225001003773,resolved,blanked,cefix hair spray,120 ml,egapico pharma,0100000045244,,0,
+6225550070271,undecided,blanked,corpal hair cream,50 ml,imaige,0100000058985,,0,
+6225550070271,undecided,blanked,orient-n nipple balm cream,50 ml,pharmacia elite,0100000189559,,0,
+6227200004124,undecided,blanked,follitone hair spray,120 ml,original pharma group,0100000099100,company barcode 6 away; maker holds 2/2 of the 11-digit block,60,
+6227200004124,undecided,blanked,u.v block sun screen cream,75 g,original pharma group,0100000264386,company barcode 6 away; maker holds 2/2 of the 11-digit block,60,
+6235400002130,undecided,blanked,j.b.c cream,100 g,kmt pharma,0100000131411,,0,
+6235400002130,undecided,blanked,j.b.c cream,50 g,egyptian canadian for drug trading,0100000131428,,0,
+6281200000265,resolved,KEPT,momenta cream,15 g,jamjoom pharmaceuticals,0100000165737,company barcode 7 away; maker holds 2/2 of the 11-digit block; brand's other barcodes sit in a different block,35,
+6281200000265,resolved,blanked,mometasone furoate cream,15 ml,egpi,0100000165768,,0,
+6291100082711,undecided,blanked,mebo,0.25 %,julphar,0100000156735,company barcode 30 away; maker holds 2/2 of the 10-digit block,47,block 629110008 is licensed to julphar (19/19)
+6291100082711,undecided,blanked,mebo scar oint,30 g,julphar,0100000156773,company barcode 30 away; maker holds 2/2 of the 10-digit block,47,block 629110008 is licensed to julphar (19/19)
+6291100083367,identical-record,KEPT,mebo,0.25 %,julphar,0100000156728,company barcode 55 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6291100083367,identical-record,blanked,mebo,0.25 %,julphar,0100000156742,company barcode 55 away; maker holds 1/1 of the 11-digit block,50,same product listed twice in the source data
+6291100083879,resolved,KEPT,butalin,100 mcg / 200,julphar,0100000037522,maker holds 2/2 of the 10-digit block,37,block 629110008 is licensed to julphar (19/19)
+6291100083879,resolved,blanked,butaline e.r,7.5 mg / 30 capsule,adwia,0100000037539,,0,block 629110008 is licensed to julphar (19/19)
+6335014028172,undecided,blanked,day vitamin with iron,20 tablet,ibn sina,0100000064740,company barcode 99 away; maker holds 1/1 of the 10-digit block,47,
+6335014028172,undecided,blanked,hypol,20 capsule,ibn sina,0100000122334,company barcode 99 away; maker holds 1/1 of the 10-digit block,47,
+6430070090412,undecided,blanked,biofraiche lotion,120 ml,egy biotics,0100000031100,,0,
+6430070090412,undecided,blanked,biofrost,100 ml,copad egypt,0100000031186,,0,
+6772505071024,undecided,blanked,moon light whitening lotion,100 ml,el-sisi international co.,0100000166543,,0,
+6772505071024,undecided,blanked,moon light cream,50 g,el-sisi international co.,0100000166536,brand's other barcodes sit in a different block,-25,
+6774433700007,resolved,KEPT,acik cream,50 g,novogen,0100000001530,company barcode 7 away; maker holds 1/1 of the 11-digit block,60,
+6774433700007,resolved,blanked,vibramycin,100 mg / 10 capsule,pfizer,0100000273883,,0,
+769503325477,none-owns,blanked,calamine,15 %,philo pharm pharmaceuticals,0100000038482,,0,block 769503325 is licensed to novex (13/13) - no candidate belongs to it
+769503325477,none-owns,blanked,calamine lotion,100 ml,pharco,0100000038529,,0,block 769503325 is licensed to novex (13/13) - no candidate belongs to it
+8002660030047,undecided,blanked,klacid,125 mg / 5 ml,abbott laboratories,0100000137505,brand in same 9-digit block (2); company barcode 31 away; maker holds 1/1 of the 11-digit block,108,block 800266003 is licensed to abbott (18/20)
+8002660030047,undecided,blanked,klacid,500 mg / 500 vial,abbott laboratories,0100000137543,brand in same 9-digit block (2); company barcode 31 away; maker holds 1/1 of the 11-digit block,108,block 800266003 is licensed to abbott (18/20)
+8002660037640,resolved,KEPT,rytmonorm,150 mg / 30 tablet,abbott laboratories,0100000225547,company barcode 7 away; maker holds 3/4 of the 11-digit block,53,block 800266003 is licensed to abbott (18/20)
+8002660037640,resolved,blanked,rytmonorm,70 mg / 20 ml / 5 ampoule,al kamal importing & marketing co,0100000225554,,0,block 800266003 is licensed to abbott (18/20)
+8002660037688,undecided,blanked,brufen,600 mg / 10 sachet,abbott laboratories,0100000036945,brand in same 9-digit block (3); company barcode 17 away; maker holds 3/4 of the 11-digit block,111,block 800266003 is licensed to abbott (18/20)
+8002660037688,undecided,blanked,brufen,600 mg / 30 tablet,abbott laboratories,0100000036969,brand in same 9-digit block (3); company barcode 17 away; maker holds 3/4 of the 11-digit block,111,block 800266003 is licensed to abbott (18/20)
+8002660038203,resolved,KEPT,klacid,500 mg / 14 tablet,abbott laboratories,0100000137536,brand in same 11-digit block (2); brand barcode 7 away; maker holds 4/4 of the 11-digit block,155,block 800266003 is licensed to abbott (18/20)
+8002660038203,resolved,blanked,klacid xl,500 mg / 14 tablet,abbott laboratories,0100000137550,company barcode 7 away; maker holds 4/4 of the 11-digit block,60,block 800266003 is licensed to abbott (18/20)
+8410175067180,resolved,KEPT,hero baby feh milk,400 g,hero mea trading,0100000118733,company barcode 14 away; maker holds 2/2 of the 11-digit block,60,block 841017506 is licensed to hero (5/5)
+8410175067180,resolved,blanked,neocate junior powder,400 g,united company for trading & distribution,0100000173855,,0,block 841017506 is licensed to hero (5/5)
+8410885090423,resolved,KEPT,neocarbon,30 capsule,walfarm pharmaceuticals,0100000173824,brand in same 11-digit block (1); brand barcode 7 away; maker holds 1/2 of the 11-digit block,142,block 841088509 is licensed to walfarm (4/5)
+8410885090423,resolved,blanked,marnys neocarbon,30 capsule,walfarm pharmaceuticals,0100000154397,company barcode 24 away; maker holds 1/2 of the 11-digit block,37,block 841088509 is licensed to walfarm (4/5)
+8410885094643,resolved,KEPT,l-omega-3,30 capsule,walfarm,0100000138823,maker holds 4/5 of the 9-digit block,29,block 841088509 is licensed to walfarm (4/5)
+8410885094643,resolved,blanked,allmed l-omega 3,30 capsule,allmed ltd,0100000008454,,0,block 841088509 is licensed to walfarm (4/5)
+8427324890223,undecided,blanked,systane eye gel drops,10 ml,novartis scientific office,0100000250716,maker holds 1/2 of the 8-digit block,18,
+8427324890223,undecided,blanked,systane ultra eye drops,10 ml,novartis scientific office,0100000250761,maker holds 1/2 of the 8-digit block,18,
+8699546095087,undecided,blanked,becozym forte 20 dragees,,bayer healthcare,0100000026571,maker holds 2/2 of the 7-digit block,28,
+8699546095087,undecided,blanked,becozyme-c fort,30 tablet,bayer healthcare,0100000026595,maker holds 2/2 of the 7-digit block,28,
+8715845004671,undecided,blanked,swisslac ar1 milk,400 g,eagles international co.,0100000249642,maker holds 1/1 of the 9-digit block,34,
+8715845004671,undecided,blanked,swisslac premium 1 milk,400 g,eagles international co.,0100000249666,maker holds 1/1 of the 9-digit block,34,
+9790009003492,undecided,blanked,mebo,5 patch,julphar,0100000156759,,0,
+9790009003492,undecided,blanked,mebo c cream,25 g,company,0100000156766,,0,

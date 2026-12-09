@@ -1,0 +1,2012 @@
+{
+ "version": 1,
+ "collections": {
+  "categories": [
+   {
+    "id": "b10a62f8-b769-4a34-ad6b-14aea078fb9b",
+    "sku": "0300000000018",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "cold products",
+    "nameAr": "cold products",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "cd1ef474-7a20-4f50-972d-75b951fec598",
+    "sku": "0300000000025",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "vitamin c antioxidant",
+    "nameAr": "vitamin c antioxidant",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "b2bc99f0-d674-44f8-892b-82962dc4ab8b",
+    "sku": "0300000000032",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "soothing & moisturizing spray",
+    "nameAr": "soothing & moisturizing spray",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "3918d938-1831-4926-a5e1-7ea9210b9d03",
+    "sku": "0300000000049",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "neuropathic pain",
+    "nameAr": "neuropathic pain",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "cb603354-c773-478e-a010-d9d6ce621ada",
+    "sku": "0300000000056",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "management of neuropathic pain",
+    "nameAr": "management of neuropathic pain",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "299e1655-3b51-44fd-97bd-a56d15b9b062",
+    "sku": "0300000000063",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "lubricant",
+    "nameAr": "lubricant",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "sku": "0300000000070",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "antineoplastic",
+    "nameAr": "antineoplastic",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "cabd46d2-6fd8-4a0b-9582-30ceadcf66e0",
+    "sku": "0300000000087",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "antifungal",
+    "nameAr": "antifungal",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "4c85f52d-fc83-4f31-b38a-1ea082a7fa4a",
+    "sku": "0300000000094",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "immunoglobulin",
+    "nameAr": "immunoglobulin",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "b01ff809-6dc9-4afa-9c4a-b9cde6e3c5e5",
+    "sku": "0300000000100",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "vitamin a",
+    "nameAr": "vitamin a",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "b1208c3c-03cf-4791-a269-56f968d8c20e",
+    "sku": "0300000000117",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "soothing agent",
+    "nameAr": "soothing agent",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "e7948d7f-b66d-4066-b819-6f5e17bfc24d",
+    "sku": "0300000000124",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "eye contour",
+    "nameAr": "eye contour",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "d8bf2f89-a0f2-4ab1-a763-27fe75381c59",
+    "sku": "0300000000131",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "skin care",
+    "nameAr": "skin care",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "02018729-db67-453a-ac95-3a3b6c0f2bdf",
+    "sku": "0300000000148",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "sun block",
+    "nameAr": "sun block",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "610e23a1-f355-457a-a1c0-ba856941ac2f",
+    "sku": "0300000000155",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "antioxidant",
+    "nameAr": "antioxidant",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "94920e48-b72c-4af9-84be-86cc5171026e",
+    "sku": "0300000000162",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "anti-diabetic",
+    "nameAr": "anti-diabetic",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "4d082d99-12e7-4d57-87b4-c0087d839aea",
+    "sku": "0300000000179",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "anti-diabetic insulin analouge",
+    "nameAr": "anti-diabetic insulin analouge",
+    "parentId": "94920e48-b72c-4af9-84be-86cc5171026e",
+    "isActive": true
+   },
+   {
+    "id": "bf4024e7-2b1b-462d-9253-27a7fa86b36c",
+    "sku": "0300000000186",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "vitamin c",
+    "nameAr": "vitamin c",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "bd07ccd0-3513-440d-a6d5-c1eed50215ca",
+    "sku": "0300000000193",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "multivitamins",
+    "nameAr": "multivitamins",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "e8083851-d3a4-4602-9a99-06b9a0850ac4",
+    "sku": "0300000000209",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "antiseptic",
+    "nameAr": "antiseptic",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "14c46be2-fc4c-4012-81a5-61c2834d59ed",
+    "sku": "0300000000216",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "omega 3",
+    "nameAr": "omega 3",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "dbe16f3c-1516-4e7f-8611-d01469eddb03",
+    "sku": "0300000000223",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "whitening topical",
+    "nameAr": "whitening topical",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "b62f0510-af97-4de7-aa0e-eedcce4fa6f8",
+    "sku": "0300000000230",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "vaccine",
+    "nameAr": "vaccine",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "e5d5c8cb-b285-483f-9fec-16b295a3c51d",
+    "sku": "0300000000247",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "whitening",
+    "nameAr": "whitening",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "c9b3340f-1198-46a9-858a-f8854b26b1ba",
+    "sku": "0300000000254",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "laxative",
+    "nameAr": "laxative",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "2df58bb1-42d8-439b-92a5-66422aeff55c",
+    "sku": "0300000000261",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "psychiatric",
+    "nameAr": "psychiatric",
+    "parentId": null,
+    "isActive": true
+   },
+   {
+    "id": "9b8b66b1-a401-4aed-b286-f503d19cc235",
+    "sku": "0300000000278",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "psychiatric antipsychotics",
+    "nameAr": "psychiatric antipsychotics",
+    "parentId": "2df58bb1-42d8-439b-92a5-66422aeff55c",
+    "isActive": true
+   }
+  ],
+  "drugs": [
+   {
+    "id": "1a352ce5-7df2-4bd7-9b6b-c1b07766a97f",
+    "sku": "0100000000014",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "جهاز محاليل",
+    "nameAr": "جهاز محاليل",
+    "company": "company",
+    "barcode": "6224007240113",
+    "dosageForm": "OTHER",
+    "categoryId": null,
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 1500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "cf620e70-6144-418f-b62b-c76fb23d53a9",
+    "sku": "0100000000021",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "1 2 3 (one two three) 20 f.c.tabs",
+    "nameAr": "ون تو ثري",
+    "genericName": "chlorpheniramine+paracetamol+pseudoephedrine",
+    "sideName": "20 tablet",
+    "company": "hikma pharma",
+    "barcode": "6221000000010",
+    "dosageForm": "TABLET_FC",
+    "categoryId": "b10a62f8-b769-4a34-ad6b-14aea078fb9b",
+    "activeIngredients": [
+     {
+      "ingredient": "chlorpheniramine",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "paracetamol",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "pseudoephedrine",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 4000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "9234aefb-2853-478a-b2df-854516136e71",
+    "sku": "0100000000038",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "1 2 3 extra",
+    "nameAr": "ون تو ثري اكسترا",
+    "genericName": "chlorpheniramine+paracetamol(acetaminophen)+pseudoephedrine",
+    "sideName": "20 tablet",
+    "company": "hikma pharma",
+    "barcode": "6221000010828",
+    "dosageForm": "TABLET_FC",
+    "categoryId": "b10a62f8-b769-4a34-ad6b-14aea078fb9b",
+    "activeIngredients": [
+     {
+      "ingredient": "chlorpheniramine",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "paracetamol",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "pseudoephedrine",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 5000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "8d0755f7-33fa-4cea-a9a8-fe4db71837cc",
+    "sku": "0100000000045",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "1 2 3 susp",
+    "nameAr": "1 2 3",
+    "genericName": "chlorpheniramine+paracetamol(acetaminophen)+pseudoephedrine",
+    "sideName": "120 ml",
+    "company": "hikma pharma",
+    "dosageForm": "SUSPENSION",
+    "categoryId": "b10a62f8-b769-4a34-ad6b-14aea078fb9b",
+    "activeIngredients": [
+     {
+      "ingredient": "chlorpheniramine",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "paracetamol",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "pseudoephedrine",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 700,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "09e1b763-6b65-468d-b182-291f59a53c60",
+    "sku": "0100000000052",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "1 2 3 syrup",
+    "nameAr": "ون تو ثري شراب",
+    "genericName": "chlorpheniramine+paracetamol+pseudoephedrine",
+    "sideName": "120 ml",
+    "company": "hikma pharma",
+    "barcode": "6221000003295",
+    "dosageForm": "SYRUP",
+    "categoryId": "b10a62f8-b769-4a34-ad6b-14aea078fb9b",
+    "activeIngredients": [
+     {
+      "ingredient": "chlorpheniramine",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "paracetamol",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "pseudoephedrine",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 4000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "959c0e04-3d8f-417b-aac6-a96a2402f454",
+    "sku": "0100000000069",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "2hc f.c.t",
+    "nameAr": "تو اتش سي اف سي تي",
+    "genericName": "vitamin c 1 gm",
+    "sideName": "20 tablet",
+    "company": "novacure",
+    "dosageForm": "TABLET_FC",
+    "categoryId": "cd1ef474-7a20-4f50-972d-75b951fec598",
+    "activeIngredients": [
+     {
+      "ingredient": "vitamin c 1 gm",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 12000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "449ea25a-6a1a-40d4-9bc9-a33dd8027212",
+    "sku": "0100000000076",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "2m whites beegu marin spray",
+    "nameAr": "2 ام وايتس بيجو مارين سبراي",
+    "genericName": "sea water+eucalyptus+glycerin+hyaluronic acid",
+    "company": "2m whites pharma",
+    "dosageForm": "SPRAY",
+    "categoryId": "b2bc99f0-d674-44f8-892b-82962dc4ab8b",
+    "activeIngredients": [
+     {
+      "ingredient": "sea water",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "eucalyptus",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "glycerin",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "hyaluronic acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 13500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "63654b75-0ea9-4631-b688-a1f859b36e72",
+    "sku": "0100000000083",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "3 fly",
+    "nameAr": "3 فلي",
+    "genericName": "palmitoylethanolamide(pea)",
+    "sideName": "1200 mg / 20 tablet",
+    "company": "drug pharma egypt",
+    "dosageForm": "TABLET",
+    "categoryId": "3918d938-1831-4926-a5e1-7ea9210b9d03",
+    "activeIngredients": [
+     {
+      "ingredient": "palmitoylethanolamide",
+      "concentration": 1200.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 2600,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "72d324f2-eafe-4ab3-97d3-af6b2005b32f",
+    "sku": "0100000000090",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "3 fly",
+    "nameAr": "ثري فلاي",
+    "genericName": "palmitoylethanolamide",
+    "sideName": "1200 mg / 20 tablet",
+    "company": "drug pharma egypt",
+    "dosageForm": "TABLET",
+    "categoryId": "3918d938-1831-4926-a5e1-7ea9210b9d03",
+    "activeIngredients": [
+     {
+      "ingredient": "palmitoylethanolamide",
+      "concentration": 1200.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 39000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "46846c7f-d2a6-4aae-962c-2941efdd444b",
+    "sku": "0100000000106",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "3 fly",
+    "nameAr": "ثري فلاي",
+    "genericName": "palmitoylethanolamide",
+    "sideName": "300 mg / 20 tablet",
+    "company": "drug pharma egypt",
+    "dosageForm": "TABLET",
+    "categoryId": "3918d938-1831-4926-a5e1-7ea9210b9d03",
+    "activeIngredients": [
+     {
+      "ingredient": "palmitoylethanolamide",
+      "concentration": 300.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 14000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "52d12117-88f5-4183-869b-59a150733468",
+    "sku": "0100000000113",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "3 fly",
+    "nameAr": "ثري فلاي",
+    "genericName": "palmitoylethanolamide",
+    "sideName": "400 mg / 20 tablet",
+    "company": "drug pharma egypt",
+    "dosageForm": "TABLET",
+    "categoryId": "cb603354-c773-478e-a010-d9d6ce621ada",
+    "activeIngredients": [
+     {
+      "ingredient": "palmitoylethanolamide",
+      "concentration": 400.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 18500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "69918c25-1456-46fd-9647-e872c5548445",
+    "sku": "0100000000120",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "3 fly",
+    "nameAr": "ثري فلاي",
+    "genericName": "palmitoylethanolamide",
+    "sideName": "600 mg / 20 tablet",
+    "company": "drug pharma egypt",
+    "dosageForm": "TABLET",
+    "categoryId": "3918d938-1831-4926-a5e1-7ea9210b9d03",
+    "activeIngredients": [
+     {
+      "ingredient": "palmitoylethanolamide",
+      "concentration": 600.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 22500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "52e12954-56b9-42ca-8c21-657f0c607643",
+    "sku": "0100000000137",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "360- nutrition probiotics",
+    "nameAr": "360 نيوتريشن بروبيوتيك 14 كبسولة",
+    "genericName": "bifidobacterium lactis lactobacillus acidophilus bifidobacterium lactis lactobacillus paracasei",
+    "sideName": "14 capsule",
+    "barcode": "6222006504267",
+    "dosageForm": "CAPSULE",
+    "categoryId": null,
+    "activeIngredients": [
+     {
+      "ingredient": "bifidobacterium lactis lactobacillus acidophilus bifidobacterium lactis lactobacillus paracasei",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 14,
+      "type": "UNIT",
+      "name": "capsule"
+     }
+    ],
+    "requiresRx": false,
+    "price": 30000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "1b8b051a-5f49-4497-a38b-03dd2e4c83f9",
+    "sku": "0100000000144",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "4 wet intimate gel",
+    "nameAr": "فور ويت انتيميت جل",
+    "sideName": "100 ml",
+    "company": "brother pharma",
+    "dosageForm": "GEL",
+    "categoryId": "299e1655-3b51-44fd-97bd-a56d15b9b062",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 4000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "e9b36954-0ab9-4dc0-9adb-917d1cc92859",
+    "sku": "0100000000151",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "5-fluorouracil-ebewe",
+    "nameAr": "فلورويوراسيل",
+    "genericName": "fluorouracil",
+    "sideName": "250 mg / 5 ml / 1 vial",
+    "company": "acdima international trading",
+    "barcode": "9088881320685",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "fluorouracil",
+      "concentration": 250.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 7400,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "e0f897ab-2190-45e2-ad57-aafa338dc83b",
+    "sku": "0100000000168",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "5-ht",
+    "nameAr": "5-ht 200 مجم 20 كبسولة",
+    "genericName": "l-5-hydroxy-tryptophan",
+    "sideName": "200 mg / 60 capsule",
+    "company": "puritans pride",
+    "dosageForm": "CAPSULE",
+    "categoryId": null,
+    "activeIngredients": [
+     {
+      "ingredient": "l-5-hydroxy-tryptophan",
+      "concentration": 200.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 6,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 60,
+      "type": "UNIT",
+      "name": "capsule"
+     }
+    ],
+    "requiresRx": false,
+    "price": 4400,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "1d119426-b11d-4b52-b8e0-42917f38098b",
+    "sku": "0100000000175",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "5fu",
+    "nameAr": "5-فلورويوراسيل 250مجم/5مل فيال",
+    "genericName": "fluorouracil",
+    "sideName": "250 mg / 5 ml / 1 vial",
+    "company": "general technology-egypt",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "fluorouracil",
+      "concentration": 250.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 900,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "234701a1-0801-4f0b-bcbc-c74a2aa41dd7",
+    "sku": "0100000000182",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "a.one soap",
+    "nameAr": "اي وان صابونة",
+    "sideName": "100 g",
+    "company": "a one pharm",
+    "dosageForm": "OTHER",
+    "categoryId": "cabd46d2-6fd8-4a0b-9582-30ceadcf66e0",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 950,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "8043b5a1-d7b5-46ca-a566-0b0d2200492c",
+    "sku": "0100000000199",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "a.t.g fresenius",
+    "nameAr": "ايه تي جي فريسنيس",
+    "genericName": "anti-t lymphocyte(anti-thymocyte) immunoglobulin=a.t.g.",
+    "sideName": "20 mg / 20 vial",
+    "company": "fresenius kabi",
+    "dosageForm": "VIAL",
+    "categoryId": "4c85f52d-fc83-4f31-b38a-1ea082a7fa4a",
+    "activeIngredients": [
+     {
+      "ingredient": "anti-t lymphocyte immunoglobulin=a.t.g.",
+      "concentration": 20.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 110000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": false
+   },
+   {
+    "id": "6cdd32c4-e9ef-4fe9-a4ab-fa1a4530b7d5",
+    "sku": "0100000000205",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "a-viton",
+    "nameAr": "ا-فيتون",
+    "genericName": "vitamin a",
+    "sideName": "50000 iu / 20 capsule",
+    "company": "kahira",
+    "barcode": "6221068101001",
+    "dosageForm": "CAPSULE",
+    "categoryId": "b01ff809-6dc9-4afa-9c4a-b9cde6e3c5e5",
+    "activeIngredients": [
+     {
+      "ingredient": "vitamin a",
+      "concentration": 50000.0,
+      "unit": "IU"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "capsule"
+     }
+    ],
+    "requiresRx": false,
+    "price": 1900,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "2decc4da-060e-4f7f-81fa-a2074975ac4f",
+    "sku": "0100000000212",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "a1 cream",
+    "nameAr": "ايه وان بيبي كريم",
+    "genericName": "castor oil+zinc oxide+arachis oil+bees wax",
+    "sideName": "100 g",
+    "company": "egd",
+    "barcode": "6223003930479",
+    "dosageForm": "CREAM",
+    "categoryId": "b1208c3c-03cf-4791-a269-56f968d8c20e",
+    "activeIngredients": [
+     {
+      "ingredient": "castor oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "zinc oxide",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "arachis oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "bees wax",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 4500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "527e019a-8bc5-49b9-a22a-6f49d3d28c41",
+    "sku": "0100000000229",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "a1 cream",
+    "nameAr": "ايه وان كريم",
+    "genericName": "castor oil+zinc oxide+arachis oil+bees wax",
+    "sideName": "50 g",
+    "company": "egd",
+    "barcode": "6223003932084",
+    "dosageForm": "CREAM",
+    "categoryId": "b1208c3c-03cf-4791-a269-56f968d8c20e",
+    "activeIngredients": [
+     {
+      "ingredient": "castor oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "zinc oxide",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "arachis oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "bees wax",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 3000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "0bfa7c28-e7f4-4f1a-a1e1-5498739ba709",
+    "sku": "0100000000236",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal eye cream",
+    "nameAr": "ايبي كريم العين",
+    "sideName": "20 ml",
+    "company": "normandy pharma",
+    "dosageForm": "CREAM",
+    "categoryId": "e7948d7f-b66d-4066-b819-6f5e17bfc24d",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 42000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "fffe4d5d-6475-4274-8285-71ddb7df034b",
+    "sku": "0100000000243",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal face cream",
+    "nameAr": "ايبي كريم تجديد الوجه",
+    "sideName": "50 ml",
+    "company": "normandy pharma",
+    "dosageForm": "CREAM",
+    "categoryId": "d8bf2f89-a0f2-4ab1-a763-27fe75381c59",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 75000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "f978081f-a644-43cf-aaa6-475123f03a46",
+    "sku": "0100000000250",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal facial toner",
+    "nameAr": "ايبي تونر للتجديد",
+    "sideName": "130 ml",
+    "company": "normandy pharma",
+    "dosageForm": "SOLUTION",
+    "categoryId": "d8bf2f89-a0f2-4ab1-a763-27fe75381c59",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 37000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "0f7a5954-ed07-4fe6-a92a-68c864932956",
+    "sku": "0100000000267",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal mask",
+    "nameAr": "ايبي رينيوال ماسك",
+    "sideName": "10",
+    "company": "normandy pharma",
+    "dosageForm": "OTHER",
+    "categoryId": "d8bf2f89-a0f2-4ab1-a763-27fe75381c59",
+    "activeIngredients": [],
+    "packages": [
+     {
+      "quantity": 10,
+      "type": "UNIT",
+      "name": "piece"
+     }
+    ],
+    "requiresRx": false,
+    "price": 95000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "bae45a76-0a53-42bd-ac52-4c012e3edcfe",
+    "sku": "0100000000274",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal serum",
+    "nameAr": "ايبي رينيوال سيروم",
+    "sideName": "40 ml",
+    "company": "normandy pharma",
+    "dosageForm": "SOLUTION",
+    "categoryId": "d8bf2f89-a0f2-4ab1-a763-27fe75381c59",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 75000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "595496cf-e7d7-419f-8da1-793cf62a8218",
+    "sku": "0100000000281",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aape renewal sunscreen spf 45",
+    "nameAr": "ايبي رينيوال صن سكرين اس بي اف",
+    "sideName": "60 ml",
+    "company": "normandy pharma",
+    "dosageForm": "CREAM",
+    "categoryId": "02018729-db67-453a-ac95-3a3b6c0f2bdf",
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 22500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "90df0a2e-cbe0-43a2-9724-5dd98a178cc7",
+    "sku": "0100000000298",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abadero ox",
+    "nameAr": "اباديرو اوكس",
+    "genericName": "vitamin c+vitamin e+zinc+selenium+calcium",
+    "sideName": "30 tablet",
+    "company": "bme pharma",
+    "barcode": "6224009552313",
+    "dosageForm": "TABLET",
+    "categoryId": "610e23a1-f355-457a-a1c0-ba856941ac2f",
+    "activeIngredients": [
+     {
+      "ingredient": "vitamin c",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "vitamin e",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "zinc",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "selenium",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "calcium",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 30,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 18000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "c0a64341-70b7-4e59-ae01-0b5b19adc000",
+    "sku": "0100000000304",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abasaglar",
+    "nameAr": "أباساجلار",
+    "genericName": "insulin glargine",
+    "sideName": "100 iu / 5",
+    "company": "akhnaton trading & distribution",
+    "dosageForm": "OTHER",
+    "categoryId": "4d082d99-12e7-4d57-87b4-c0087d839aea",
+    "activeIngredients": [
+     {
+      "ingredient": "insulin glargine",
+      "concentration": 100.0,
+      "unit": "IU"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 5,
+      "type": "UNIT",
+      "name": "syringe"
+     }
+    ],
+    "requiresRx": true,
+    "price": 64500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "dc3bfea0-f920-4ae4-9164-7b35def2aff7",
+    "sku": "0100000000311",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abasaglar kwikpen",
+    "nameAr": "أباساجلار كويكبين",
+    "genericName": "insulin glargine",
+    "sideName": "100 iu / 5",
+    "company": "akhnaton trading & distribution",
+    "dosageForm": "OTHER",
+    "categoryId": "4d082d99-12e7-4d57-87b4-c0087d839aea",
+    "activeIngredients": [
+     {
+      "ingredient": "insulin glargine",
+      "concentration": 100.0,
+      "unit": "IU"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 5,
+      "type": "UNIT",
+      "name": "syringe"
+     }
+    ],
+    "requiresRx": true,
+    "price": 72500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "d991302a-40a4-415c-9a0d-dc53647d8de7",
+    "sku": "0100000000328",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abc immune",
+    "nameAr": "ايه بي سي اميون",
+    "genericName": "vitamin c+zinc",
+    "sideName": "10 sachet",
+    "company": "aug pharma",
+    "dosageForm": "SACHET",
+    "categoryId": "bf4024e7-2b1b-462d-9253-27a7fa86b36c",
+    "activeIngredients": [
+     {
+      "ingredient": "vitamin c",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "zinc",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 10,
+      "type": "UNIT",
+      "name": "sachet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 4000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "84a97feb-a2b9-481b-925a-feade269b370",
+    "sku": "0100000000335",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abc lemon & honey syrup",
+    "nameAr": "ايه بي سي ليمون & عسل شراب",
+    "genericName": "natural honey+citric acid+lemon juice concentrate",
+    "sideName": "320 ml",
+    "company": "aug pharma",
+    "dosageForm": "SYRUP",
+    "categoryId": "bd07ccd0-3513-440d-a6d5-c1eed50215ca",
+    "activeIngredients": [
+     {
+      "ingredient": "natural honey",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "citric acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "lemon juice concentrate",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 16800,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "666e767d-f39d-4fe0-a325-4a04fb28a8c1",
+    "sku": "0100000000342",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abc lemon & honey syrup",
+    "nameAr": "ايه بي سي ليمون & عسل شراب",
+    "genericName": "natural honey+citric acid+lemon juice concentrate",
+    "sideName": "60 ml",
+    "company": "aug pharma",
+    "dosageForm": "SYRUP",
+    "categoryId": "bd07ccd0-3513-440d-a6d5-c1eed50215ca",
+    "activeIngredients": [
+     {
+      "ingredient": "natural honey",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "citric acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "lemon juice concentrate",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 5400,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "c8d0e515-00f5-4462-90a1-983fbe14b173",
+    "sku": "0100000000359",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abc mocotive topical spray",
+    "nameAr": "ايه بي سي موكوتيف سبراي",
+    "genericName": "alcohol 70%+tea tree oil +vit.e+chamomile +aluminium chloride hexahydrate+glycerin",
+    "sideName": "70 ml",
+    "company": "egy star pharm",
+    "barcode": "6225000378636",
+    "dosageForm": "SPRAY",
+    "categoryId": "e8083851-d3a4-4602-9a99-06b9a0850ac4",
+    "activeIngredients": [
+     {
+      "ingredient": "alcohol 70%",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "tea tree oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "vit.e",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "chamomile",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "aluminium chloride hexahydrate",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "glycerin",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 3500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "27cc8b84-3dbd-41fe-8a12-3118a57f3fa2",
+    "sku": "0100000000366",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abc omega 3-6-9 syrup",
+    "nameAr": "ايه بي سي اوميجا",
+    "genericName": "wheat germ oil",
+    "sideName": "60 ml",
+    "company": "aug pharma",
+    "dosageForm": "SYRUP",
+    "categoryId": "14c46be2-fc4c-4012-81a5-61c2834d59ed",
+    "activeIngredients": [
+     {
+      "ingredient": "wheat germ oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 8800,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "cd8231e5-7f2c-4c59-8164-21f6550f14da",
+    "sku": "0100000000373",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abdominal belt",
+    "nameAr": "أبدومينال بيلت",
+    "dosageForm": "OTHER",
+    "categoryId": null,
+    "activeIngredients": [],
+    "packages": [],
+    "requiresRx": false,
+    "price": 17000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "8ce4b2b9-73c4-4ee9-a9a1-321b40c2e148",
+    "sku": "0100000000380",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "aberto cream",
+    "nameAr": "ابيرتو كريم",
+    "genericName": "glycerin+ext (licorice-green-cucumber)+paraffin oil+vitamin e&c+kojic acid+titanium dioxide",
+    "sideName": "75 g",
+    "company": "miracle",
+    "dosageForm": "CREAM",
+    "categoryId": "dbe16f3c-1516-4e7f-8611-d01469eddb03",
+    "activeIngredients": [
+     {
+      "ingredient": "glycerin",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "ext",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "paraffin oil",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "vitamin e&c",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "kojic acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "titanium dioxide",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 15000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "4db74baa-cf23-46d2-bdfa-bf49d23bebfd",
+    "sku": "0100000000397",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abevac",
+    "nameAr": "ابيفاك",
+    "genericName": "bee venom",
+    "sideName": "1 mg / 1 vial",
+    "company": "vacsera",
+    "dosageForm": "VIAL",
+    "categoryId": "b62f0510-af97-4de7-aa0e-eedcce4fa6f8",
+    "activeIngredients": [
+     {
+      "ingredient": "bee venom",
+      "concentration": 1.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 3800,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "445bc530-5990-4a3e-b7fe-4d4145092a4c",
+    "sku": "0100000000403",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abevemy",
+    "nameAr": "ابيفيمي",
+    "genericName": "bevacizumab",
+    "sideName": "100 mg / 4 ml / 1 vial",
+    "company": "mylan",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "bevacizumab",
+      "concentration": 100.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 494000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "d1c43716-35f5-48b2-8956-30a0a6934e25",
+    "sku": "0100000000410",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abevemy",
+    "nameAr": "ابيفيمي",
+    "genericName": "bevacizumab",
+    "sideName": "400 mg / 16 ml / 1 vial",
+    "company": "mylan",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "bevacizumab",
+      "concentration": 400.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 1708100,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "07483e6c-daab-4387-9322-6e4b76532199",
+    "sku": "0100000000427",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abevmy",
+    "nameAr": "أبيفمي / كونك",
+    "genericName": "bevacizumab",
+    "sideName": "100 mg / 4 ml / 1 vial",
+    "company": "mylan",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "bevacizumab",
+      "concentration": 100.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 494000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "61438524-a2b9-4500-ba3f-c25477cc1845",
+    "sku": "0100000000434",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abevmy",
+    "nameAr": "أبيفمي / كونك",
+    "genericName": "bevacizumab",
+    "sideName": "400 mg / 16 ml / 1 vial",
+    "company": "mylan",
+    "dosageForm": "VIAL",
+    "categoryId": "ecfe4acb-0c3e-45ab-a45d-53cd24c2961c",
+    "activeIngredients": [
+     {
+      "ingredient": "bevacizumab",
+      "concentration": 400.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 1,
+      "type": "UNIT",
+      "name": "vial"
+     }
+    ],
+    "requiresRx": true,
+    "price": 1708100,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "3c1268b3-19c4-4e39-8468-f1746cf76cd8",
+    "sku": "0100000000441",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abiad now whitening spray",
+    "nameAr": "ابيض ناو سبراي لتفتيح البشرة",
+    "genericName": "tranexamic acid+alpha arbutin+niacinamide+glycolic acid+liquorice extract+allantoin",
+    "sideName": "70 ml",
+    "company": "octavita",
+    "dosageForm": "SPRAY",
+    "categoryId": "e5d5c8cb-b285-483f-9fec-16b295a3c51d",
+    "activeIngredients": [
+     {
+      "ingredient": "tranexamic acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "alpha arbutin",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "niacinamide",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "glycolic acid",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "liquorice extract",
+      "concentration": 0,
+      "unit": "OTHER"
+     },
+     {
+      "ingredient": "allantoin",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 35000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "c8d86663-c5e7-4d8d-a08b-86c484da7424",
+    "sku": "0100000000458",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abidec multivitamin drops",
+    "nameAr": "ابيديك فيتامين نقط للطفل",
+    "genericName": "multivitamins",
+    "sideName": "25 ml",
+    "company": "company",
+    "barcode": "5012616173004",
+    "dosageForm": "DROPS",
+    "categoryId": "bd07ccd0-3513-440d-a6d5-c1eed50215ca",
+    "activeIngredients": [
+     {
+      "ingredient": "multivitamins",
+      "concentration": 0,
+      "unit": "OTHER"
+     }
+    ],
+    "packages": [],
+    "requiresRx": false,
+    "price": 6000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "3b7d1d27-aa0d-4ec4-b2e2-0a4547d845bc",
+    "sku": "0100000000465",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abilaxine",
+    "nameAr": "ابيلاكسين",
+    "genericName": "bisacodyl",
+    "sideName": "10 mg / 5 suppository",
+    "company": "glaxo smithkline",
+    "dosageForm": "SUPPOSITORY",
+    "categoryId": "c9b3340f-1198-46a9-858a-f8854b26b1ba",
+    "activeIngredients": [
+     {
+      "ingredient": "bisacodyl",
+      "concentration": 10.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 5,
+      "type": "UNIT",
+      "name": "suppository"
+     }
+    ],
+    "requiresRx": false,
+    "price": 400,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "0d9c34b0-dc00-47e6-bf3e-108770178340",
+    "sku": "0100000000472",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abilaxine",
+    "nameAr": "ابيلاكسين",
+    "genericName": "bisacodyl",
+    "sideName": "5 mg / 20 tablet",
+    "company": "glaxo smithkline",
+    "barcode": "6221045000839",
+    "dosageForm": "TABLET",
+    "categoryId": "c9b3340f-1198-46a9-858a-f8854b26b1ba",
+    "activeIngredients": [
+     {
+      "ingredient": "bisacodyl",
+      "concentration": 5.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 2,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 20,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": false,
+    "price": 450,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "c012990f-77f9-41ee-b116-3a43fce12e7d",
+    "sku": "0100000000489",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abilaxine",
+    "nameAr": "ابيلاكسين",
+    "genericName": "bisacodyl",
+    "sideName": "5 mg / 5 suppository",
+    "company": "glaxo smithkline",
+    "barcode": "6221045000792",
+    "dosageForm": "SUPPOSITORY",
+    "categoryId": "c9b3340f-1198-46a9-858a-f8854b26b1ba",
+    "activeIngredients": [
+     {
+      "ingredient": "bisacodyl",
+      "concentration": 5.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 5,
+      "type": "UNIT",
+      "name": "suppository"
+     }
+    ],
+    "requiresRx": false,
+    "price": 320,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "8c6ee790-36b4-47cb-87b8-762c6adc7f1d",
+    "sku": "0100000000496",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abilia",
+    "nameAr": "ابيليا",
+    "genericName": "aripiprazole",
+    "sideName": "15 mg / 30 tablet",
+    "company": "chemipharm",
+    "dosageForm": "TABLET_FC",
+    "categoryId": "9b8b66b1-a401-4aed-b286-f503d19cc235",
+    "activeIngredients": [
+     {
+      "ingredient": "aripiprazole",
+      "concentration": 15.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 3,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 30,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": true,
+    "price": 10500,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   },
+   {
+    "id": "ebb0d2aa-73ab-4def-a32c-b855f1ca7f46",
+    "sku": "0100000000502",
+    "createdAt": "2026-08-25T09:00:00.000Z",
+    "updatedAt": "2026-08-25T09:00:00.000Z",
+    "nameEn": "abilia",
+    "nameAr": "ابيليا",
+    "genericName": "aripiprazole",
+    "sideName": "20 mg / 30 tablet",
+    "company": "chemipharm",
+    "barcode": "6222006500948",
+    "dosageForm": "TABLET_FC",
+    "categoryId": "9b8b66b1-a401-4aed-b286-f503d19cc235",
+    "activeIngredients": [
+     {
+      "ingredient": "aripiprazole",
+      "concentration": 20.0,
+      "unit": "MG"
+     }
+    ],
+    "packages": [
+     {
+      "quantity": 3,
+      "type": "SUBPACKAGE",
+      "name": "strip"
+     },
+     {
+      "quantity": 30,
+      "type": "UNIT",
+      "name": "tablet"
+     }
+    ],
+    "requiresRx": true,
+    "price": 12000,
+    "allowUnitSale": false,
+    "taxRate": null,
+    "lowStockThreshold": 5,
+    "isActive": true
+   }
+  ]
+ },
+ "kv": {
+  "seq.sku.DRG": 50,
+  "seq.sku.CAT": 27
+ }
+}

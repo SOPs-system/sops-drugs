@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Sops.Drugs.Cli</RootNamespace>
+    <AssemblyName>Sops.Drugs.Cli</AssemblyName>
+    <PackageId>Sops.Drugs.Cli</PackageId>
+    <Version>0.1.0</Version>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>sops-drugs</ToolCommandName>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)../../artifacts/packages</PackageOutputPath>
+    <Description>Command-line catalogue builder for Sops.Drugs.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sops.Drugs/Sops.Drugs.csproj" />
+  </ItemGroup>
+</Project>

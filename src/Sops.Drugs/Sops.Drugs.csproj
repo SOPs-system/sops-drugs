@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Sops.Drugs</RootNamespace>
+    <AssemblyName>Sops.Drugs</AssemblyName>
+    <PackageId>Sops.Drugs</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>SOPs</Authors>
+    <Company>Smart Operating Pharmacies</Company>
+    <Description>Egyptian pharmaceutical catalogue extraction, normalization, validation, and Sop.Server export library.</Description>
+    <PackageTags>pharmaceutical;drugs;egypt;catalogue;csv;json</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts\packages\</PackageOutputPath>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <EnablePackageValidation>false</EnablePackageValidation>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="Resources/Schemas/sop-export-v1.json" Pack="true" PackagePath="resources/schemas" />
+    <None Include="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
